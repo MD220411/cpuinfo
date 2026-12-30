@@ -129,6 +129,8 @@ class Texte(Status):
         anmelden = "log out and back in (or reboot) to activate the new group"
         treiber = "this driver does not allow control on this board"
         self.fehler("sys/class/hwmon/hwmon21/pwm2", "write", "EACCES")
+        self.aendere("fake/uid", os.getuid())       # the files of the fixture belong to whoever runs the test
+        self.neu_lesen()
         self.assertEqual(self.text(), einrichten, "no rules file")
         regel = REGEL_BOARD.format(ort="nct6775.656", name="nct6798", dateien="pwm1 pwm1_enable pwm12")
         self.regeln(regel)
@@ -139,7 +141,7 @@ class Texte(Status):
             datei.write("cpuinfo 987\n")
         self.neu_lesen()
         self.assertEqual(self.text(), einrichten, "our own file: a new login would change nothing")
-        self.aendere("fake/uid", 4242)
+        self.aendere("fake/uid", os.getuid() + 4242)
         self.neu_lesen()
         self.assertEqual(self.text(), anmelden, "a second user, whose group is not active yet")
         with open(self.pfad("fake/groups"), "a", encoding="utf-8") as datei:

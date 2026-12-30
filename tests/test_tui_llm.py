@@ -123,9 +123,9 @@ class Verhalten(Lauf):
         self.wurzel = self.baue("amd_radeon_corsair")
         lege_server(self.wurzel, port=9000, slots=slots(0), protokoll=protokoll())
         tui = self.offen(240, 60)
-        for _versuch in range(25):          # the first picture may come before the first answer of the server
+        for _versuch in range(25):          # the answer of the server and its log come after the first picture
             bild = "\n".join(tui.schirm())
-            if "Slot 2  free" in bild:
+            if "Slot 2  free" in bild and "■ Requests" in bild:
                 break
             tui.warte(0.2)
         self.assertRegex(bild, "■ LLM qwen3-coder ─")
