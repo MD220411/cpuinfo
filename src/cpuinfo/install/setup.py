@@ -27,6 +27,7 @@ SUPER_IO = ("nct6775", "it87", "nct6683", "f71882fg", "w83627ehf")
 HERSTELLER_MODUL = (("micro-star", "nct6683"), ("msi", "nct6683"), ("asrock", "nct6683"), ("gigabyte", "it87"))
 TRAGBAR = (8, 9, 10, 11, 14, 30, 31, 32)        # DMI chassis types
 STATUS_ZEIT, STATUS_SCHRITT = 4.0, 0.1          # seconds: how long to wait for the first report of the service
+OHNE_ZUGRIFF = "no_permission", "relogin_needed"
 EMPFOHLEN = {"mode": "preset", "preset": "normal", "source": "liquid"}
 
 _USB = re.compile(r"@usb-([0-9a-f]{4}):([0-9a-f]{4})")
@@ -593,6 +594,13 @@ def _kurven(kuehlung, opt) -> None:
             cfg = config.aendern(eintragen)
 
 
+def _ohne_zugriff(meldung) -> bool:
+    """True while the service reports missing rights. Right after the script that can be its report from before."""
+    return any(status.kanal(meldung, geraet_id, kanal_id).get("code") in OHNE_ZUGRIFF
+               for geraet_id, werte in meldung["devices"].items()
+               for kanal_id in [*(werte.get("channels") or ()), *(["lcd"] if "lcd" in werte else [])])
+
+
 def _dienst_melden(kuehlung) -> None:
     """Starts or wakes the service and prints what it reports."""
     zeige()
@@ -608,7 +616,8 @@ def _dienst_melden(kuehlung) -> None:
     ende = time.monotonic() + (0 if paths.FAKE else STATUS_ZEIT)
     while True:
         meldung = status.lies()
-        if meldung is not None and meldung["applied"] == marke or time.monotonic() >= ende:
+        if (meldung is not None and meldung["applied"] == marke and not _ohne_zugriff(meldung)
+                or time.monotonic() >= ende):
             break
         time.sleep(STATUS_SCHRITT)
     if meldung is None:

@@ -48,7 +48,8 @@ python3 "$archiv" --install --yes
 
 abschnitt "take over the fan"
 "$starter" --set 0:fan1=60 --role fan --yes || echo "(exit $?)"
-"$starter" --setup --yes
+"$starter" --setup --yes | tee "$bau/setup.log"
+sed '1,/^Setup is complete/d' "$bau/setup.log" | grep -q "Fan 1: ok" || fehler "--setup does not report success"
 ls -l "$chip/pwm1" "$chip/pwm1_enable"
 cat /etc/udev/rules.d/72-cpuinfo.rules
 warte 20 "the fan is at 60 %" '[ "$(cat "$chip/pwm1_enable")" = 1 ] && [ "$(cat "$chip/pwm1")" = 153 ]'
