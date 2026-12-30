@@ -39,6 +39,17 @@ jobs:
       - run: python3 tools/build.py
       - run: CPUINFO_CI=1 bash tools/ci_install.sh "$(ls dist/cpuinfo-*.pyz)" host
 
+  # Fan control for real, on a fan that a small kernel module pretends to have.
+  fan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: python3 tools/build.py
+      - run: CPUINFO_CI=1 bash tools/ci_fan.sh dist/cpuinfo-*.pyz
+
   # Other distributions, without systemd.
   distributions:
     runs-on: ubuntu-latest
