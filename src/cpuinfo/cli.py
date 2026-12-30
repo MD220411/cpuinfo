@@ -483,8 +483,13 @@ def _uebernahme(cfg, optionen, geraet, kanal, alt) -> dict:
     codes = geraet.bedenken(kanal)
     for satz in filter(None, map(treiber.hinweis_text, codes)):
         print(satz)
-    if not frage(_("Take control of {channel} on {device}? Automatic control is restored when cpuinfo stops.",
-                   channel=name, device=geraet.anzeige()), False, optionen):
+    if kanal.art == "kurve_geraet":
+        print(_("The cooler stores the curve and follows it by itself, also without cpuinfo, until it loses power."))
+        text = _("Take control of {channel} on {device}?", channel=name, device=geraet.anzeige())
+    else:
+        text = _("Take control of {channel} on {device}? Automatic control is restored when cpuinfo stops.",
+                 channel=name, device=geraet.anzeige())
+    if not frage(text, False, optionen):
         raise Unmoeglich(_("Nothing was changed."))
     antworten = {"role": rolle, "role_confirmed": True}
     if "already_manual" in codes:

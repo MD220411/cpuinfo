@@ -173,6 +173,8 @@ class Wasserkuehlung(Aufrufe):
         """--pumpe, --lüfter and --display with the German values of version 1."""
         _, ausgabe, _ = self.lauf("--pumpe", "leise", "--lüfter", "80", "--display", "wasser", "--yes")
         self.assertEqual(ausgabe.count("Saved: "), 3, ausgabe)
+        self.assertIn("until it loses power", ausgabe)
+        self.assertNotIn("Automatic control is restored", ausgabe, "the curve stays in the cooler")
         with open(self.cfg, encoding="utf-8") as datei:
             geraet = json.load(datei)["cooling"]["devices"][KRAKEN]
         self.assertEqual(geraet["channels"]["pump"]["preset"], "quiet")

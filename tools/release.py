@@ -33,7 +33,7 @@ SUPPORT = "docs/SUPPORT.md"
 DOKUMENTE = README + ("CHANGELOG.md", "docs/PERFORMANCE.md", SUPPORT)
 PFLICHT = DOKUMENTE + ("LICENSE", ".github/workflows/test.yml")
 OFFEN = "TODO-PERF"             # stands where a measured number is still missing
-ERPROBT = ("Tested on: NZXT Kraken 2023, Intel 12th gen, NVIDIA RTX 30. Everything else (AMD, other AIOs, fan hubs, "
+ERPROBT = ("Tested on: NZXT Kraken 2023 (pump and display), Intel 12th gen, NVIDIA RTX 30. Everything else (AMD, other AIOs, fan hubs, "
            "mainboard fans, laptops) is monitoring first; fan control there is new and untested, see docs/SUPPORT.md")
 MASCHINE = "intel_nvidia_kraken"
 
@@ -209,7 +209,8 @@ This file is generated from the tables of the program (`python3 tools/release.py
 What the words in the column "Tested" mean:
 
 - **verified**: used on a real machine by the developer. There is one such machine: Intel Core i7-12700KF, NVIDIA
-  RTX 3060, NZXT Kraken 2023, Ubuntu.
+  RTX 3060, NZXT Kraken 2023, Ubuntu. Its Kraken accepts the fan speeds, but the fans connected to it do not change
+  theirs; pump and display do what they should.
 - **untested**: written from the source or documentation of the driver and tested with simulated hardware only. It
   may work, or not.
 - **monitor**: cpuinfo only reads this hardware and never writes to it.

@@ -73,7 +73,7 @@ getestet.
 
 | Hardware | Werte lesen | Lüfter steuern |
 |---|---|---|
-| NZXT Kraken 2023 | erprobt | erprobt |
+| NZXT Kraken 2023 | erprobt | Pumpe und Display erprobt; Lüfter: siehe unten |
 | Intel-CPU (Core i7-12700KF) | erprobt | |
 | NVIDIA-Grafikkarte (RTX 3060) | erprobt | nicht vorgesehen |
 | Andere Intel-CPUs, AMD-CPUs, ARM-Boards | eingebaut, nicht erprobt | |
@@ -81,6 +81,9 @@ getestet.
 | Andere NZXT Kraken, Corsair, Aquacomputer, ARCTIC, Lian Li und weitere | eingebaut, nicht erprobt | eingebaut, nicht erprobt |
 | Lüfter an der Hauptplatine (Chips von Nuvoton, ITE, Fintek) | eingebaut, nicht erprobt | eingebaut, nicht erprobt |
 | Laptop-Lüfter (ThinkPad, Dell, Chromebook) | eingebaut, nicht erprobt | aus; nur über die Einstellungsdatei, nicht erprobt |
+
+Die Wasserkühlung in diesem Rechner nimmt jede Lüfterdrehzahl von cpuinfo an und meldet sie zurück, die angeschlossenen
+Lüfter drehen aber immer gleich schnell. Ein Lüfter, der einer Kraken-Kurve folgt, wurde also noch nicht beobachtet.
 
 Die vollständige Liste mit allen Geräten, Treibern und Einschränkungen steht in [docs/SUPPORT.md](docs/SUPPORT.md)
 (englisch).

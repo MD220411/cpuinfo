@@ -72,7 +72,7 @@ from the source and documentation of the Linux drivers and tested with recorded 
 
 | Hardware | Reading values | Fan control |
 |---|---|---|
-| NZXT Kraken 2023 | verified | verified |
+| NZXT Kraken 2023 | verified | pump and display verified; fan: see below |
 | Intel CPU (Core i7-12700KF) | verified | |
 | NVIDIA graphics card (RTX 3060) | verified | not offered |
 | Other Intel CPUs, AMD CPUs, ARM boards | implemented, untested | |
@@ -80,6 +80,9 @@ from the source and documentation of the Linux drivers and tested with recorded 
 | Other NZXT Kraken, Corsair, Aquacomputer, ARCTIC, Lian Li and more | implemented, untested | implemented, untested |
 | Motherboard fans (Nuvoton, ITE, Fintek chips) | implemented, untested | implemented, untested |
 | Laptop fans (ThinkPad, Dell, Chromebook) | implemented, untested | off; only through the settings file, untested |
+
+The cooler in that machine accepts every fan speed from cpuinfo and reports it back, but the fans connected to it keep
+their speed whatever they are told. So a fan that follows a Kraken curve has not been seen yet.
 
 The full list with every device, driver and restriction: [docs/SUPPORT.md](docs/SUPPORT.md).
 
