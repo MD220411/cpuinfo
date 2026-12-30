@@ -1,0 +1,45 @@
+{
+ "modell": "12th Gen Intel(R) Core(TM) i7-12700KF",
+ "hersteller": "intel",
+ "familie": 6,
+ "virtuell": false,
+ "pakete": 1,
+ "threads": 20,
+ "arten": {
+  "P": 8,
+  "E": 4
+ },
+ "max_mhz": {
+  "P0": 4900,
+  "P4": 5000,
+  "E0": 3800
+ },
+ "mhz": {
+  "P0": 4700,
+  "P4": 4719,
+  "E1": 3540
+ },
+ "quelle": "coretemp",
+ "verlaesslich": true,
+ "je_kern": true,
+ "temp": 46.0,
+ "paket_temp": 45.0,
+ "regel": 48.0,
+ "warm": 80,
+ "kritisch": 100,
+ "geraten": false,
+ "kern_temp": {
+  "P0": 31.0,
+  "P4": 46.0,
+  "E3": 32.0
+ },
+ "gruppen": {},
+ "strom": "rapl",
+ "zaehler": [
+  "core",
+  "package"
+ ],
+ "grenze": 4095.875,
+ "limit": null,
+ "nennwert": 125.0
+}

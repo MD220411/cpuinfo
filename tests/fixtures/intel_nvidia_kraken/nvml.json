@@ -1,0 +1,73 @@
+{
+ "cuda": 13050,
+ "driver": "620.73.04",
+ "gpus": [
+  {
+   "bdf": "0000:01:00.0",
+   "clock": [
+    1935,
+    7301
+   ],
+   "clock_max": [
+    2100,
+    7501
+   ],
+   "decoder": 0,
+   "encoder": 0,
+   "energy_mj": 2616784768,
+   "fan_pct": 64,
+   "fan_rpm": 1454,
+   "memory": [
+    12344557568,
+    12884901888
+   ],
+   "name": "RTX 3060",
+   "pcie": [
+    4,
+    16
+   ],
+   "pcie_fields": {
+    "197": 4134890568,
+    "198": 977774064,
+    "94": 0
+   },
+   "pcie_max": [
+    4,
+    16
+   ],
+   "pcie_throughput": [
+    0,
+    0
+   ],
+   "power_default_mw": 170000,
+   "power_limit_mw": 187000,
+   "power_mw": 145079,
+   "power_range_mw": [
+    100000,
+    187000
+   ],
+   "processes": [
+    {
+     "pid": 2741,
+     "type": "G",
+     "util": 0,
+     "vram": 552005632
+    },
+    {
+     "pid": 4489,
+     "type": "C",
+     "util": 90,
+     "vram": 11746148352
+    }
+   ],
+   "pstate": 2,
+   "temp": 64,
+   "temp_threshold": 93,
+   "throttle": 0,
+   "util": [
+    89,
+    61
+   ]
+  }
+ ]
+}

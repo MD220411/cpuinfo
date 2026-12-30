@@ -1,0 +1,241 @@
+{
+ "cuda": 12020,
+ "driver": "535.183.01",
+ "gpus": [
+  {
+   "bdf": "0000:1b:00.0",
+   "clock": [
+    1455,
+    7600
+   ],
+   "clock_max": [
+    2100,
+    8001
+   ],
+   "decoder": 0,
+   "encoder": 0,
+   "energy_mj": 812345678901,
+   "fans": [
+    [
+     null,
+     62
+    ]
+   ],
+   "memory": [
+    44023414784,
+    51539607552
+   ],
+   "name": "NVIDIA RTX A6000",
+   "pcie": [
+    3,
+    16
+   ],
+   "pcie_max": [
+    3,
+    16
+   ],
+   "pcie_throughput": [
+    120000,
+    310000
+   ],
+   "power_default_mw": 300000,
+   "power_limit_mw": 300000,
+   "power_mw": 241300,
+   "power_range_mw": [
+    100000,
+    300000
+   ],
+   "processes": [
+    {
+     "pid": 50304,
+     "type": "C",
+     "util": 97,
+     "vram": 43499126784
+    }
+   ],
+   "pstate": 2,
+   "temp": 71,
+   "temp_threshold": 93,
+   "throttle": 0,
+   "util": [
+    98,
+    55
+   ]
+  },
+  {
+   "bdf": "0000:5e:00.0",
+   "clock": [
+    1380,
+    877
+   ],
+   "clock_max": [
+    1380,
+    877
+   ],
+   "decoder": 0,
+   "encoder": 0,
+   "energy_mj": 812345678901,
+   "fans": [],
+   "memory": [
+    32212254720,
+    34359738368
+   ],
+   "name": "Tesla V100-PCIE-32GB",
+   "pcie": [
+    3,
+    16
+   ],
+   "pcie_max": [
+    3,
+    16
+   ],
+   "pcie_throughput": [
+    120000,
+    310000
+   ],
+   "power_default_mw": 250000,
+   "power_limit_mw": 250000,
+   "power_mw": 212000,
+   "power_range_mw": [
+    100000,
+    250000
+   ],
+   "processes": [
+    {
+     "pid": 50305,
+     "type": "C",
+     "util": 97,
+     "vram": 31687966720
+    }
+   ],
+   "pstate": 0,
+   "temp": 64,
+   "temp_threshold": 83,
+   "throttle": 4,
+   "util": [
+    98,
+    55
+   ]
+  },
+  {
+   "bdf": "0000:af:00.0",
+   "clock": [
+    1455,
+    7600
+   ],
+   "clock_max": [
+    2100,
+    8001
+   ],
+   "decoder": 0,
+   "encoder": 0,
+   "energy_mj": 812345678901,
+   "fans": [
+    [
+     null,
+     62
+    ]
+   ],
+   "memory": [
+    42949672960,
+    51539607552
+   ],
+   "name": "NVIDIA RTX A6000",
+   "pcie": [
+    3,
+    16
+   ],
+   "pcie_max": [
+    3,
+    16
+   ],
+   "pcie_throughput": [
+    120000,
+    310000
+   ],
+   "power_default_mw": 300000,
+   "power_limit_mw": 300000,
+   "power_mw": 241300,
+   "power_range_mw": [
+    100000,
+    300000
+   ],
+   "processes": [
+    {
+     "pid": 50306,
+     "type": "C",
+     "util": 97,
+     "vram": 42425384960
+    }
+   ],
+   "pstate": 2,
+   "temp": 76,
+   "temp_threshold": 93,
+   "throttle": 0,
+   "util": [
+    91,
+    50
+   ]
+  },
+  {
+   "bdf": "0000:d8:00.0",
+   "clock": [
+    1455,
+    7600
+   ],
+   "clock_max": [
+    2100,
+    8001
+   ],
+   "decoder": 0,
+   "encoder": 0,
+   "energy_mj": 812345678901,
+   "fans": [
+    [
+     null,
+     62
+    ]
+   ],
+   "memory": [
+    23622320128,
+    25769803776
+   ],
+   "name": "NVIDIA RTX A5000",
+   "pcie": [
+    3,
+    16
+   ],
+   "pcie_max": [
+    3,
+    16
+   ],
+   "pcie_throughput": [
+    120000,
+    310000
+   ],
+   "power_default_mw": 230000,
+   "power_limit_mw": 230000,
+   "power_mw": 198700,
+   "power_range_mw": [
+    100000,
+    230000
+   ],
+   "processes": [
+    {
+     "pid": 50307,
+     "type": "C",
+     "util": 97,
+     "vram": 23098032128
+    }
+   ],
+   "pstate": 2,
+   "temp": 68,
+   "temp_threshold": 93,
+   "throttle": 0,
+   "util": [
+    95,
+    47
+   ]
+  }
+ ]
+}

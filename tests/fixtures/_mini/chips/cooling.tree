@@ -1,0 +1,146 @@
+# USB coolers and hubs with and without a serial number, two identical hubs, a PSU,
+# a board chip, a bare fan controller, an unknown USB chip with a coolant label, an unknown platform chip with a pwm.
+l sys/class/hwmon/hwmon20 -> ../../devices/pci0000:00/0000:00:14.0/usb1/1-5/1-5:1.0/0003:1E71:300E.0014/hwmon/hwmon20
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/1-5:1.0/0003:1E71:300E.0014/hwmon/hwmon20/name = kraken2023
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/1-5:1.0/0003:1E71:300E.0014/hwmon/hwmon20/device -> ../..
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/1-5:1.0/0003:1E71:300E.0014/hwmon/hwmon20/temp1_input = 30000
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/1-5:1.0/0003:1E71:300E.0014/hwmon/hwmon20/temp1_label = Coolant temp
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/1-5:1.0/0003:1E71:300E.0014/hwmon/hwmon20/fan1_input = 2800
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/1-5:1.0/0003:1E71:300E.0014/hwmon/hwmon20/fan1_label = Pump speed
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/1-5:1.0/0003:1E71:300E.0014/hwmon/hwmon20/fan2_input = 1200
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/1-5:1.0/0003:1E71:300E.0014/hwmon/hwmon20/fan2_label = Fan speed
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/1-5:1.0/0003:1E71:300E.0014/hwmon/hwmon20/pwm1 = 200
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/1-5:1.0/0003:1E71:300E.0014/hwmon/hwmon20/pwm1_enable = 2
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/1-5:1.0/0003:1E71:300E.0014/hwmon/hwmon20/pwm2 = 120
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/1-5:1.0/0003:1E71:300E.0014/hwmon/hwmon20/pwm2_enable = 2
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/1-5:1.0/0003:1E71:300E.0014/subsystem -> ../../../../../../../bus/hid
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/1-5:1.0/0003:1E71:300E.0014/driver -> ../../../../../../../bus/hid/drivers/nzxt_kraken3
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/1-5:1.0/0003:1E71:300E.0014/uevent = DRIVER=nzxt_kraken3\nHID_ID=0003:00001E71:0000300E\nHID_NAME=Example kraken2023\nHID_PHYS=usb-0000:00:14.0-5/input0\nHID_UNIQ=0123456789ABCDEF
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/1-5:1.0/subsystem -> ../../../../../../bus/usb
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/1-5:1.0/driver -> ../../../../../../bus/usb/drivers/usbhid
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/subsystem -> ../../../../../bus/usb
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/driver -> ../../../../../bus/usb/drivers/usb
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/idVendor = 1e71
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/idProduct = 300e
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/serial = 0123456789ABCDEF
+l sys/class/hwmon/hwmon21 -> ../../devices/pci0000:00/0000:00:14.0/usb1/1-5.2/1-5.2:1.0/0003:1B1C:0C10.0015/hwmon/hwmon21
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5.2/1-5.2:1.0/0003:1B1C:0C10.0015/hwmon/hwmon21/name = corsaircpro
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-5.2/1-5.2:1.0/0003:1B1C:0C10.0015/hwmon/hwmon21/device -> ../..
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5.2/1-5.2:1.0/0003:1B1C:0C10.0015/hwmon/hwmon21/fan1_input = 800
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5.2/1-5.2:1.0/0003:1B1C:0C10.0015/hwmon/hwmon21/fan1_label = fan1 4pin
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5.2/1-5.2:1.0/0003:1B1C:0C10.0015/hwmon/hwmon21/pwm1 = 100
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5.2/1-5.2:1.0/0003:1B1C:0C10.0015/hwmon/hwmon21/temp1_input = 25000
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-5.2/1-5.2:1.0/0003:1B1C:0C10.0015/subsystem -> ../../../../../../../bus/hid
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-5.2/1-5.2:1.0/0003:1B1C:0C10.0015/driver -> ../../../../../../../bus/hid/drivers/corsair-cpro
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5.2/1-5.2:1.0/0003:1B1C:0C10.0015/uevent = DRIVER=corsair-cpro\nHID_ID=0003:00001B1C:00000C10\nHID_NAME=Example corsaircpro\nHID_PHYS=usb-0000:00:14.0-5.2/input0\nHID_UNIQ=
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-5.2/1-5.2:1.0/subsystem -> ../../../../../../bus/usb
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-5.2/1-5.2:1.0/driver -> ../../../../../../bus/usb/drivers/usbhid
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-5.2/subsystem -> ../../../../../bus/usb
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-5.2/driver -> ../../../../../bus/usb/drivers/usb
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5.2/idVendor = 1b1c
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-5.2/idProduct = 0c10
+l sys/class/hwmon/hwmon22 -> ../../devices/pci0000:00/0000:00:14.0/usb1/1-6/1-6:1.0/0003:0C70:F011.0016/hwmon/hwmon22
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-6/1-6:1.0/0003:0C70:F011.0016/hwmon/hwmon22/name = octo
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-6/1-6:1.0/0003:0C70:F011.0016/hwmon/hwmon22/device -> ../..
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-6/1-6:1.0/0003:0C70:F011.0016/hwmon/hwmon22/fan1_input = 700
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-6/1-6:1.0/0003:0C70:F011.0016/hwmon/hwmon22/pwm1 = 90
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-6/1-6:1.0/0003:0C70:F011.0016/hwmon/hwmon22/temp1_input = 26000
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-6/1-6:1.0/0003:0C70:F011.0016/subsystem -> ../../../../../../../bus/hid
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-6/1-6:1.0/0003:0C70:F011.0016/driver -> ../../../../../../../bus/hid/drivers/aquacomputer_d5next
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-6/1-6:1.0/0003:0C70:F011.0016/uevent = DRIVER=aquacomputer_d5next\nHID_ID=0003:00000C70:0000F011\nHID_NAME=Example octo\nHID_PHYS=usb-0000:00:14.0-6/input0\nHID_UNIQ=
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-6/1-6:1.0/subsystem -> ../../../../../../bus/usb
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-6/1-6:1.0/driver -> ../../../../../../bus/usb/drivers/usbhid
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-6/subsystem -> ../../../../../bus/usb
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-6/driver -> ../../../../../bus/usb/drivers/usb
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-6/idVendor = 0c70
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-6/idProduct = f011
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-6/serial = 03577-52143
+l sys/class/hwmon/hwmon23 -> ../../devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:0C70:F011.0017/hwmon/hwmon23
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:0C70:F011.0017/hwmon/hwmon23/name = octo
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:0C70:F011.0017/hwmon/hwmon23/device -> ../..
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:0C70:F011.0017/hwmon/hwmon23/fan1_input = 750
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:0C70:F011.0017/hwmon/hwmon23/pwm1 = 95
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:0C70:F011.0017/hwmon/hwmon23/temp1_input = 27000
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:0C70:F011.0017/subsystem -> ../../../../../../../bus/hid
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:0C70:F011.0017/driver -> ../../../../../../../bus/hid/drivers/aquacomputer_d5next
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:0C70:F011.0017/uevent = DRIVER=aquacomputer_d5next\nHID_ID=0003:00000C70:0000F011\nHID_NAME=Example octo\nHID_PHYS=usb-0000:00:14.0-7/input0\nHID_UNIQ=
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/subsystem -> ../../../../../../bus/usb
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/driver -> ../../../../../../bus/usb/drivers/usbhid
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/subsystem -> ../../../../../bus/usb
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/driver -> ../../../../../bus/usb/drivers/usb
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/idVendor = 0c70
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/idProduct = f011
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/serial = 03577-52144
+l sys/class/hwmon/hwmon26 -> ../../devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:ABCD:0001.001A/hwmon/hwmon26
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:ABCD:0001.001A/hwmon/hwmon26/name = mysterycooler
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:ABCD:0001.001A/hwmon/hwmon26/device -> ../..
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:ABCD:0001.001A/hwmon/hwmon26/temp1_input = 31000
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:ABCD:0001.001A/hwmon/hwmon26/temp1_label = Liquid temperature
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:ABCD:0001.001A/hwmon/hwmon26/fan1_input = 1500
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:ABCD:0001.001A/subsystem -> ../../../../../../../bus/hid
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:ABCD:0001.001A/driver -> ../../../../../../../bus/hid/drivers/hid-generic
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:ABCD:0001.001A/uevent = DRIVER=hid-generic\nHID_ID=0003:0000ABCD:00000001\nHID_NAME=Example mysterycooler\nHID_PHYS=usb-0000:00:14.0-8/input0\nHID_UNIQ=
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/subsystem -> ../../../../../../bus/usb
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/driver -> ../../../../../../bus/usb/drivers/usbhid
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/subsystem -> ../../../../../bus/usb
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/driver -> ../../../../../bus/usb/drivers/usb
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/idVendor = abcd
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/idProduct = 0001
+l sys/class/hwmon/hwmon27 -> ../../devices/pci0000:00/0000:00:14.0/usb1/1-9/1-9:1.0/0003:1B1C:1C0B.001B/hwmon/hwmon27
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-9/1-9:1.0/0003:1B1C:1C0B.001B/hwmon/hwmon27/name = corsairpsu
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-9/1-9:1.0/0003:1B1C:1C0B.001B/hwmon/hwmon27/device -> ../..
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-9/1-9:1.0/0003:1B1C:1C0B.001B/hwmon/hwmon27/temp1_input = 38000
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-9/1-9:1.0/0003:1B1C:1C0B.001B/hwmon/hwmon27/fan1_input = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-9/1-9:1.0/0003:1B1C:1C0B.001B/hwmon/hwmon27/power1_input = 120000000
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-9/1-9:1.0/0003:1B1C:1C0B.001B/subsystem -> ../../../../../../../bus/hid
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-9/1-9:1.0/0003:1B1C:1C0B.001B/driver -> ../../../../../../../bus/hid/drivers/corsair-psu
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-9/1-9:1.0/0003:1B1C:1C0B.001B/uevent = DRIVER=corsair-psu\nHID_ID=0003:00001B1C:00001C0B\nHID_NAME=Example corsairpsu\nHID_PHYS=usb-0000:00:14.0-9/input0\nHID_UNIQ=
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-9/1-9:1.0/subsystem -> ../../../../../../bus/usb
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-9/1-9:1.0/driver -> ../../../../../../bus/usb/drivers/usbhid
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-9/subsystem -> ../../../../../bus/usb
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-9/driver -> ../../../../../bus/usb/drivers/usb
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-9/idVendor = 1b1c
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-9/idProduct = 1c0b
+l sys/devices/pci0000:00/0000:00:14.0/subsystem -> ../../../bus/pci
+l sys/devices/pci0000:00/0000:00:14.0/driver -> ../../../bus/pci/drivers/xhci_hcd
+f sys/devices/pci0000:00/0000:00:14.0/class = 0x0c0330
+f sys/devices/pci0000:00/0000:00:14.0/vendor = 0x8086
+f sys/devices/pci0000:00/0000:00:14.0/device = 0x7ae0
+l sys/devices/pci0000:00/0000:00:14.0/usb1/subsystem -> ../../../../bus/usb
+l sys/devices/pci0000:00/0000:00:14.0/usb1/driver -> ../../../../bus/usb/drivers/usb
+f sys/devices/pci0000:00/0000:00:14.0/usb1/idVendor = 1d6b
+f sys/devices/pci0000:00/0000:00:14.0/usb1/idProduct = 0002
+f sys/devices/pci0000:00/0000:00:14.0/usb1/serial = 0000:00:14.0
+l sys/class/hwmon/hwmon24 -> ../../devices/platform/nct6775.656/hwmon/hwmon24
+f sys/devices/platform/nct6775.656/hwmon/hwmon24/name = nct6798
+l sys/devices/platform/nct6775.656/hwmon/hwmon24/device -> ../..
+f sys/devices/platform/nct6775.656/hwmon/hwmon24/fan1_input = 1100
+f sys/devices/platform/nct6775.656/hwmon/hwmon24/fan2_input = 0
+f sys/devices/platform/nct6775.656/hwmon/hwmon24/pwm1 = 128
+f sys/devices/platform/nct6775.656/hwmon/hwmon24/pwm1_enable = 5
+f sys/devices/platform/nct6775.656/hwmon/hwmon24/pwm2 = 255
+f sys/devices/platform/nct6775.656/hwmon/hwmon24/pwm2_enable = 1
+f sys/devices/platform/nct6775.656/hwmon/hwmon24/temp1_input = 35000
+f sys/devices/platform/nct6775.656/hwmon/hwmon24/temp1_label = SYSTIN
+l sys/devices/platform/nct6775.656/subsystem -> ../../../bus/platform
+l sys/devices/platform/nct6775.656/driver -> ../../../bus/platform/drivers/nct6775
+l sys/class/hwmon/hwmon25 -> ../../devices/pci0000:00/0000:00:1f.4/i2c-0/0-002e/hwmon/hwmon25
+f sys/devices/pci0000:00/0000:00:1f.4/i2c-0/0-002e/hwmon/hwmon25/name = emc2305
+l sys/devices/pci0000:00/0000:00:1f.4/i2c-0/0-002e/hwmon/hwmon25/device -> ../..
+f sys/devices/pci0000:00/0000:00:1f.4/i2c-0/0-002e/hwmon/hwmon25/fan1_input = 1300
+f sys/devices/pci0000:00/0000:00:1f.4/i2c-0/0-002e/hwmon/hwmon25/pwm1 = 150
+l sys/devices/pci0000:00/0000:00:1f.4/i2c-0/0-002e/subsystem -> ../../../../../bus/i2c
+l sys/devices/pci0000:00/0000:00:1f.4/i2c-0/0-002e/driver -> ../../../../../bus/i2c/drivers/emc2305
+f sys/devices/pci0000:00/0000:00:1f.4/i2c-0/0-002e/name = emc2305
+l sys/devices/pci0000:00/0000:00:1f.4/subsystem -> ../../../bus/pci
+l sys/devices/pci0000:00/0000:00:1f.4/driver -> ../../../bus/pci/drivers/i801_smbus
+f sys/devices/pci0000:00/0000:00:1f.4/class = 0x0c0500
+l sys/class/hwmon/hwmon28 -> ../../devices/platform/foofan.0/hwmon/hwmon28
+f sys/devices/platform/foofan.0/hwmon/hwmon28/name = foofan
+l sys/devices/platform/foofan.0/hwmon/hwmon28/device -> ../..
+f sys/devices/platform/foofan.0/hwmon/hwmon28/pwm1 = 100
+l sys/devices/platform/foofan.0/subsystem -> ../../../bus/platform
+l sys/devices/platform/foofan.0/driver -> ../../../bus/platform/drivers/foofan
+m sys/devices/platform/nct6775.656/hwmon/hwmon24/pwm2 0444
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-5.2/1-5.2:1.0/0003:1B1C:0C10.0015/hwmon/hwmon21/pwm1 read ENODATA
+e sys/devices/platform/nct6775.656/hwmon/hwmon24/pwm1_enable write EBUSY

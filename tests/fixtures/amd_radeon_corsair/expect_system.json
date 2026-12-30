@@ -1,0 +1,19 @@
+{
+ "platten": ["nvme0n1", "sda"],
+ "netze": ["enp5s0"],
+ "netz_info": {"enp5s0": "2.5 Gbit/s  192.0.2.10"},
+ "dateisysteme": [
+  ["/home", 644245094400, 1932735283200],
+  ["/", 204010946560, 536870912000],
+  ["/boot", 130023424, 1073741824]
+ ],
+ "ram": {"gesamt": 33554432000, "puffer": 13316915200, "belegt": 10800332800, "swap_gesamt": 0, "swap_belegt": 0},
+ "engpass": {"cpu": 1.25, "memory": 0.0, "io": 0.4},
+ "sensoren": [
+  ["nvme@nvme0/temp1", "nvme", "NVMe", 41.85, 81.85, 84.85, 10.0, "nvme0n1"],
+  ["drivetemp@0:0:0:0/temp1", "hdd", "HDD", 34.0, 60.0, 65.0, 30.0, "sda"],
+  ["jc42@0-0018/temp1", "ram", "RAM", 36.25, null, null, 2.0, null],
+  ["jc42@0-0019/temp1", "ram", "RAM", 37.5, null, null, 2.0, null],
+  ["r8169_0_500:00@0000:05:00.0/temp1", "ethernet", "Ethernet", 44.5, null, null, 2.0, null]
+ ]
+}

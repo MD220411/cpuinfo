@@ -1,0 +1,14 @@
+# Fan of the board without a speed sensor, bound to the kernel's thermal framework.
+l sys/devices/platform/pwm-fan/subsystem -> ../../../bus/platform
+l sys/devices/platform/pwm-fan/driver -> ../../../bus/platform/drivers/pwm-fan
+l sys/class/hwmon/hwmon20 -> ../../devices/platform/pwm-fan/hwmon/hwmon20
+f sys/devices/platform/pwm-fan/hwmon/hwmon20/name = pwmfan
+l sys/devices/platform/pwm-fan/hwmon/hwmon20/device -> ../..
+f sys/devices/platform/pwm-fan/hwmon/hwmon20/pwm1 = 95
+f sys/devices/platform/pwm-fan/hwmon/hwmon20/pwm1_enable = 1
+l sys/devices/platform/pwm-fan/of_node -> ../../../firmware/devicetree/base/pwm-fan
+x sys/firmware/devicetree/base/pwm-fan/cooling-levels = 000000000000007800000096000000b4000000c8000000ff
+l sys/class/thermal/cooling_device20 -> ../../devices/virtual/thermal/cooling_device20
+f sys/devices/virtual/thermal/cooling_device20/type = pwm-fan
+f sys/devices/virtual/thermal/cooling_device20/max_state = 5
+f sys/devices/virtual/thermal/cooling_device20/cur_state = 1

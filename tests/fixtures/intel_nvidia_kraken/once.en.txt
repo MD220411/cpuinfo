@@ -1,0 +1,36 @@
+12th Gen Intel(R) Core(TM) i7-12700KF
+CPU 46 °C   0 %   0 W
+NZXT Kraken 2023: Liquid 29.4 °C   Pump 2940 RPM (89 %)   Fan 1372 RPM (68 %)
+RTX 3060 64 °C   89 %   145 of 187 W   VRAM 11.5G of 12.0G   1935 MHz   Fan 64 %   PCIe to the card 0/s, back 0/s
+LLM example: 1 of 2 slots active
+RAM 7.7G of 45.7G (Cache 35.1G)   Swap 0K of 4.0G   Load average 1.0 1.1 1.2   Uptime 6:03 h
+sda reads 0/s, writes 0/s
+/ 149G of 225G   /boot/efi 6.3M of 1.0G
+enp3s0 receives 0/s, sends 0/s
+Motherboard 31-38 °C   Chipset 56 °C   SSD 28 °C
+
+Core  Threads  Temperature     Clock  Usage
+P0    0,1            31 °C  4700 MHz    0 %
+P1    2,3            30 °C  4700 MHz    0 %
+P2    4,5            33 °C  4710 MHz    0 %
+P3    6,7            31 °C  4700 MHz    0 %
+P4    8,9            46 °C  4719 MHz    0 %
+P5    10,11          31 °C  4699 MHz    0 %
+P6    12,13          36 °C  4700 MHz    0 %
+P7    14,15          36 °C  4700 MHz    0 %
+E0    16             32 °C  3599 MHz    0 %
+E1    17             32 °C  3540 MHz    0 %
+E2    18             32 °C  3599 MHz    0 %
+E3    19             32 °C  3587 MHz    0 %
+
+    PID  User        CPU%    RAM  GPU%   VRAM   Watt  Command
+   4489  user         0.0  34.6G    90  10.9G  130.6  /usr/local/bin/llama-server --model /models/example-model-q4.gguf --al
+   2741  user         0.0   452M     0   526M    0.0  /usr/bin/gnome-shell
+   2994  user         0.0  65.2M     0     0K    0.0  /usr/bin/app
+   3990  root         0.0  64.4M     0     0K    0.0  lact
+ 368707  user         0.0  48.4M     0     0K    0.0  python3
+   1975  root         0.0  45.9M     0     0K    0.0  /usr/lib/snapd/snapd
+ 156223  root         0.0  45.6M     0     0K    0.0  /usr/libexec/fwupd/fwupd
+   2898  user         0.0  44.2M     0     0K    0.0  /usr/bin/app
+   3192  user         0.0  43.7M     0     0K    0.0  /usr/bin/app
+ 156064  user         0.0  39.2M     0     0K    0.0  python3

@@ -1,0 +1,33 @@
+# Mali-G610 of an RK3588 (panthor) with devfreq, and the display controller, which is a DRM device of its own.
+# Written for the tests after the kernel documentation, not captured.
+f sys/devices/platform/fb000000.gpu/uevent = DRIVER=panthor\nOF_NAME=gpu\nOF_FULLNAME=/gpu@fb000000\nOF_COMPATIBLE_0=rockchip,rk3588-mali\nOF_COMPATIBLE_1=arm,mali-valhall-csf\nOF_COMPATIBLE_N=2\nMODALIAS=of:NgpuT(null)Crockchip,rk3588-maliCarm,mali-valhall-csf
+f sys/devices/platform/fb000000.gpu/power/runtime_status = active
+f sys/devices/platform/fb000000.gpu/power/control = auto
+d sys/bus/platform/drivers/panthor
+l sys/devices/platform/fb000000.gpu/driver -> ../../../bus/platform/drivers/panthor
+l sys/devices/platform/fb000000.gpu/subsystem -> ../../../bus/platform
+f sys/devices/platform/fb000000.gpu/drm/card1/dev = 226:1
+l sys/devices/platform/fb000000.gpu/drm/card1/device -> ../..
+l sys/class/drm/card1 -> ../../devices/platform/fb000000.gpu/drm/card1
+f sys/devices/platform/fb000000.gpu/drm/renderD128/dev = 226:128
+l sys/devices/platform/fb000000.gpu/drm/renderD128/device -> ../..
+l sys/class/drm/renderD128 -> ../../devices/platform/fb000000.gpu/drm/renderD128
+f sys/devices/platform/fb000000.gpu/devfreq/fb000000.gpu/cur_freq = 300000000
+f sys/devices/platform/fb000000.gpu/devfreq/fb000000.gpu/min_freq = 300000000
+f sys/devices/platform/fb000000.gpu/devfreq/fb000000.gpu/max_freq = 1000000000
+f sys/devices/platform/fb000000.gpu/devfreq/fb000000.gpu/governor = simple_ondemand
+l sys/devices/platform/fb000000.gpu/devfreq/fb000000.gpu/device -> ../..
+l sys/class/devfreq/fb000000.gpu -> ../../devices/platform/fb000000.gpu/devfreq/fb000000.gpu
+f sys/devices/platform/display-subsystem/uevent = DRIVER=rockchip-drm\nOF_NAME=display-subsystem\nOF_COMPATIBLE_0=rockchip,display-subsystem\nOF_COMPATIBLE_N=1
+f sys/devices/platform/display-subsystem/power/runtime_status = unsupported
+l sys/devices/platform/display-subsystem/subsystem -> ../../../bus/platform
+f sys/devices/platform/display-subsystem/drm/card0/dev = 226:0
+l sys/devices/platform/display-subsystem/drm/card0/device -> ../..
+l sys/class/drm/card0 -> ../../devices/platform/display-subsystem/drm/card0
+f sys/devices/platform/display-subsystem/drm/card0/card0-HDMI-A-1/status = connected
+f sys/devices/platform/display-subsystem/drm/card0/card0-HDMI-A-1/enabled = enabled
+l sys/class/drm/card0-HDMI-A-1 -> ../../devices/platform/display-subsystem/drm/card0/card0-HDMI-A-1
+l proc/520/fd/19 -> /dev/dri/renderD128
+f proc/520/fdinfo/19 = pos:\t0\nflags:\t02100002\nmnt_id:\t27\nino:\t728\ndrm-driver:\tpanthor\ndrm-client-id:\t3\ndrm-total-memory:\t49152 KiB\ndrm-shared-memory:\t0\ndrm-resident-memory:\t49152 KiB\ndrm-engine-panthor:\t71000000000 ns\ndrm-cycles-panthor:\t35500000000\ndrm-maxfreq-panthor:\t1000000000 Hz\ndrm-curfreq-panthor:\t300000000 Hz
+l proc/601/fd/22 -> /dev/dri/renderD128
+f proc/601/fdinfo/22 = pos:\t0\nflags:\t02100002\nmnt_id:\t27\nino:\t728\ndrm-driver:\tpanthor\ndrm-client-id:\t6\ndrm-total-memory:\t20480 KiB\ndrm-shared-memory:\t0\ndrm-resident-memory:\t20480 KiB\ndrm-engine-panthor:\t2500000000 ns\ndrm-cycles-panthor:\t1250000000\ndrm-maxfreq-panthor:\t1000000000 Hz\ndrm-curfreq-panthor:\t300000000 Hz

@@ -1,0 +1,33 @@
+# Raspberry Pi 4: one policy, one thermal zone, model name only in the last lines of /proc/cpuinfo.
+# Written by hand after the kernel documentation, not captured from a real machine.
+f proc/cpuinfo = processor\t: 0\nBogoMIPS\t: 108.00\nCPU implementer\t: 0x41\nCPU architecture\t: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd08\n\nprocessor\t: 1\nBogoMIPS\t: 108.00\nCPU implementer\t: 0x41\nCPU architecture\t: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd08\n\nprocessor\t: 2\nBogoMIPS\t: 108.00\nCPU implementer\t: 0x41\nCPU architecture\t: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd08\n\nprocessor\t: 3\nBogoMIPS\t: 108.00\nCPU implementer\t: 0x41\nCPU architecture\t: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd08\n\nRevision\t: c03114\nModel\t\t: Raspberry Pi 4 Model B Rev 1.4
+f sys/devices/system/cpu/online = 0-3
+f proc/stat = cpu  169466 4842 36606 8398074 6006 0 366 0 0 0\ncpu0 41000 1200 9000 2100000 1500 0 90 0 0 0\ncpu1 41911 1207 9101 2099679 1501 0 91 0 0 0\ncpu2 42822 1214 9202 2099358 1502 0 92 0 0 0\ncpu3 43733 1221 9303 2099037 1503 0 93 0 0 0\nintr 123456 0 9 0 0 1 0\nctxt 9876543\nbtime 1767139200\nprocesses 23456\nprocs_running 1\nprocs_blocked 0\nsoftirq 5555 1 2 3 4 5 6 7 8 9 10
+f sys/devices/system/cpu/cpu0/topology/physical_package_id = 0
+f sys/devices/system/cpu/cpu0/topology/core_id = 0
+f sys/devices/system/cpu/cpu0/topology/thread_siblings_list = 0
+f sys/devices/system/cpu/cpu1/topology/physical_package_id = 0
+f sys/devices/system/cpu/cpu1/topology/core_id = 1
+f sys/devices/system/cpu/cpu1/topology/thread_siblings_list = 1
+f sys/devices/system/cpu/cpu2/topology/physical_package_id = 0
+f sys/devices/system/cpu/cpu2/topology/core_id = 2
+f sys/devices/system/cpu/cpu2/topology/thread_siblings_list = 2
+f sys/devices/system/cpu/cpu3/topology/physical_package_id = 0
+f sys/devices/system/cpu/cpu3/topology/core_id = 3
+f sys/devices/system/cpu/cpu3/topology/thread_siblings_list = 3
+f sys/devices/system/cpu/cpufreq/policy0/related_cpus = 0 1 2 3
+f sys/devices/system/cpu/cpufreq/policy0/cpuinfo_max_freq = 1500000
+f sys/devices/system/cpu/cpufreq/policy0/scaling_cur_freq = 600000
+l sys/devices/system/cpu/cpu0/cpufreq -> ../cpufreq/policy0
+l sys/devices/system/cpu/cpu1/cpufreq -> ../cpufreq/policy0
+l sys/devices/system/cpu/cpu2/cpufreq -> ../cpufreq/policy0
+l sys/devices/system/cpu/cpu3/cpufreq -> ../cpufreq/policy0
+l sys/class/thermal/thermal_zone0 -> ../../devices/virtual/thermal/thermal_zone0
+f sys/devices/virtual/thermal/thermal_zone0/type = cpu-thermal
+f sys/devices/virtual/thermal/thermal_zone0/temp = 48686
+f sys/devices/virtual/thermal/thermal_zone0/mode = enabled
+f sys/devices/virtual/thermal/thermal_zone0/trip_point_0_type = critical
+f sys/devices/virtual/thermal/thermal_zone0/trip_point_0_temp = 90000
+l sys/class/hwmon/hwmon0 -> ../../devices/virtual/thermal/thermal_zone0/hwmon0
+f sys/devices/virtual/thermal/thermal_zone0/hwmon0/name = cpu_thermal
+f sys/devices/virtual/thermal/thermal_zone0/hwmon0/temp1_input = 48686

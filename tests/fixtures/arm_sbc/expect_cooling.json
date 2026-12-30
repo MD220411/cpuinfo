@@ -1,0 +1,17 @@
+{
+ "liquid": null,
+ "devices": {
+  "pwmfan@pwm-fan": {
+   "name": "Fan (pwm-fan)",
+   "class": "board",
+   "controllable": false,
+   "tested": "untested",
+   "hints": ["kernel_thermal"],
+   "lcd": null,
+   "liquid": null,
+   "channels": {
+    "fan1": ["unknown", false, "manual_only", null, 37.3, false, 50, "kernel_thermal"]
+   }
+  }
+ }
+}

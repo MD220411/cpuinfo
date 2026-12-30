@@ -1,0 +1,61 @@
+Intel(R) Xeon(R) Gold 6226R CPU @ 2.90GHz
+CPU 62 °C   0 %   0 W
+RTX A6000 #1 71 °C   98 %   241 of 300 W   VRAM 41.0G of 48.0G   1455 MHz   Fan 62 %   PCIe to the card 303M/s, back 117M/s
+RTX A6000 #2 76 °C   91 %   241 of 300 W   VRAM 40.0G of 48.0G   1455 MHz   Fan 62 %   PCIe to the card 303M/s, back 117M/s
+Tesla V100-PCIE-32GB 64 °C   98 %   212 of 250 W   VRAM 30.0G of 32.0G   1380 MHz   PCIe to the card 303M/s, back 117M/s
+RTX A5000 68 °C   95 %   199 of 230 W   VRAM 22.0G of 24.0G   1455 MHz   Fan 62 %   PCIe to the card 303M/s, back 117M/s
+RAM 110G of 376G (Cache 208G)   Swap 0K of 8.0G   Load average 12.4 11.8 11.2   Uptime 30 d 0:00 h
+nvme0n1 reads 0/s, writes 0/s
+nvme1n1 reads 0/s, writes 0/s
+sda reads 0/s, writes 0/s
+sdb reads 0/s, writes 0/s
+/data 4.8T of 6.8T   /scratch 100G of 3.4T   / 70.0G of 220G   /boot/efi 10.0M of 500M
+eno1 receives 0/s, sends 0/s
+eno2 receives 0/s, sends 0/s
+NVMe 45-52 °C
+
+Core  Threads  Temperature     Clock  Usage
+C0    0,32           51 °C  3300 MHz    0 %
+C1    1,33           52 °C  3301 MHz    0 %
+C2    2,34           53 °C  3302 MHz    0 %
+C3    3,35           54 °C  3303 MHz    0 %
+C4    4,36           51 °C  3304 MHz    0 %
+C5    5,37           52 °C  3305 MHz    0 %
+C6    6,38           53 °C  3306 MHz    0 %
+C7    7,39           54 °C  3307 MHz    0 %
+C8    8,40           51 °C  3308 MHz    0 %
+C9    9,41           52 °C  3309 MHz    0 %
+C10   10,42          53 °C  3310 MHz    0 %
+C11   11,43          54 °C  3311 MHz    0 %
+C12   12,44          51 °C  3312 MHz    0 %
+C13   13,45          52 °C  3313 MHz    0 %
+C14   14,46          53 °C  3314 MHz    0 %
+C15   15,47          54 °C  3315 MHz    0 %
+C16   16,48          58 °C  3316 MHz    0 %
+C17   17,49          59 °C  3317 MHz    0 %
+C18   18,50          60 °C  3318 MHz    0 %
+C19   19,51          61 °C  3319 MHz    0 %
+C20   20,52          58 °C  3320 MHz    0 %
+C21   21,53          59 °C  3321 MHz    0 %
+C22   22,54          60 °C  3322 MHz    0 %
+C23   23,55          61 °C  3323 MHz    0 %
+C24   24,56          58 °C  3324 MHz    0 %
+C25   25,57          59 °C  3325 MHz    0 %
+C26   26,58          60 °C  3326 MHz    0 %
+C27   27,59          61 °C  3327 MHz    0 %
+C28   28,60          58 °C  3328 MHz    0 %
+C29   29,61          59 °C  3329 MHz    0 %
+C30   30,62          60 °C  3330 MHz    0 %
+C31   31,63          61 °C  3331 MHz    0 %
+
+    PID  User        CPU%    RAM  GPU%   VRAM   Watt  Command
+  50307  ops          0.0  20.9G    97  21.5G  192.7  /data/venv/bin/python3 train.py --rank 3 --world-size 4 --data /data/s
+  50306  ops          0.0  20.8G    97  39.5G  234.1  /data/venv/bin/python3 train.py --rank 2 --world-size 4 --data /data/s
+  50305  ops          0.0  20.6G    97  29.5G  205.6  /data/venv/bin/python3 train.py --rank 1 --world-size 4 --data /data/s
+  50304  ops          0.0  20.5G    97  40.5G  234.1  /data/venv/bin/python3 train.py --rank 0 --world-size 4 --data /data/s
+  50308  ops          0.0   1.9G     0     0K    0.0  /data/venv/bin/python3 train.py --rank 0 --loader 0
+  50309  ops          0.0   1.9G     0     0K    0.0  /data/venv/bin/python3 train.py --rank 0 --loader 1
+  50310  ops          0.0   1.9G     0     0K    0.0  /data/venv/bin/python3 train.py --rank 0 --loader 2
+  50311  ops          0.0   1.9G     0     0K    0.0  /data/venv/bin/python3 train.py --rank 1 --loader 0
+  50312  ops          0.0   1.9G     0     0K    0.0  /data/venv/bin/python3 train.py --rank 1 --loader 1
+  50313  ops          0.0   1.9G     0     0K    0.0  /data/venv/bin/python3 train.py --rank 1 --loader 2

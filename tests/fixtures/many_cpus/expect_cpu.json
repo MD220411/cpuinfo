@@ -1,0 +1,33 @@
+{
+ "modell": "AMD EPYC 9754 128-Core Processor",
+ "hersteller": "amd",
+ "familie": 25,
+ "virtuell": false,
+ "pakete": 1,
+ "threads": 256,
+ "arten": {
+  "C": 128
+ },
+ "max_mhz": {
+  "C0": null
+ },
+ "mhz": {
+  "C0": null
+ },
+ "quelle": "k10temp",
+ "verlaesslich": true,
+ "je_kern": false,
+ "temp": 57.0,
+ "paket_temp": 57.0,
+ "regel": 57.0,
+ "warm": 85,
+ "kritisch": 95,
+ "geraten": true,
+ "kern_temp": {},
+ "gruppen": {},
+ "strom": null,
+ "zaehler": [],
+ "grenze": null,
+ "limit": null,
+ "nennwert": null
+}

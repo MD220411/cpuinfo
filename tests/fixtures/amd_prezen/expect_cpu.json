@@ -1,0 +1,36 @@
+{
+ "modell": "AMD FX(tm)-8350 Eight-Core Processor",
+ "hersteller": "amd",
+ "familie": 21,
+ "virtuell": false,
+ "pakete": 1,
+ "threads": 8,
+ "arten": {
+  "C": 8
+ },
+ "max_mhz": {
+  "C0": null
+ },
+ "mhz": {
+  "C0": 3000
+ },
+ "quelle": "k10temp",
+ "verlaesslich": true,
+ "je_kern": false,
+ "temp": 21.25,
+ "paket_temp": 21.25,
+ "regel": 21.25,
+ "warm": 60,
+ "kritisch": 70,
+ "geraten": true,
+ "kern_temp": {},
+ "gruppen": {},
+ "strom": "fam15h",
+ "zaehler": [],
+ "grenze": null,
+ "limit": null,
+ "nennwert": null,
+ "watt": {
+  "package": 48.3
+ }
+}

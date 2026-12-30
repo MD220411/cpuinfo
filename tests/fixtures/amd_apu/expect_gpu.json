@@ -1,0 +1,32 @@
+{
+ "gpus": [
+  {
+   "id": "0000:33:00.0",
+   "index": 0,
+   "name": "Radeon 680M",
+   "kurz": "GPU",
+   "hersteller": "amd",
+   "treiber": "amdgpu",
+   "art": "igpu",
+   "schlaeft": false,
+   "geteilt": true,
+   "heiss": 100,
+   "auslastung": 37,
+   "speicher_last": null,
+   "vram": 1048576000,
+   "vram_gesamt": null,
+   "temp": 54.0,
+   "temp_hotspot": null,
+   "watt": 5.12,
+   "watt_grenze": null,
+   "takt": 1100,
+   "takt_max": 2200,
+   "vram_takt": null,
+   "luefter_liste": [],
+   "pcie": null,
+   "pcie_max": null,
+   "pcie_fehler": null,
+   "drossel_codes": ["thermal"]
+  }
+ ]
+}

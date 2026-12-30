@@ -1,0 +1,11 @@
+{
+ "platten": ["mmcblk0"],
+ "netze": ["end0"],
+ "netz_info": {"end0": "1 Gbit/s  192.0.2.40"},
+ "dateisysteme": [
+  ["/", 15032385536, 62277025792]
+ ],
+ "ram": {"gesamt": 8235515904, "puffer": 1845493760, "belegt": 1021313024, "swap_gesamt": 4117753856, "swap_belegt": 0},
+ "engpass": {},
+ "sensoren": []
+}

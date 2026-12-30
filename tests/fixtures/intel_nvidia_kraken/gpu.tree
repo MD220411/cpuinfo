@@ -1,0 +1,45 @@
+# Captured by tools/snapshot_tree.py. Identifying values are masked; numbers are renumbered.
+f proc/driver/nvidia/version = NVRM version: NVIDIA UNIX Open Kernel Module for x86_64  620.73.04  Release Build  (dvs-builder@U22-I3-C08-04-1)  Sat Nov 14 00:32:02 UTC 2026\nGCC version:  gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1) 
+d sys/bus/pci
+d sys/bus/pci/drivers/nvidia
+d sys/bus/pci/drivers/pcieport
+d sys/class/drm
+l sys/class/drm/card1 -> ../../devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1
+l sys/class/drm/renderD128 -> ../../devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/renderD128
+d sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0
+f sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/boot_vga = 1
+f sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/class = 0x030000
+f sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/current_link_speed = 16.0 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/current_link_width = 16
+f sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/device = 0x2504
+l sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/driver -> ../../../../bus/pci/drivers/nvidia
+f sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1/dev = 226:1
+l sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1/device -> ../../../0000:01:00.0
+l sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1/subsystem -> ../../../../../../class/drm
+f sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/renderD128/dev = 226:128
+l sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/renderD128/device -> ../../../0000:01:00.0
+l sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/renderD128/subsystem -> ../../../../../../class/drm
+f sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/max_link_speed = 16.0 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/max_link_width = 16
+f sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/power/control = auto
+f sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/power/runtime_status = active
+f sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/revision = 0xa1
+l sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/subsystem -> ../../../../bus/pci
+f sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/subsystem_device = 0x881d
+f sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/subsystem_vendor = 0x1043
+f sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/uevent = DRIVER=nvidia\nPCI_CLASS=30000\nPCI_ID=10DE:2504\nPCI_SUBSYS_ID=1043:881D\nPCI_SLOT_NAME=0000:01:00.0\nMODALIAS=pci:v000010DEd00002504sv00001043sd0000881Dbc03sc00i00
+f sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/vendor = 0x10de
+f sys/devices/pci0000:00/0000:00:01.0/class = 0x060400
+f sys/devices/pci0000:00/0000:00:01.0/current_link_speed = 16.0 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:01.0/current_link_width = 16
+f sys/devices/pci0000:00/0000:00:01.0/device = 0x460d
+l sys/devices/pci0000:00/0000:00:01.0/driver -> ../../../bus/pci/drivers/pcieport
+f sys/devices/pci0000:00/0000:00:01.0/max_link_speed = 32.0 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:01.0/max_link_width = 16
+f sys/devices/pci0000:00/0000:00:01.0/power/control = auto
+f sys/devices/pci0000:00/0000:00:01.0/power/runtime_status = active
+f sys/devices/pci0000:00/0000:00:01.0/revision = 0x02
+l sys/devices/pci0000:00/0000:00:01.0/subsystem -> ../../../bus/pci
+f sys/devices/pci0000:00/0000:00:01.0/subsystem_device = 0x7d25
+f sys/devices/pci0000:00/0000:00:01.0/subsystem_vendor = 0x1462
+f sys/devices/pci0000:00/0000:00:01.0/vendor = 0x8086

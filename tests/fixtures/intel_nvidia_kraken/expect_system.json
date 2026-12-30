@@ -1,0 +1,15 @@
+{
+ "platten": ["sda"],
+ "netze": ["enp3s0"],
+ "netz_info": {"enp3s0": "1 Gbit/s  192.0.2.1"},
+ "dateisysteme": [
+  ["/", 160252403712, 241431900160],
+  ["/boot/efi", 6606848, 1071624192]
+ ],
+ "ram": {"gesamt": 49017040896, "puffer": 37726031872, "belegt": 8313643008, "swap_gesamt": 4294963200, "swap_belegt": 0},
+ "engpass": {"cpu": 0.0, "memory": 0.0, "io": 0.0},
+ "sensoren": [
+  ["acpitz@thermal_zone30/temp1", "acpi", "System (ACPI)", null, null, null, 2.0, null],
+  ["drivetemp@3:0:0:0/temp1", "ssd", "SSD", 28.0, 70.0, 70.0, 30.0, "sda"]
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "modell": "AMD Ryzen Threadripper 2950X 16-Core Processor",
+ "hersteller": "amd",
+ "familie": 23,
+ "virtuell": false,
+ "pakete": 1,
+ "threads": 32,
+ "arten": {
+  "C": 16
+ },
+ "max_mhz": {
+  "C0": null
+ },
+ "mhz": {
+  "C0": 3000
+ },
+ "quelle": "k10temp",
+ "verlaesslich": true,
+ "je_kern": false,
+ "temp": 43.5,
+ "paket_temp": 43.5,
+ "regel": 68.0,
+ "warm": 58,
+ "kritisch": 68,
+ "geraten": true,
+ "kern_temp": {},
+ "gruppen": {},
+ "strom": null,
+ "zaehler": [],
+ "grenze": null,
+ "limit": null,
+ "nennwert": null
+}

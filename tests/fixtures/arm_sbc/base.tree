@@ -1,0 +1,28 @@
+# ARM board: RK3588 (4 x Cortex-A55, 4 x Cortex-A76), no 'model name' line, no DMI; the model comes from the device tree.
+# Owns: the CPU list, DMI, os-release, /proc/cpuinfo, uptime, loadavg and everything below fake/ (DESIGN 2.4).
+# The other manifests of this machine must fit: network interfaces as in fake/addr, mount points as in
+# fake/statvfs, processes only with the numbers of pids.txt, uid 1000 is the user.
+f etc/hostname = host
+f etc/os-release = PRETTY_NAME="Armbian 24.11.1 bookworm"\nNAME="Debian GNU/Linux"\nVERSION_ID="12"\nVERSION_CODENAME=bookworm\nID=debian\nARMBIAN_PRETTY_NAME="Armbian 24.11.1 bookworm"
+f fake/uid = 1000
+f fake/now = 1767225600.000
+f fake/passwd = 0 root\n1000 pi\n81 dbus\n102 systemd-network\n65534 nobody
+f fake/groups = root 0\nwheel 10 member\nvideo 44\nplugdev 46\ninput 104\npi 1000 member
+f fake/statvfs = / 62277025792 47244640256
+f fake/addr/end0 = 192.0.2.40
+f proc/cpuinfo = processor\t: 0\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 1\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 2\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 3\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 4\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x4\nCPU part\t: 0xd0b\nCPU revision\t: 0\n\nprocessor\t: 5\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x4\nCPU part\t: 0xd0b\nCPU revision\t: 0\n\nprocessor\t: 6\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x4\nCPU part\t: 0xd0b\nCPU revision\t: 0\n\nprocessor\t: 7\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x4\nCPU part\t: 0xd0b\nCPU revision\t: 0\n
+f proc/loadavg = 0.08 0.05 0.01 1/210 4321
+f proc/uptime = 432000.00 3400000.00
+f proc/sys/kernel/osrelease = 6.12.0
+f proc/sys/kernel/ostype = Linux
+f proc/sys/kernel/pid_max = 4194304
+f proc/sys/kernel/random/boot_id = 00000000-0000-4000-8000-000000000002
+f proc/version = Linux version 6.12.0 (build@example) (gcc 14.2.0, GNU ld 2.43) #1 SMP PREEMPT_DYNAMIC
+l proc/device-tree -> ../sys/firmware/devicetree/base
+x sys/firmware/devicetree/base/model = 526164786120524f434b20354200
+x sys/firmware/devicetree/base/compatible = 72616478612c726f636b2d356200726f636b636869702c726b3335383800
+f sys/devices/system/cpu/kernel_max = 8191
+f sys/devices/system/cpu/offline =
+f sys/devices/system/cpu/online = 0-7
+f sys/devices/system/cpu/possible = 0-7
+f sys/devices/system/cpu/present = 0-7

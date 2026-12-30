@@ -1,0 +1,23 @@
+{
+ "gpus": [
+  {
+   "id": "0000:01:00.0",
+   "index": 0,
+   "name": "RTX 3060",
+   "kurz": "GPU",
+   "hersteller": "nvidia",
+   "treiber": "nvidia",
+   "art": "dgpu",
+   "schlaeft": false,
+   "hinweis": "nvml_missing",
+   "treiber_version": "570.86.16",
+   "hat_prozesse": false,
+   "auslastung": null,
+   "vram": null,
+   "temp": null,
+   "watt": null,
+   "luefter_liste": [],
+   "prozesse": {}
+  }
+ ]
+}

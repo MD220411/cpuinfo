@@ -1,0 +1,27 @@
+# eMMC with boot partitions, one Ethernet port, a kernel without pressure stall information, no sensor of its own.
+f proc/meminfo = MemTotal:        8042496 kB\nMemFree:         5242880 kB\nMemAvailable:    6938009 kB\nBuffers:           81920 kB\nCached:          1638400 kB\nSwapCached:            0 kB\nActive:           819200 kB\nInactive:         819200 kB\nUnevictable:          64 kB\nMlocked:              64 kB\nSwapTotal:       4021244 kB\nSwapFree:        4021244 kB\nDirty:               812 kB\nWriteback:             0 kB\nAnonPages:        580608 kB\nMapped:           409600 kB\nShmem:             20480 kB\nKReclaimable:     103424 kB\nSlab:             204800 kB\nSReclaimable:     102400 kB\nSUnreclaim:       102400 kB\nKernelStack:        9216 kB\nPageTables:        24576 kB\nBounce:                0 kB\nCommitLimit:     8042492 kB\nCommitted_AS:    2680832 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       61440 kB\nPercpu:             8192 kB\nHugePages_Total:       4\nHugePages_Free:        4\nHugepagesize:       2048 kB
+f proc/diskstats =  179       0 mmcblk0 48000 0 2400000 900 102000 0 5100000 1500 0 88000 2400 0 0 0 0 0 0\n 179       1 mmcblk0p1 180 0 9000 900 0 0 10 1500 0 90 2400 0 0 0 0 0 0\n 179       2 mmcblk0p2 47800 0 2390000 900 101999 0 5099990 1500 0 87900 2400 0 0 0 0 0 0\n 179      32 mmcblk0boot0 4 0 200 900 0 0 0 1500 0 4 2400 0 0 0 0 0 0\n 179      64 mmcblk0boot1 4 0 200 900 0 0 0 1500 0 4 2400 0 0 0 0 0 0\n 254       0 zram0 16 0 800 900 0 0 0 1500 0 1 2400 0 0 0 0 0 0
+f proc/net/dev = Inter-|   Receive                                                |  Transmit\n face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed\n    lo: 120000 133 0 0 0 0 0 0 120000 171 0 0 0 0 0 0\n  end0: 310000000 344444 0 0 0 0 0 0 41000000 58571 0 0 0 0 0 0
+f proc/self/mounts = /dev/mmcblk0p2 / ext4 rw,noatime 0 0\n/dev/mmcblk0p2 /var/log.hdd ext4 rw,noatime 0 0
+l sys/devices/platform/fe2e0000.mmc/subsystem -> ../../../bus/platform
+l sys/devices/platform/fe2e0000.mmc/driver -> ../../../bus/platform/drivers/sdhci-dwcmshc
+l sys/block/mmcblk0 -> ../devices/platform/fe2e0000.mmc/mmc_host/mmc0/mmc0:0001/block/mmcblk0
+l sys/devices/platform/fe2e0000.mmc/mmc_host/mmc0/mmc0:0001/block/mmcblk0/device -> ../../../mmc0:0001
+f sys/devices/platform/fe2e0000.mmc/mmc_host/mmc0/mmc0:0001/block/mmcblk0/size = 122142720
+f sys/devices/platform/fe2e0000.mmc/mmc_host/mmc0/mmc0:0001/block/mmcblk0/queue/rotational = 0
+l sys/block/mmcblk0boot0 -> ../devices/platform/fe2e0000.mmc/mmc_host/mmc0/mmc0:0001/block/mmcblk0/mmcblk0boot0
+l sys/devices/platform/fe2e0000.mmc/mmc_host/mmc0/mmc0:0001/block/mmcblk0/mmcblk0boot0/device -> ../../../../mmc0:0001
+f sys/devices/platform/fe2e0000.mmc/mmc_host/mmc0/mmc0:0001/block/mmcblk0/mmcblk0boot0/size = 8192
+f sys/devices/platform/fe2e0000.mmc/mmc_host/mmc0/mmc0:0001/block/mmcblk0/mmcblk0boot0/queue/rotational = 0
+l sys/block/mmcblk0boot1 -> ../devices/platform/fe2e0000.mmc/mmc_host/mmc0/mmc0:0001/block/mmcblk0/mmcblk0boot1
+l sys/devices/platform/fe2e0000.mmc/mmc_host/mmc0/mmc0:0001/block/mmcblk0/mmcblk0boot1/device -> ../../../../mmc0:0001
+f sys/devices/platform/fe2e0000.mmc/mmc_host/mmc0/mmc0:0001/block/mmcblk0/mmcblk0boot1/size = 8192
+f sys/devices/platform/fe2e0000.mmc/mmc_host/mmc0/mmc0:0001/block/mmcblk0/mmcblk0boot1/queue/rotational = 0
+l sys/devices/platform/fe1c0000.ethernet/subsystem -> ../../../bus/platform
+l sys/devices/platform/fe1c0000.ethernet/driver -> ../../../bus/platform/drivers/rk_gmac-dwmac
+l sys/class/net/end0 -> ../../devices/platform/fe1c0000.ethernet/net/end0
+l sys/devices/platform/fe1c0000.ethernet/net/end0/device -> ../../../fe1c0000.ethernet
+f sys/devices/platform/fe1c0000.ethernet/net/end0/operstate = up
+f sys/devices/platform/fe1c0000.ethernet/net/end0/speed = 1000
+l sys/class/net/lo -> ../../devices/virtual/net/lo
+f sys/devices/virtual/net/lo/operstate = unknown

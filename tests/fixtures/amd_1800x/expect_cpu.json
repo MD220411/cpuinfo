@@ -1,0 +1,35 @@
+{
+ "modell": "AMD Ryzen 7 1800X Eight-Core Processor",
+ "hersteller": "amd",
+ "familie": 23,
+ "virtuell": false,
+ "pakete": 1,
+ "threads": 16,
+ "arten": {
+  "C": 8
+ },
+ "max_mhz": {
+  "C0": null
+ },
+ "mhz": {
+  "C0": 3000
+ },
+ "quelle": "k10temp",
+ "verlaesslich": true,
+ "je_kern": false,
+ "temp": 46.5,
+ "paket_temp": 46.5,
+ "regel": 66.5,
+ "warm": 85,
+ "kritisch": 95,
+ "geraten": true,
+ "kern_temp": {},
+ "gruppen": {},
+ "strom": "amd_energy",
+ "zaehler": [
+  "package"
+ ],
+ "grenze": null,
+ "limit": null,
+ "nennwert": null
+}

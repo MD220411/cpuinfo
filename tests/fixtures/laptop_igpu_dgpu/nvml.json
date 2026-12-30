@@ -1,0 +1,44 @@
+{
+ "cuda": 13000,
+ "driver": "580.95.05",
+ "gpus": [
+  {
+   "bdf": "0000:01:00.0",
+   "clock": [
+    210,
+    405
+   ],
+   "clock_max": [
+    2100,
+    6001
+   ],
+   "memory": [
+    4194304,
+    4294967296
+   ],
+   "name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+   "pcie": [
+    1,
+    4
+   ],
+   "pcie_max": [
+    4,
+    4
+   ],
+   "pcie_throughput": [
+    0,
+    0
+   ],
+   "power_mw": 6100,
+   "processes": [],
+   "pstate": 8,
+   "temp": 41,
+   "temp_threshold": 87,
+   "throttle": 1,
+   "util": [
+    0,
+    0
+   ]
+  }
+ ]
+}

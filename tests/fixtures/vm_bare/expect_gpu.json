@@ -1,0 +1,37 @@
+{
+ "gpus": [
+  {
+   "id": "0000:00:01.0",
+   "index": 0,
+   "name": "Virtio GPU (1af4:1050)",
+   "kurz": "GPU",
+   "hersteller": "other",
+   "treiber": "virtio-pci",
+   "art": "virtual",
+   "primaer": true,
+   "schlaeft": false,
+   "geteilt": false,
+   "hat_prozesse": false,
+   "braucht_fdinfo": false,
+   "hinweis": null,
+   "auslastung": null,
+   "speicher_last": null,
+   "vram": null,
+   "vram_gesamt": null,
+   "temp": null,
+   "watt": null,
+   "watt_grenze": null,
+   "takt": null,
+   "vram_takt": null,
+   "stufe": null,
+   "luefter": null,
+   "drehzahl": null,
+   "pcie": null,
+   "empfangen": null,
+   "gesendet": null,
+   "encoder": null,
+   "decoder": null,
+   "luefter_liste": []
+  }
+ ]
+}

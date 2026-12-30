@@ -1,0 +1,39 @@
+{
+ "liquid": 29.4,
+ "devices": {
+  "kraken2023@usb-1e71:300e#e0e3901d": {
+   "name": "NZXT Kraken 2023",
+   "class": "aio",
+   "controllable": true,
+   "tested": "verified",
+   "hints": [],
+   "lcd": [240, 240, 12302],
+   "liquid": 29.4,
+   "channels": {
+    "pump": ["pump", true, "kurve_geraet", 2940, 89.0, true, 20, ""],
+    "fan": ["fan", true, "kurve_geraet", 1372, 67.8, true, 20, ""]
+   }
+  },
+  "nct6687@nct6683.2592": {
+   "name": "Motherboard (NCT6687)",
+   "class": "board",
+   "controllable": false,
+   "tested": "monitor",
+   "hints": [],
+   "lcd": null,
+   "liquid": null,
+   "channels": {
+    "fan1": ["unknown", false, "readonly", 2948, 49.4, true, 50, "no_write_bit"],
+    "fan2": ["unknown", false, "readonly", 0, 100.0, false, 50, "no_write_bit"],
+    "fan3": ["unknown", false, "readonly", 0, 60.0, false, 50, "no_write_bit"],
+    "fan4": ["unknown", false, "readonly", 0, 60.0, false, 50, "no_write_bit"],
+    "fan5": ["unknown", false, "readonly", 0, 60.0, false, 50, "no_write_bit"],
+    "fan6": ["unknown", false, "readonly", 0, 60.0, false, 50, "no_write_bit"],
+    "fan7": ["unknown", false, "readonly", 0, 60.0, false, 50, "no_write_bit"],
+    "fan8": ["unknown", false, "readonly", 0, 60.0, false, 50, "no_write_bit"],
+    "fan9": ["unknown", false, "readonly", 0, null, false, 50, "no_pwm"],
+    "fan10": ["unknown", false, "readonly", 0, null, false, 50, "no_pwm"]
+   }
+  }
+ }
+}

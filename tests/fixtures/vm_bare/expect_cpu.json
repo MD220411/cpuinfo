@@ -1,0 +1,34 @@
+{
+ "modell": "QEMU Virtual CPU version 2.5+",
+ "hersteller": "intel",
+ "familie": 15,
+ "virtuell": true,
+ "pakete": 1,
+ "threads": 4,
+ "arten": {
+  "C": 4
+ },
+ "max_mhz": {
+  "C0": null
+ },
+ "mhz": {
+  "C0": 2400
+ },
+ "quelle": null,
+ "verlaesslich": false,
+ "je_kern": false,
+ "temp": null,
+ "paket_temp": null,
+ "regel": null,
+ "warm": 85,
+ "kritisch": 100,
+ "geraten": true,
+ "kern_temp": {},
+ "gruppen": {},
+ "strom": null,
+ "zaehler": [],
+ "grenze": null,
+ "limit": null,
+ "nennwert": null,
+ "grund": "vm"
+}

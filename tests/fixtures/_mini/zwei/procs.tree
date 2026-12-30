@@ -1,0 +1,19 @@
+# Three processes: init, one of the user, one fan-control daemon.
+f proc/1/stat = 1 (init) S 0 1 1 0 -1 4194560 100 0 0 0 7 3 0 0 20 0 1 0 500 10000000 250 18446744073709551615 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+f proc/1/comm = init
+f proc/1/status = Name:\tinit\nState:\tS (sleeping)\nPid:\t1\nUid:\t0\t0\t0\t0\nGid:\t0\t0\t0\t0\nVmHWM:\t    2000 kB\nThreads:\t1
+f proc/1/statm = 2500 250 100 10 0 300 0
+x proc/1/cmdline = 2f7573722f62696e2f696e6974002d2d666c616700
+f proc/4343/stat = 4343 (worker) S 0 4343 4343 0 -1 4194560 100 0 0 0 7 3 0 0 20 5 1 0 500 10000000 250 18446744073709551615 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+f proc/4343/comm = worker
+f proc/4343/status = Name:\tworker\nState:\tS (sleeping)\nPid:\t4343\nUid:\t1002\t1002\t1002\t1002\nGid:\t1002\t1002\t1002\t1002\nVmHWM:\t    2000 kB\nThreads:\t1
+f proc/4343/statm = 2500 250 100 10 0 300 0
+x proc/4343/cmdline = 2f7573722f62696e2f776f726b6572002d2d666c616700
+f proc/77/stat = 77 (fancontrol) S 0 77 77 0 -1 4194560 100 0 0 0 7 3 0 0 20 0 1 0 500 10000000 250 18446744073709551615 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+f proc/77/comm = fancontrol
+f proc/77/status = Name:\tfancontrol\nState:\tS (sleeping)\nPid:\t77\nUid:\t0\t0\t0\t0\nGid:\t0\t0\t0\t0\nVmHWM:\t    2000 kB\nThreads:\t1
+f proc/77/statm = 2500 250 100 10 0 300 0
+x proc/77/cmdline = 2f7573722f62696e2f66616e636f6e74726f6c002d2d666c616700
+l proc/4343/fd/3 -> /dev/dri/renderD128
+l proc/4343/fd/4 -> /dev/null
+l proc/4343/fd/5 -> /dev/dri/card1

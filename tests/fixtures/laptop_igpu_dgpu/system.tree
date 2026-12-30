@@ -1,0 +1,60 @@
+# NVMe, Wi-Fi, the ACPI placeholder zone, the battery chip, two btrfs subvolumes on one device.
+f proc/meminfo = MemTotal:       16252928 kB\nMemFree:         3145728 kB\nMemAvailable:    9381519 kB\nBuffers:            4096 kB\nCached:          6291456 kB\nSwapCached:            0 kB\nActive:          3145728 kB\nInactive:        3145728 kB\nUnevictable:          64 kB\nMlocked:              64 kB\nSwapTotal:       8388604 kB\nSwapFree:        7340028 kB\nDirty:               812 kB\nWriteback:             0 kB\nAnonPages:       3407872 kB\nMapped:          1572864 kB\nShmem:           1048576 kB\nKReclaimable:     410624 kB\nSlab:             819200 kB\nSReclaimable:     409600 kB\nSUnreclaim:       409600 kB\nKernelStack:        9216 kB\nPageTables:        24576 kB\nBounce:                0 kB\nCommitLimit:    16515068 kB\nCommitted_AS:    5417642 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       61440 kB\nPercpu:             8192 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugepagesize:       2048 kB
+f proc/pressure/cpu = some avg10=0.00 avg60=0.00 avg300=0.00 total=1000\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0
+f proc/pressure/memory = some avg10=0.31 avg60=0.00 avg300=0.00 total=1000\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0
+f proc/pressure/io = some avg10=0.00 avg60=0.00 avg300=0.00 total=1000\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0
+f proc/diskstats =  259       0 nvme0n1 420000 0 21000000 900 680000 0 34000000 1500 0 220000 2400 0 0 0 0 0 0\n 259       3 nvme0n1p3 419800 0 20990000 900 679800 0 33990000 1500 0 219000 2400 0 0 0 0 0 0\n 252       0 zram0 16 0 800 900 18000 0 900000 1500 0 700 2400 0 0 0 0 0 0
+f proc/net/dev = Inter-|   Receive                                                |  Transmit\n face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed\n    lo: 1200000 1333 0 0 0 0 0 0 1200000 1714 0 0 0 0 0 0\nenp0s31f6: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nwlp0s20f3: 734000000 815555 0 0 0 0 0 0 98000000 140000 0 0 0 0 0 0
+f proc/self/mounts = /dev/nvme0n1p3 / btrfs rw,relatime,compress=zstd:1,subvolid=257,subvol=/root 0 0\n/dev/nvme0n1p3 /home btrfs rw,relatime,compress=zstd:1,subvolid=256,subvol=/home 0 0\n/dev/nvme0n1p2 /boot ext4 rw,relatime 0 0\n/dev/nvme0n1p1 /boot/efi vfat rw,relatime 0 0\n/dev/loop0 /var/lib/snapd/snap/core22/1 squashfs ro 0 0
+l sys/devices/pci0000:00/0000:00:1d.0/0000:04:00.0/subsystem -> ../../../../bus/pci
+l sys/devices/pci0000:00/0000:00:1d.0/0000:04:00.0/driver -> ../../../../bus/pci/drivers/nvme
+f sys/devices/pci0000:00/0000:00:1d.0/0000:04:00.0/class = 0x010802
+l sys/devices/pci0000:00/0000:00:1d.0/0000:04:00.0/nvme/nvme0/subsystem -> ../../../../../../class/nvme
+f sys/devices/pci0000:00/0000:00:1d.0/0000:04:00.0/nvme/nvme0/model = Example NVMe 512GB
+l sys/block/nvme0n1 -> ../devices/pci0000:00/0000:00:1d.0/0000:04:00.0/nvme/nvme0/nvme0n1
+l sys/devices/pci0000:00/0000:00:1d.0/0000:04:00.0/nvme/nvme0/nvme0n1/device -> ../../nvme0
+f sys/devices/pci0000:00/0000:00:1d.0/0000:04:00.0/nvme/nvme0/nvme0n1/size = 1000215216
+f sys/devices/pci0000:00/0000:00:1d.0/0000:04:00.0/nvme/nvme0/nvme0n1/queue/rotational = 0
+l sys/class/hwmon/hwmon30 -> ../../devices/pci0000:00/0000:00:1d.0/0000:04:00.0/nvme/nvme0/hwmon/hwmon30
+f sys/devices/pci0000:00/0000:00:1d.0/0000:04:00.0/nvme/nvme0/hwmon/hwmon30/name = nvme
+l sys/devices/pci0000:00/0000:00:1d.0/0000:04:00.0/nvme/nvme0/hwmon/hwmon30/device -> ../../../nvme0
+f sys/devices/pci0000:00/0000:00:1d.0/0000:04:00.0/nvme/nvme0/hwmon/hwmon30/temp1_label = Composite
+f sys/devices/pci0000:00/0000:00:1d.0/0000:04:00.0/nvme/nvme0/hwmon/hwmon30/temp1_input = 38850
+f sys/devices/pci0000:00/0000:00:1d.0/0000:04:00.0/nvme/nvme0/hwmon/hwmon30/temp1_crit = 82850
+l sys/devices/pci0000:00/0000:00:1d.0/subsystem -> ../../../bus/pci
+l sys/devices/pci0000:00/0000:00:1d.0/driver -> ../../../bus/pci/drivers/pcieport
+f sys/devices/pci0000:00/0000:00:1d.0/class = 0x060400
+l sys/devices/pci0000:00/0000:00:14.3/subsystem -> ../../../bus/pci
+l sys/devices/pci0000:00/0000:00:14.3/driver -> ../../../bus/pci/drivers/iwlwifi
+f sys/devices/pci0000:00/0000:00:14.3/class = 0x028000
+l sys/class/net/wlp0s20f3 -> ../../devices/pci0000:00/0000:00:14.3/net/wlp0s20f3
+l sys/devices/pci0000:00/0000:00:14.3/net/wlp0s20f3/device -> ../../../0000:00:14.3
+f sys/devices/pci0000:00/0000:00:14.3/net/wlp0s20f3/operstate = up
+f sys/devices/pci0000:00/0000:00:14.3/net/wlp0s20f3/speed = 0
+l sys/class/hwmon/hwmon31 -> ../../devices/pci0000:00/0000:00:14.3/hwmon/hwmon31
+f sys/devices/pci0000:00/0000:00:14.3/hwmon/hwmon31/name = iwlwifi_1
+l sys/devices/pci0000:00/0000:00:14.3/hwmon/hwmon31/device -> ../../../0000:00:14.3
+f sys/devices/pci0000:00/0000:00:14.3/hwmon/hwmon31/temp1_input = 45000
+e sys/devices/pci0000:00/0000:00:14.3/net/wlp0s20f3/speed read EINVAL
+l sys/devices/pci0000:00/0000:00:1f.6/subsystem -> ../../../bus/pci
+l sys/devices/pci0000:00/0000:00:1f.6/driver -> ../../../bus/pci/drivers/e1000e
+f sys/devices/pci0000:00/0000:00:1f.6/class = 0x020000
+l sys/class/net/enp0s31f6 -> ../../devices/pci0000:00/0000:00:1f.6/net/enp0s31f6
+l sys/devices/pci0000:00/0000:00:1f.6/net/enp0s31f6/device -> ../../../0000:00:1f.6
+f sys/devices/pci0000:00/0000:00:1f.6/net/enp0s31f6/operstate = down
+f sys/devices/pci0000:00/0000:00:1f.6/net/enp0s31f6/speed = -1
+l sys/class/thermal/thermal_zone30 -> ../../devices/virtual/thermal/thermal_zone30
+f sys/devices/virtual/thermal/thermal_zone30/type = acpitz
+f sys/devices/virtual/thermal/thermal_zone30/temp = 27800
+l sys/class/hwmon/hwmon32 -> ../../devices/virtual/thermal/thermal_zone30/hwmon32
+f sys/devices/virtual/thermal/thermal_zone30/hwmon32/name = acpitz
+l sys/devices/virtual/thermal/thermal_zone30/hwmon32/device -> ../../thermal_zone30
+f sys/devices/virtual/thermal/thermal_zone30/hwmon32/temp1_input = 27800
+l sys/class/hwmon/hwmon33 -> ../../devices/LNXSYSTM:00/LNXSYBUS:00/PNP0C0A:00/power_supply/BAT0/hwmon33
+f sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0C0A:00/power_supply/BAT0/hwmon33/name = BAT0
+l sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0C0A:00/power_supply/BAT0/hwmon33/device -> ../../BAT0
+f sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0C0A:00/power_supply/BAT0/hwmon33/in0_input = 15600
+f sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0C0A:00/power_supply/BAT0/hwmon33/power1_input = 11200000
+f sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0C0A:00/power_supply/BAT0/hwmon33/temp1_input = 31200
+l sys/class/net/lo -> ../../devices/virtual/net/lo
+f sys/devices/virtual/net/lo/operstate = unknown

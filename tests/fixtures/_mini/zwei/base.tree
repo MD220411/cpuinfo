@@ -1,0 +1,14 @@
+# Tiny machine 'zwei' for the tests of paths, host and sysfs (tests/test_paths.py).
+f fake/uid = 1002
+f fake/now = 1700000000.5
+f fake/passwd = 0 root\n1002 zwei
+f fake/groups = root 0\nplugdev 46 member\nzwei 1002 member
+f fake/statvfs = / 1000000 250000\n/mnt/with space 2000 1000
+f fake/addr/eth0 = 192.0.2.7
+f proc/uptime = 1000.50 16000.00
+f proc/loadavg = 1.50 2.50 3.50 2/200 4343
+f proc/sys/kernel/random/boot_id = 00000000-0000-4000-8000-000000001002
+f sys/devices/system/cpu/online = 0-1
+f etc/os-release = ID=zwei\nPRETTY_NAME="Mini zwei"
+f fake/run/systemctl = active
+f! fake/llm/8080.http = HTTP/1.1 200 OK\nContent-Type: application/json\n\n[{"id": 0, "is_processing": false}]

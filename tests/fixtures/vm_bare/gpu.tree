@@ -1,0 +1,25 @@
+# virtio GPU of a QEMU machine: a name and nothing to measure.
+# Written for the tests after the kernel documentation, not captured.
+f sys/devices/pci0000:00/0000:00:01.0/class = 0x030000
+f sys/devices/pci0000:00/0000:00:01.0/vendor = 0x1af4
+f sys/devices/pci0000:00/0000:00:01.0/device = 0x1050
+f sys/devices/pci0000:00/0000:00:01.0/revision = 0x01
+f sys/devices/pci0000:00/0000:00:01.0/subsystem_vendor = 0x1af4
+f sys/devices/pci0000:00/0000:00:01.0/subsystem_device = 0x1100
+f sys/devices/pci0000:00/0000:00:01.0/uevent = DRIVER=virtio-pci\nPCI_CLASS=30000\nPCI_ID=1AF4:1050\nPCI_SUBSYS_ID=1AF4:1100\nPCI_SLOT_NAME=0000:00:01.0
+f sys/devices/pci0000:00/0000:00:01.0/power/runtime_status = active
+f sys/devices/pci0000:00/0000:00:01.0/power/control = on
+f sys/devices/pci0000:00/0000:00:01.0/boot_vga = 1
+l sys/devices/pci0000:00/0000:00:01.0/subsystem -> ../../../bus/pci
+l sys/bus/pci/devices/0000:00:01.0 -> ../../../devices/pci0000:00/0000:00:01.0
+d sys/bus/pci/drivers/virtio-pci
+l sys/devices/pci0000:00/0000:00:01.0/driver -> ../../../bus/pci/drivers/virtio-pci
+f sys/devices/pci0000:00/0000:00:01.0/drm/card0/dev = 226:0
+l sys/devices/pci0000:00/0000:00:01.0/drm/card0/device -> ../..
+l sys/class/drm/card0 -> ../../devices/pci0000:00/0000:00:01.0/drm/card0
+f sys/devices/pci0000:00/0000:00:01.0/drm/renderD128/dev = 226:128
+l sys/devices/pci0000:00/0000:00:01.0/drm/renderD128/device -> ../..
+l sys/class/drm/renderD128 -> ../../devices/pci0000:00/0000:00:01.0/drm/renderD128
+f sys/devices/pci0000:00/0000:00:01.0/drm/card0/card0-Virtual-1/status = connected
+f sys/devices/pci0000:00/0000:00:01.0/drm/card0/card0-Virtual-1/enabled = enabled
+l sys/class/drm/card0-Virtual-1 -> ../../devices/pci0000:00/0000:00:01.0/drm/card0/card0-Virtual-1

@@ -1,0 +1,36 @@
+12th Gen Intel(R) Core(TM) i7-1260P
+CPU 49 °C   0 %   0 W   System 11 W (battery)
+Laptop fan (ThinkPad): Fan 1 2648 RPM (38 %)
+RTX 3050 Laptop GPU: asleep
+Iris Xe 0 %   0 W   VRAM 504M   650 MHz
+RAM 7.1G of 15.5G (Cache 5.4G)   Swap 1.0G of 8.0G   Load average 0.1 0.2 0.2   Uptime 2:00 h
+nvme0n1 reads 0/s, writes 0/s
+/ 175G of 475G   /boot 324M of 1.0G   /boot/efi 20.0M of 600M
+wlp0s20f3 receives 0/s, sends 0/s
+NVMe 39 °C   Wi-Fi 45 °C   Battery 31 °C
+
+Core  Threads  Temperature     Clock  Usage
+P0    0,1            44 °C  2100 MHz    0 %
+P1    2,3            45 °C  2100 MHz    0 %
+P2    4,5            46 °C  2100 MHz    0 %
+P3    6,7            47 °C  2100 MHz    0 %
+E0    8              48 °C  1500 MHz    0 %
+E1    9              44 °C  1500 MHz    0 %
+E2    10             45 °C  1500 MHz    0 %
+E3    11             46 °C  1500 MHz    0 %
+E4    12             47 °C  1500 MHz    0 %
+E5    13             48 °C  1500 MHz    0 %
+E6    14             44 °C  1500 MHz    0 %
+E7    15             45 °C  1500 MHz    0 %
+
+    PID  User        CPU%    RAM  GPU%   VRAM   Watt  Command
+   2020  kim          0.0   520M     0   256M    0.0  /usr/lib64/firefox/firefox
+   1500  kim          0.0   330M     0   112M    0.0  /usr/bin/gnome-shell
+   2110  kim          0.0   300M     0     0K    0.0  /usr/lib64/firefox/firefox -contentproc -isForBrowser {00000000-0000-4
+   3001  kim          0.0   240M     0     0K    0.0  /usr/share/code/code
+   3120  kim          0.0   150M     0   128M    0.0  /usr/share/code/code --type=gpu-process --ozone-platform=wayland
+   1950  kim          0.0   110M     0     0K    0.0  /usr/bin/nautilus --gapplication-service
+   2300  kim          0.0  95.0M     0     0K    0.0  /usr/bin/ptyxis --gapplication-service
+   1502  kim          0.0  80.0M     0   8.0M    0.0  /usr/bin/Xwayland :0 -rootless -noreset -core
+    455  root         0.0  30.0M     0     0K    0.0  /usr/lib/systemd/systemd-journald
+   9876  kim          0.0  28.0M     0     0K    0.0  python3 -m cpuinfo

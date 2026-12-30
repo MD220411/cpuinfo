@@ -1,0 +1,56 @@
+{
+ "modell": "Radxa ROCK 5B",
+ "hersteller": "arm",
+ "familie": null,
+ "virtuell": false,
+ "pakete": 1,
+ "threads": 8,
+ "arten": {
+  "E": 4,
+  "M": 2,
+  "P": 2
+ },
+ "max_mhz": {
+  "E0": 1800,
+  "M0": 2208,
+  "P1": 2400
+ },
+ "mhz": {
+  "E3": 1008,
+  "M1": 1200,
+  "P0": 2400
+ },
+ "quelle": "zone",
+ "verlaesslich": true,
+ "je_kern": false,
+ "temp": 43.5,
+ "paket_temp": 43.5,
+ "regel": 43.5,
+ "warm": 75,
+ "kritisch": 115,
+ "geraten": false,
+ "kern_temp": {},
+ "gruppen": {
+  "soc": [
+   41.6,
+   0
+  ],
+  "bigcore0": [
+   43.5,
+   0
+  ],
+  "bigcore1": [
+   42.5,
+   0
+  ],
+  "littlecore": [
+   41.6,
+   0
+  ]
+ },
+ "strom": null,
+ "zaehler": [],
+ "grenze": null,
+ "limit": null,
+ "nennwert": null
+}

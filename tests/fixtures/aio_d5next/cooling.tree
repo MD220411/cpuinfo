@@ -1,0 +1,31 @@
+# Aquacomputer D5 Next: the pump is fan1/pwm1, one fan, liquid temperature; no pwmN_enable.
+f fake/uid = 1000
+f fake/now = 1767225600.000
+f fake/passwd = 0 root\n1000 alex
+f fake/groups = root 0\nalex 1000 member
+f proc/sys/kernel/random/boot_id = 00000000-0000-4000-8000-0000000000c0
+f proc/uptime = 3600.00 14000.00
+f sys/devices/pci0000:00/0000:00:14.0/class = 0x0c0330
+l sys/devices/pci0000:00/0000:00:14.0/subsystem -> ../../../bus/pci
+l sys/devices/pci0000:00/0000:00:14.0/usb1/subsystem -> ../../../../bus/usb
+f sys/devices/pci0000:00/0000:00:14.0/usb1/idVendor = 1d6b
+f sys/devices/pci0000:00/0000:00:14.0/usb1/idProduct = 0002
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/idVendor = 0c70
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/idProduct = f00e
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/serial = 03577-52143
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/subsystem -> ../../../../../bus/usb
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/subsystem -> ../../../../../../bus/usb
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F00E.0005/subsystem -> ../../../../../../../bus/hid
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F00E.0005/driver -> ../../../../../../../bus/hid/drivers/aquacomputer_d5next
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F00E.0005/uevent = DRIVER=aquacomputer_d5next\nHID_ID=0003:00000C70:0000F00E\nHID_UNIQ=03577-52143
+l sys/class/hwmon/hwmon20 -> ../../devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F00E.0005/hwmon/hwmon20
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F00E.0005/hwmon/hwmon20/name = d5next
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F00E.0005/hwmon/hwmon20/device -> ../..
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F00E.0005/hwmon/hwmon20/fan1_input = 2976
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F00E.0005/hwmon/hwmon20/fan1_label = Pump speed
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F00E.0005/hwmon/hwmon20/pwm1 = 153
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F00E.0005/hwmon/hwmon20/fan2_input = 845
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F00E.0005/hwmon/hwmon20/fan2_label = Fan speed
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F00E.0005/hwmon/hwmon20/pwm2 = 102
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F00E.0005/hwmon/hwmon20/temp1_input = 31250
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F00E.0005/hwmon/hwmon20/temp1_label = Coolant temp

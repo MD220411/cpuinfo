@@ -1,0 +1,41 @@
+{
+ "modell": "AMD Ryzen 7 5800X 8-Core Processor",
+ "hersteller": "amd",
+ "familie": 25,
+ "virtuell": false,
+ "pakete": 1,
+ "threads": 16,
+ "arten": {
+  "C": 8
+ },
+ "max_mhz": {
+  "C0": 4850
+ },
+ "mhz": {
+  "C0": 3800,
+  "C7": 3793
+ },
+ "quelle": "k10temp",
+ "verlaesslich": true,
+ "je_kern": false,
+ "temp": 52.25,
+ "paket_temp": 52.25,
+ "regel": 52.25,
+ "warm": 80,
+ "kritisch": 90,
+ "geraten": true,
+ "kern_temp": {},
+ "gruppen": {
+  "CCD1": [
+   47.5,
+   16
+  ]
+ },
+ "strom": "rapl",
+ "zaehler": [
+  "package"
+ ],
+ "grenze": null,
+ "limit": null,
+ "nennwert": null
+}

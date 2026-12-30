@@ -1,0 +1,35 @@
+{
+ "liquid": null,
+ "devices": {
+  "corsaircpro@usb-1b1c:0c10#739c0aef": {
+   "name": "Corsair Commander Pro",
+   "class": "hub",
+   "controllable": true,
+   "tested": "untested",
+   "hints": ["hub_mode"],
+   "lcd": null,
+   "liquid": null,
+   "channels": {
+    "fan1": ["unknown", false, "manual_only", 812, 40.0, true, 50, ""],
+    "fan2": ["unknown", false, "manual_only", 795, 40.0, true, 50, ""],
+    "fan3": ["unknown", false, "manual_only", 1204, null, true, 50, ""]
+   }
+  },
+  "nct6798@nct6775.656": {
+   "name": "Motherboard (NCT6798)",
+   "class": "board",
+   "controllable": true,
+   "tested": "untested",
+   "hints": [],
+   "lcd": null,
+   "liquid": null,
+   "channels": {
+    "fan1": ["unknown", false, "auto_restore", 1121, 42.0, true, 50, ""],
+    "fan2": ["unknown", false, "auto_restore", 0, 60.0, false, 50, ""],
+    "fan3": ["unknown", false, "auto_restore", 864, 36.1, true, 50, ""],
+    "fan4": ["unknown", false, "auto_restore", 0, 60.0, false, 50, ""],
+    "fan5": ["unknown", false, "auto_restore", 1343, 50.2, true, 50, ""]
+   }
+  }
+ }
+}

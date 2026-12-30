@@ -1,0 +1,135 @@
+# Radeon RX 6800 XT (amdgpu) behind its own PCIe switch, gpu_metrics v1.3, DRM clients with fdinfo.
+# Written for the tests after the kernel documentation, not captured.
+# The slot runs at 8 GT/s; the function itself always reports the inner link of the card (16 GT/s).
+# steam (2050) and its forked helper (2077) share one DRM client; it must count once.
+f sys/devices/pci0000:00/0000:00:03.1/class = 0x060400
+f sys/devices/pci0000:00/0000:00:03.1/vendor = 0x1022
+f sys/devices/pci0000:00/0000:00:03.1/device = 0x1483
+f sys/devices/pci0000:00/0000:00:03.1/revision = 0x00
+f sys/devices/pci0000:00/0000:00:03.1/uevent = DRIVER=pcieport\nPCI_CLASS=60400\nPCI_ID=1022:1483\nPCI_SLOT_NAME=0000:00:03.1
+f sys/devices/pci0000:00/0000:00:03.1/power/runtime_status = active
+f sys/devices/pci0000:00/0000:00:03.1/power/control = on
+f sys/devices/pci0000:00/0000:00:03.1/current_link_speed = 8.0 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:03.1/current_link_width = 16
+f sys/devices/pci0000:00/0000:00:03.1/max_link_speed = 16.0 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:03.1/max_link_width = 16
+l sys/devices/pci0000:00/0000:00:03.1/subsystem -> ../../../bus/pci
+l sys/bus/pci/devices/0000:00:03.1 -> ../../../devices/pci0000:00/0000:00:03.1
+d sys/bus/pci/drivers/pcieport
+l sys/devices/pci0000:00/0000:00:03.1/driver -> ../../../bus/pci/drivers/pcieport
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/class = 0x060400
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/vendor = 0x1002
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/device = 0x1478
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/revision = 0xc1
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/uevent = DRIVER=pcieport\nPCI_CLASS=60400\nPCI_ID=1002:1478\nPCI_SLOT_NAME=0000:0b:00.0
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/power/runtime_status = active
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/power/control = on
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/current_link_speed = 8.0 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/current_link_width = 16
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/max_link_speed = 16.0 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/max_link_width = 16
+l sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/subsystem -> ../../../../bus/pci
+l sys/bus/pci/devices/0000:0b:00.0 -> ../../../devices/pci0000:00/0000:00:03.1/0000:0b:00.0
+d sys/bus/pci/drivers/pcieport
+l sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/driver -> ../../../../bus/pci/drivers/pcieport
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/class = 0x060400
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/vendor = 0x1002
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/device = 0x1479
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/revision = 0x00
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/uevent = PCI_CLASS=60400\nPCI_ID=1002:1479\nPCI_SLOT_NAME=0000:0c:00.0
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/power/runtime_status = active
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/power/control = on
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/current_link_speed = 16.0 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/current_link_width = 16
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/max_link_speed = 16.0 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/max_link_width = 16
+l sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/subsystem -> ../../../../../bus/pci
+l sys/bus/pci/devices/0000:0c:00.0 -> ../../../devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/class = 0x030000
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/vendor = 0x1002
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/device = 0x73bf
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/revision = 0xc1
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/subsystem_vendor = 0x1da2
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/subsystem_device = 0x438e
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/uevent = DRIVER=amdgpu\nPCI_CLASS=30000\nPCI_ID=1002:73BF\nPCI_SUBSYS_ID=1DA2:438E\nPCI_SLOT_NAME=0000:0d:00.0
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/power/runtime_status = active
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/power/control = on
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/boot_vga = 1
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/current_link_speed = 16.0 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/current_link_width = 16
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/max_link_speed = 16.0 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/max_link_width = 16
+l sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/subsystem -> ../../../../../../bus/pci
+l sys/bus/pci/devices/0000:0d:00.0 -> ../../../devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0
+d sys/bus/pci/drivers/amdgpu
+l sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/driver -> ../../../../../../bus/pci/drivers/amdgpu
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/drm/card1/dev = 226:1
+l sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/drm/card1/device -> ../..
+l sys/class/drm/card1 -> ../../devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/drm/card1
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/drm/renderD128/dev = 226:128
+l sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/drm/renderD128/device -> ../..
+l sys/class/drm/renderD128 -> ../../devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/drm/renderD128
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/drm/card1/card1-DP-1/status = connected
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/drm/card1/card1-DP-1/enabled = enabled
+l sys/class/drm/card1-DP-1 -> ../../devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/drm/card1/card1-DP-1
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/drm/card1/card1-HDMI-A-1/status = disconnected
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/drm/card1/card1-HDMI-A-1/enabled = disabled
+l sys/class/drm/card1-HDMI-A-1 -> ../../devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/drm/card1/card1-HDMI-A-1
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/gpu_busy_percent = 97
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/mem_busy_percent = 41
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/mem_info_vram_used = 9126805504
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/mem_info_vram_total = 17163091968
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/mem_info_gtt_used = 214958080
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/mem_info_gtt_total = 16777216000
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/pcie_replay_count = 3
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/pp_dpm_sclk = 0: 500Mhz \n1: 2310Mhz *\n2: 2575Mhz 
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/pcie_bw = reading this file blocks for a second
+x sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/gpu_metrics = 7800010334003d003a00370030003200610029000000ec00ffffffffffffffff00004f91944e00000109b004e80300000000000000000609b004e803000000000000000001000000c80510005000ffff0100000001000000ffffffffffffffff0100000000000000ffff7e044605ffff0100000000000000
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/name = amdgpu
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/temp1_label = edge
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/temp1_input = 52000
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/temp1_crit = 100000
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/temp2_label = junction
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/temp2_input = 61000
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/temp2_crit = 110000
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/temp3_label = mem
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/temp3_input = 58000
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/temp3_crit = 100000
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/fan1_input = 1480
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/pwm1 = 107
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/pwm1_enable = 2
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/power1_label = PPT
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/power1_average = 236000000
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/power1_cap = 272000000
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/power1_cap_min = 0
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/power1_cap_max = 312000000
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/freq1_label = sclk
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/freq1_input = 2310000000
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/freq2_label = mclk
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/freq2_input = 1000000000
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/in0_label = vddgfx
+f sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/in0_input = 1150
+l sys/devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10/device -> ../..
+l sys/class/hwmon/hwmon10 -> ../../devices/pci0000:00/0000:00:03.1/0000:0b:00.0/0000:0c:00.0/0000:0d:00.0/hwmon/hwmon10
+l proc/1100/fd/14 -> /dev/dri/card1
+f proc/1100/fdinfo/14 = pos:\t0\nflags:\t02100002\nmnt_id:\t27\nino:\t601\ndrm-driver:\tamdgpu\ndrm-client-id:\t12\ndrm-pdev:\t0000:0d:00.0\npasid:\t32770\ndrm-total-vram:\t196608 KiB\ndrm-shared-vram:\t0\ndrm-resident-vram:\t196608 KiB\ndrm-resident-gtt:\t20480 KiB\ndrm-memory-vram:\t196608 KiB\ndrm-memory-gtt: \t20480 KiB\ndrm-memory-cpu: \t0 KiB\ndrm-engine-gfx:\t512000000000 ns
+l proc/1100/fd/15 -> /dev/dri/renderD128
+f proc/1100/fdinfo/15 = pos:\t0\nflags:\t02100002\nmnt_id:\t27\nino:\t728\ndrm-driver:\tamdgpu\ndrm-client-id:\t13\ndrm-pdev:\t0000:0d:00.0\npasid:\t32770\ndrm-total-vram:\t4096 KiB\ndrm-shared-vram:\t0\ndrm-resident-vram:\t4096 KiB\ndrm-resident-gtt:\t0 KiB\ndrm-memory-vram:\t4096 KiB\ndrm-memory-gtt: \t0 KiB\ndrm-memory-cpu: \t0 KiB
+l proc/1100/fd/3 -> /dev/input/event3
+f proc/1100/fdinfo/3 = pos:\t0\nflags:\t0100002\nmnt_id:\t15\nino:\t77
+l proc/1287/fd/9 -> /dev/dri/renderD128
+f proc/1287/fdinfo/9 = pos:\t0\nflags:\t02100002\nmnt_id:\t27\nino:\t728\ndrm-driver:\tamdgpu\ndrm-client-id:\t21\ndrm-pdev:\t0000:0d:00.0\npasid:\t32770\ndrm-total-vram:\t65536 KiB\ndrm-shared-vram:\t0\ndrm-resident-vram:\t65536 KiB\ndrm-resident-gtt:\t8192 KiB\ndrm-memory-vram:\t65536 KiB\ndrm-memory-gtt: \t8192 KiB\ndrm-memory-cpu: \t0 KiB\ndrm-engine-gfx:\t41000000000 ns
+l proc/2001/fd/47 -> /dev/dri/renderD128
+f proc/2001/fdinfo/47 = pos:\t0\nflags:\t02100002\nmnt_id:\t27\nino:\t728\ndrm-driver:\tamdgpu\ndrm-client-id:\t33\ndrm-pdev:\t0000:0d:00.0\npasid:\t32770\ndrm-total-vram:\t524288 KiB\ndrm-shared-vram:\t0\ndrm-resident-vram:\t524288 KiB\ndrm-resident-gtt:\t40960 KiB\ndrm-memory-vram:\t524288 KiB\ndrm-memory-gtt: \t40960 KiB\ndrm-memory-cpu: \t0 KiB\ndrm-engine-gfx:\t88000000000 ns
+l proc/2050/fd/61 -> /dev/dri/renderD128
+f proc/2050/fdinfo/61 = pos:\t0\nflags:\t02100002\nmnt_id:\t27\nino:\t728\ndrm-driver:\tamdgpu\ndrm-client-id:\t40\ndrm-pdev:\t0000:0d:00.0\npasid:\t32770\ndrm-total-vram:\t131072 KiB\ndrm-shared-vram:\t0\ndrm-resident-vram:\t131072 KiB\ndrm-resident-gtt:\t4096 KiB\ndrm-memory-vram:\t131072 KiB\ndrm-memory-gtt: \t4096 KiB\ndrm-memory-cpu: \t0 KiB\ndrm-engine-gfx:\t9000000000 ns
+l proc/2077/fd/61 -> /dev/dri/renderD128
+f proc/2077/fdinfo/61 = pos:\t0\nflags:\t02100002\nmnt_id:\t27\nino:\t728\ndrm-driver:\tamdgpu\ndrm-client-id:\t40\ndrm-pdev:\t0000:0d:00.0\npasid:\t32770\ndrm-total-vram:\t131072 KiB\ndrm-shared-vram:\t0\ndrm-resident-vram:\t131072 KiB\ndrm-resident-gtt:\t4096 KiB\ndrm-memory-vram:\t131072 KiB\ndrm-memory-gtt: \t4096 KiB\ndrm-memory-cpu: \t0 KiB\ndrm-engine-gfx:\t9000000000 ns
+l proc/2101/fd/23 -> /dev/dri/renderD128
+f proc/2101/fdinfo/23 = pos:\t0\nflags:\t02100002\nmnt_id:\t27\nino:\t728\ndrm-driver:\tamdgpu\ndrm-client-id:\t52\ndrm-pdev:\t0000:0d:00.0\npasid:\t32770\ndrm-total-vram:\t6291456 KiB\ndrm-shared-vram:\t0\ndrm-resident-vram:\t6291456 KiB\ndrm-resident-gtt:\t122880 KiB\ndrm-memory-vram:\t6291456 KiB\ndrm-memory-gtt: \t122880 KiB\ndrm-memory-cpu: \t0 KiB\ndrm-engine-gfx:\t3600000000000 ns\ndrm-engine-compute:\t12000000000 ns
+l proc/2101/fd/24 -> /dev/dri/renderD128
+f proc/2101/fdinfo/24 = pos:\t0\nflags:\t02100002\nmnt_id:\t27\nino:\t728\ndrm-driver:\tamdgpu\ndrm-client-id:\t52\ndrm-pdev:\t0000:0d:00.0\npasid:\t32770\ndrm-total-vram:\t6291456 KiB\ndrm-shared-vram:\t0\ndrm-resident-vram:\t6291456 KiB\ndrm-resident-gtt:\t122880 KiB\ndrm-memory-vram:\t6291456 KiB\ndrm-memory-gtt: \t122880 KiB\ndrm-memory-cpu: \t0 KiB\ndrm-engine-gfx:\t3600000000000 ns\ndrm-engine-compute:\t12000000000 ns
+l proc/2345/fd/5 -> /dev/dri/renderD128
+f proc/2345/fdinfo/5 = pos:\t0\nflags:\t02100002\nmnt_id:\t27\nino:\t728\ndrm-driver:\tamdgpu\ndrm-client-id:\t60\ndrm-pdev:\t0000:0d:00.0\npasid:\t32770\ndrm-total-vram:\t1048576 KiB\ndrm-shared-vram:\t0\ndrm-resident-vram:\t1048576 KiB\ndrm-resident-gtt:\t2048 KiB\ndrm-memory-vram:\t1048576 KiB\ndrm-memory-gtt: \t2048 KiB\ndrm-memory-cpu: \t0 KiB\ndrm-engine-compute:\t77000000000 ns
+f usr/share/libdrm/amdgpu.ids = # List of AMDGPU IDs (excerpt for the tests)\n#\n# Syntax:\n# device_id,\trevision_id,\tproduct_name        <-- single tab after comma\n\n1.0.0\n1681,\t0A,\tAMD Radeon 680M\n73BF,\tC0,\tAMD Radeon RX 6900 XT\n73BF,\tC1,\tAMD Radeon RX 6800 XT\n73BF,\tC3,\tAMD Radeon RX 6800
+f usr/share/hwdata/pci.ids = #\n#\tList of PCI ID's (excerpt for the tests)\n#\n1002  Advanced Micro Devices, Inc. [AMD/ATI]\n\t1681  Rembrandt [Radeon 680M]\n\t73bf  Navi 21 [Radeon RX 6800/6800 XT / 6900 XT]\n\t\t1002 0e3a  Radeon RX 6900 XT\n\t\t1da2 438e  NITRO+ Radeon RX 6800 XT\n\t\t1da2 440f  TOXIC RX 6900 XT\n\t73c3  Navi 22\n10de  NVIDIA Corporation\n\t0fc6  GK107 [GeForce GTX 650]\n\t11c0  GK106 [GeForce GTX 660]\n\t2504  GA106 [GeForce RTX 3060 Lite Hash Rate]\n\t25a2  GA107M [GeForce RTX 3050 Mobile]\n1af4  Red Hat, Inc.\n\t1050  Virtio 1.0 GPU\n8086  Intel Corporation\n\t46a6  Alder Lake-P GT2 [Iris Xe Graphics]\n\t56a0  DG2 [Arc A770]\n\te20b  Battlemage G21 [Arc B580]\nC 03  Display controller\n\t00  VGA compatible controller

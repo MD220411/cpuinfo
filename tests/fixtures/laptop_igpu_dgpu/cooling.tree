@@ -1,0 +1,19 @@
+# ThinkPad: thinkpad_acpi without fan_control=1, so the pwm files exist but reject every write (EPERM).
+l sys/devices/platform/thinkpad_hwmon/subsystem -> ../../../bus/platform
+l sys/devices/platform/thinkpad_hwmon/driver -> ../../../bus/platform/drivers/thinkpad_hwmon
+l sys/class/hwmon/hwmon20 -> ../../devices/platform/thinkpad_hwmon/hwmon/hwmon20
+f sys/devices/platform/thinkpad_hwmon/hwmon/hwmon20/name = thinkpad
+l sys/devices/platform/thinkpad_hwmon/hwmon/hwmon20/device -> ../..
+f sys/devices/platform/thinkpad_hwmon/hwmon/hwmon20/fan1_input = 2648
+f sys/devices/platform/thinkpad_hwmon/hwmon/hwmon20/pwm1 = 97
+f sys/devices/platform/thinkpad_hwmon/hwmon/hwmon20/pwm1_enable = 2
+f sys/devices/platform/thinkpad_hwmon/hwmon/hwmon20/temp1_input = 47000
+f sys/devices/platform/thinkpad_hwmon/hwmon/hwmon20/temp1_label = CPU
+f sys/devices/platform/thinkpad_hwmon/hwmon/hwmon20/temp2_input = 0
+f sys/devices/platform/thinkpad_hwmon/hwmon/hwmon20/temp2_label = GPU
+f sys/module/thinkpad_acpi/parameters/fan_control = N
+f sys/bus/platform/drivers/thinkpad_hwmon/fan_watchdog = 0
+m sys/module/thinkpad_acpi/parameters/fan_control 0444
+e sys/devices/platform/thinkpad_hwmon/hwmon/hwmon20/temp2_input read ENXIO
+e sys/devices/platform/thinkpad_hwmon/hwmon/hwmon20/pwm1 write EPERM
+e sys/devices/platform/thinkpad_hwmon/hwmon/hwmon20/pwm1_enable write EPERM

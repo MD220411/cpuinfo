@@ -1,0 +1,3 @@
+# Variant 'unplugged': the first of the two identical hubs is gone, the other keeps its number and id.
+- sys/class/hwmon/hwmon22
+- sys/devices/pci0000:00/0000:00:14.0/usb1/1-6

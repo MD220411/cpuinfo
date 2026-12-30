@@ -1,0 +1,21 @@
+{
+ "gpus": [
+  {
+   "id": "0000:01:00.0",
+   "index": 0,
+   "name": "RTX 3060",
+   "kurz": "GPU",
+   "hersteller": "nvidia",
+   "treiber": "nvidia",
+   "art": "dgpu",
+   "primaer": true,
+   "schlaeft": false,
+   "pcie_genau": true,
+   "pcie_fehler": 0,
+   "geteilt": false,
+   "hat_prozesse": true,
+   "braucht_fdinfo": false,
+   "hinweis": null
+  }
+ ]
+}

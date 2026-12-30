@@ -1,0 +1,88 @@
+# Iris Xe (i915) that drives the panel, and an NVIDIA card asleep (runtime_status=suspended).
+# Written for the tests after the kernel documentation, not captured.
+# nvml.json answers for the NVIDIA card as if it were awake: whoever asks would have woken it.
+f sys/devices/pci0000:00/0000:00:02.0/class = 0x030000
+f sys/devices/pci0000:00/0000:00:02.0/vendor = 0x8086
+f sys/devices/pci0000:00/0000:00:02.0/device = 0x46a6
+f sys/devices/pci0000:00/0000:00:02.0/revision = 0x0c
+f sys/devices/pci0000:00/0000:00:02.0/subsystem_vendor = 0x17aa
+f sys/devices/pci0000:00/0000:00:02.0/subsystem_device = 0x22e7
+f sys/devices/pci0000:00/0000:00:02.0/uevent = DRIVER=i915\nPCI_CLASS=30000\nPCI_ID=8086:46A6\nPCI_SUBSYS_ID=17AA:22E7\nPCI_SLOT_NAME=0000:00:02.0
+f sys/devices/pci0000:00/0000:00:02.0/power/runtime_status = active
+f sys/devices/pci0000:00/0000:00:02.0/power/control = auto
+f sys/devices/pci0000:00/0000:00:02.0/boot_vga = 1
+l sys/devices/pci0000:00/0000:00:02.0/subsystem -> ../../../bus/pci
+l sys/bus/pci/devices/0000:00:02.0 -> ../../../devices/pci0000:00/0000:00:02.0
+d sys/bus/pci/drivers/i915
+l sys/devices/pci0000:00/0000:00:02.0/driver -> ../../../bus/pci/drivers/i915
+f sys/devices/pci0000:00/0000:00:02.0/drm/card1/dev = 226:1
+l sys/devices/pci0000:00/0000:00:02.0/drm/card1/device -> ../..
+l sys/class/drm/card1 -> ../../devices/pci0000:00/0000:00:02.0/drm/card1
+f sys/devices/pci0000:00/0000:00:02.0/drm/renderD128/dev = 226:128
+l sys/devices/pci0000:00/0000:00:02.0/drm/renderD128/device -> ../..
+l sys/class/drm/renderD128 -> ../../devices/pci0000:00/0000:00:02.0/drm/renderD128
+f sys/devices/pci0000:00/0000:00:02.0/drm/card1/card1-eDP-1/status = connected
+f sys/devices/pci0000:00/0000:00:02.0/drm/card1/card1-eDP-1/enabled = enabled
+l sys/class/drm/card1-eDP-1 -> ../../devices/pci0000:00/0000:00:02.0/drm/card1/card1-eDP-1
+f sys/devices/pci0000:00/0000:00:02.0/drm/card1/card1-DP-1/status = disconnected
+f sys/devices/pci0000:00/0000:00:02.0/drm/card1/card1-DP-1/enabled = disabled
+l sys/class/drm/card1-DP-1 -> ../../devices/pci0000:00/0000:00:02.0/drm/card1/card1-DP-1
+f sys/devices/pci0000:00/0000:00:02.0/drm/card1/gt/gt0/rps_act_freq_mhz = 650
+f sys/devices/pci0000:00/0000:00:02.0/drm/card1/gt/gt0/rps_cur_freq_mhz = 700
+f sys/devices/pci0000:00/0000:00:02.0/drm/card1/gt/gt0/rps_RP0_freq_mhz = 1400
+f sys/devices/pci0000:00/0000:00:02.0/drm/card1/gt/gt0/rps_RPn_freq_mhz = 100
+f sys/devices/pci0000:00/0000:00:02.0/drm/card1/gt/gt0/rc6_residency_ms = 6480000
+f sys/devices/pci0000:00/0000:00:02.0/drm/card1/gt_act_freq_mhz = 650
+f sys/devices/pci0000:00/0000:00:02.0/drm/card1/gt_RP0_freq_mhz = 1400
+f sys/devices/pci0000:00/0000:00:02.0/drm/card1/power/rc6_residency_ms = 6480000
+f sys/devices/pci0000:00/0000:00:06.0/class = 0x060400
+f sys/devices/pci0000:00/0000:00:06.0/vendor = 0x8086
+f sys/devices/pci0000:00/0000:00:06.0/device = 0x464d
+f sys/devices/pci0000:00/0000:00:06.0/revision = 0x00
+f sys/devices/pci0000:00/0000:00:06.0/uevent = DRIVER=pcieport\nPCI_CLASS=60400\nPCI_ID=8086:464D\nPCI_SLOT_NAME=0000:00:06.0
+f sys/devices/pci0000:00/0000:00:06.0/power/runtime_status = suspended
+f sys/devices/pci0000:00/0000:00:06.0/power/control = auto
+f sys/devices/pci0000:00/0000:00:06.0/current_link_speed = 2.5 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:06.0/current_link_width = 4
+f sys/devices/pci0000:00/0000:00:06.0/max_link_speed = 16.0 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:06.0/max_link_width = 4
+l sys/devices/pci0000:00/0000:00:06.0/subsystem -> ../../../bus/pci
+l sys/bus/pci/devices/0000:00:06.0 -> ../../../devices/pci0000:00/0000:00:06.0
+d sys/bus/pci/drivers/pcieport
+l sys/devices/pci0000:00/0000:00:06.0/driver -> ../../../bus/pci/drivers/pcieport
+f sys/devices/pci0000:00/0000:00:06.0/0000:01:00.0/class = 0x030200
+f sys/devices/pci0000:00/0000:00:06.0/0000:01:00.0/vendor = 0x10de
+f sys/devices/pci0000:00/0000:00:06.0/0000:01:00.0/device = 0x25a2
+f sys/devices/pci0000:00/0000:00:06.0/0000:01:00.0/revision = 0xa1
+f sys/devices/pci0000:00/0000:00:06.0/0000:01:00.0/subsystem_vendor = 0x17aa
+f sys/devices/pci0000:00/0000:00:06.0/0000:01:00.0/subsystem_device = 0x22e7
+f sys/devices/pci0000:00/0000:00:06.0/0000:01:00.0/uevent = DRIVER=nvidia\nPCI_CLASS=30200\nPCI_ID=10DE:25A2\nPCI_SUBSYS_ID=17AA:22E7\nPCI_SLOT_NAME=0000:01:00.0
+f sys/devices/pci0000:00/0000:00:06.0/0000:01:00.0/power/runtime_status = suspended
+f sys/devices/pci0000:00/0000:00:06.0/0000:01:00.0/power/control = auto
+f sys/devices/pci0000:00/0000:00:06.0/0000:01:00.0/current_link_speed = 2.5 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:06.0/0000:01:00.0/current_link_width = 4
+f sys/devices/pci0000:00/0000:00:06.0/0000:01:00.0/max_link_speed = 16.0 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:06.0/0000:01:00.0/max_link_width = 8
+l sys/devices/pci0000:00/0000:00:06.0/0000:01:00.0/subsystem -> ../../../../bus/pci
+l sys/bus/pci/devices/0000:01:00.0 -> ../../../devices/pci0000:00/0000:00:06.0/0000:01:00.0
+d sys/bus/pci/drivers/nvidia
+l sys/devices/pci0000:00/0000:00:06.0/0000:01:00.0/driver -> ../../../../bus/pci/drivers/nvidia
+f sys/devices/pci0000:00/0000:00:06.0/0000:01:00.0/drm/card0/dev = 226:0
+l sys/devices/pci0000:00/0000:00:06.0/0000:01:00.0/drm/card0/device -> ../..
+l sys/class/drm/card0 -> ../../devices/pci0000:00/0000:00:06.0/0000:01:00.0/drm/card0
+f sys/devices/pci0000:00/0000:00:06.0/0000:01:00.0/drm/renderD129/dev = 226:129
+l sys/devices/pci0000:00/0000:00:06.0/0000:01:00.0/drm/renderD129/device -> ../..
+l sys/class/drm/renderD129 -> ../../devices/pci0000:00/0000:00:06.0/0000:01:00.0/drm/renderD129
+f proc/driver/nvidia/version = NVRM version: NVIDIA UNIX Open Kernel Module for x86_64  580.95.05  Release Build
+f proc/driver/nvidia/gpus/0000:01:00.0/information = Model: \t\t NVIDIA GeForce RTX 3050 Laptop GPU\nIRQ:   \t\t 181\nBus Type: \t PCIe\nBus Location: \t 0000:01:00.0
+l proc/1500/fd/11 -> /dev/dri/card1
+f proc/1500/fdinfo/11 = pos:\t0\nflags:\t02100002\nmnt_id:\t27\nino:\t601\ndrm-driver:\ti915\ndrm-client-id:\t4\ndrm-pdev:\t0000:00:02.0\ndrm-total-system0:\t98304 KiB\ndrm-shared-system0:\t0\ndrm-active-system0:\t0\ndrm-resident-system0:\t98304 KiB\ndrm-purgeable-system0:\t0\ndrm-resident-stolen-system0:\t0\ndrm-engine-render:\t61000000000 ns\ndrm-engine-copy:\t0 ns\ndrm-engine-video:\t0 ns\ndrm-engine-capacity-video:\t2\ndrm-engine-video-enhance:\t0 ns
+l proc/1500/fd/12 -> /dev/dri/renderD128
+f proc/1500/fdinfo/12 = pos:\t0\nflags:\t02100002\nmnt_id:\t27\nino:\t728\ndrm-driver:\ti915\ndrm-client-id:\t5\ndrm-pdev:\t0000:00:02.0\ndrm-total-system0:\t16384 KiB\ndrm-shared-system0:\t0\ndrm-active-system0:\t0\ndrm-resident-system0:\t16384 KiB\ndrm-purgeable-system0:\t0\ndrm-resident-stolen-system0:\t0\ndrm-engine-render:\t9000000000 ns\ndrm-engine-copy:\t0 ns\ndrm-engine-video:\t0 ns\ndrm-engine-capacity-video:\t2\ndrm-engine-video-enhance:\t0 ns
+l proc/1502/fd/8 -> /dev/dri/renderD128
+f proc/1502/fdinfo/8 = pos:\t0\nflags:\t02100002\nmnt_id:\t27\nino:\t728\ndrm-driver:\ti915\ndrm-client-id:\t7\ndrm-pdev:\t0000:00:02.0\ndrm-total-system0:\t8192 KiB\ndrm-shared-system0:\t0\ndrm-active-system0:\t0\ndrm-resident-system0:\t8192 KiB\ndrm-purgeable-system0:\t0\ndrm-resident-stolen-system0:\t0\ndrm-engine-render:\t400000000 ns\ndrm-engine-copy:\t0 ns\ndrm-engine-video:\t0 ns\ndrm-engine-capacity-video:\t2\ndrm-engine-video-enhance:\t0 ns
+l proc/2020/fd/55 -> /dev/dri/renderD128
+f proc/2020/fdinfo/55 = pos:\t0\nflags:\t02100002\nmnt_id:\t27\nino:\t728\ndrm-driver:\ti915\ndrm-client-id:\t9\ndrm-pdev:\t0000:00:02.0\ndrm-total-system0:\t262144 KiB\ndrm-shared-system0:\t0\ndrm-active-system0:\t0\ndrm-resident-system0:\t262144 KiB\ndrm-purgeable-system0:\t0\ndrm-resident-stolen-system0:\t0\ndrm-engine-render:\t23000000000 ns\ndrm-engine-copy:\t0 ns\ndrm-engine-video:\t5000000000 ns\ndrm-engine-capacity-video:\t2\ndrm-engine-video-enhance:\t0 ns
+l proc/3120/fd/31 -> /dev/dri/renderD128
+f proc/3120/fdinfo/31 = pos:\t0\nflags:\t02100002\nmnt_id:\t27\nino:\t728\ndrm-driver:\ti915\ndrm-client-id:\t11\ndrm-pdev:\t0000:00:02.0\ndrm-total-system0:\t131072 KiB\ndrm-shared-system0:\t0\ndrm-active-system0:\t0\ndrm-resident-system0:\t131072 KiB\ndrm-purgeable-system0:\t0\ndrm-resident-stolen-system0:\t0\ndrm-engine-render:\t12000000000 ns\ndrm-engine-copy:\t0 ns\ndrm-engine-video:\t0 ns\ndrm-engine-capacity-video:\t2\ndrm-engine-video-enhance:\t0 ns
+f usr/share/hwdata/pci.ids = #\n#\tList of PCI ID's (excerpt for the tests)\n#\n1002  Advanced Micro Devices, Inc. [AMD/ATI]\n\t1681  Rembrandt [Radeon 680M]\n\t73bf  Navi 21 [Radeon RX 6800/6800 XT / 6900 XT]\n\t\t1002 0e3a  Radeon RX 6900 XT\n\t\t1da2 438e  NITRO+ Radeon RX 6800 XT\n\t\t1da2 440f  TOXIC RX 6900 XT\n\t73c3  Navi 22\n10de  NVIDIA Corporation\n\t0fc6  GK107 [GeForce GTX 650]\n\t11c0  GK106 [GeForce GTX 660]\n\t2504  GA106 [GeForce RTX 3060 Lite Hash Rate]\n\t25a2  GA107M [GeForce RTX 3050 Mobile]\n1af4  Red Hat, Inc.\n\t1050  Virtio 1.0 GPU\n8086  Intel Corporation\n\t46a6  Alder Lake-P GT2 [Iris Xe Graphics]\n\t56a0  DG2 [Arc A770]\n\te20b  Battlemage G21 [Arc B580]\nC 03  Display controller\n\t00  VGA compatible controller

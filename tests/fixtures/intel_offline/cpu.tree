@@ -1,0 +1,28 @@
+# CPU 3 is still listed as online but its topology directory is gone; old coretemp without a package sensor.
+# Written by hand after the kernel documentation, not captured from a real machine.
+f proc/cpuinfo = processor\t: 0\nvendor_id\t: GenuineIntel\ncpu family\t: 6\nmodel name\t: Intel(R) Core(TM) i3 CPU 530 @ 2.93GHz\ncpu MHz\t: 2933.000\nphysical id\t: 0\ncore id\t: 0\nflags\t: fpu sse2\n\nprocessor\t: 1\nvendor_id\t: GenuineIntel\ncpu family\t: 6\nmodel name\t: Intel(R) Core(TM) i3 CPU 530 @ 2.93GHz\ncpu MHz\t: 2933.000\nphysical id\t: 0\ncore id\t: 1\nflags\t: fpu sse2\n\nprocessor\t: 2\nvendor_id\t: GenuineIntel\ncpu family\t: 6\nmodel name\t: Intel(R) Core(TM) i3 CPU 530 @ 2.93GHz\ncpu MHz\t: 2933.000\nphysical id\t: 0\ncore id\t: 0\nflags\t: fpu sse2
+f sys/devices/system/cpu/online = 0-3
+f proc/stat = cpu  125733 3621 27303 6299037 4503 0 273 0 0 0\ncpu0 41000 1200 9000 2100000 1500 0 90 0 0 0\ncpu1 41911 1207 9101 2099679 1501 0 91 0 0 0\ncpu2 42822 1214 9202 2099358 1502 0 92 0 0 0\nintr 123456 0 9 0 0 1 0\nctxt 9876543\nbtime 1767139200\nprocesses 23456\nprocs_running 1\nprocs_blocked 0\nsoftirq 5555 1 2 3 4 5 6 7 8 9 10
+f sys/devices/system/cpu/cpu0/topology/physical_package_id = 0
+f sys/devices/system/cpu/cpu0/topology/core_id = 0
+f sys/devices/system/cpu/cpu0/topology/thread_siblings_list = 0,2
+f sys/devices/system/cpu/cpu1/topology/physical_package_id = 0
+f sys/devices/system/cpu/cpu1/topology/core_id = 1
+f sys/devices/system/cpu/cpu1/topology/thread_siblings_list = 1
+f sys/devices/system/cpu/cpu2/topology/physical_package_id = 0
+f sys/devices/system/cpu/cpu2/topology/core_id = 0
+f sys/devices/system/cpu/cpu2/topology/thread_siblings_list = 0,2
+d sys/devices/system/cpu/cpu3
+l sys/class/hwmon/hwmon0 -> ../../devices/platform/coretemp.0/hwmon/hwmon0
+f sys/devices/platform/coretemp.0/hwmon/hwmon0/name = coretemp
+l sys/devices/platform/coretemp.0/hwmon/hwmon0/device -> ../..
+f sys/devices/platform/coretemp.0/hwmon/hwmon0/temp2_label = Core 0
+f sys/devices/platform/coretemp.0/hwmon/hwmon0/temp2_input = 38000
+f sys/devices/platform/coretemp.0/hwmon/hwmon0/temp2_max = 89000
+f sys/devices/platform/coretemp.0/hwmon/hwmon0/temp2_crit = 105000
+f sys/devices/platform/coretemp.0/hwmon/hwmon0/temp3_label = Core 1
+f sys/devices/platform/coretemp.0/hwmon/hwmon0/temp3_input = 41000
+f sys/devices/platform/coretemp.0/hwmon/hwmon0/temp3_max = 89000
+f sys/devices/platform/coretemp.0/hwmon/hwmon0/temp3_crit = 105000
+l sys/devices/platform/coretemp.0/subsystem -> ../../../bus/platform
+l sys/devices/platform/coretemp.0/driver -> ../../../bus/platform/drivers/coretemp

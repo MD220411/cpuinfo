@@ -1,0 +1,132 @@
+# Captured by tools/snapshot_tree.py. Identifying values are masked; numbers are renumbered.
+f proc/diskstats =    7       0 loop0 14 0 34 0 0 0 0 0 0 0 0 0 0 0 0 0 0\n   7       1 loop1 385 0 8226 52 0 0 0 0 0 42 52 0 0 0 0 0 0\n   7       2 loop2 44 0 704 16 0 0 0 0 0 17 16 0 0 0 0 0 0\n   7       3 loop3 46 0 712 17 0 0 0 0 0 15 17 0 0 0 0 0 0\n   7       4 loop4 49 0 726 17 0 0 0 0 0 19 17 0 0 0 0 0 0\n   7       5 loop5 96 0 5154 24 0 0 0 0 0 18 24 0 0 0 0 0 0\n   7       6 loop6 60 0 1446 37 0 0 0 0 0 20 37 0 0 0 0 0 0\n   7       7 loop7 55 0 1376 29 0 0 0 0 0 20 29 0 0 0 0 0 0\n   8       0 sda 81247 22712 66684778 129251 64242 147445 46718950 307029 0 124596 445364 0 0 0 0 12383 9083\n   8       1 sda1 151 1933 15471 88 3 0 10 8 0 75 96 0 0 0 0 0 0\n   8       2 sda2 80962 20779 66666219 129127 64238 147445 46718940 307021 0 153751 436148 0 0 0 0 0 0\n   7       8 loop8 1386 0 46588 156 0 0 0 0 0 125 156 0 0 0 0 0 0\n   7       9 loop9 1920 0 10504 58 0 0 0 0 0 62 58 0 0 0 0 0 0\n   7      10 loop10 37 0 246 17 0 0 0 0 0 18 17 0 0 0 0 0 0\n   7      11 loop11 37 0 242 16 0 0 0 0 0 16 16 0 0 0 0 0 0\n   7      12 loop12 44 0 704 14 0 0 0 0 0 15 14 0 0 0 0 0 0\n   7      14 loop14 78 0 3302 24 0 0 0 0 0 22 24 0 0 0 0 0 0\n   7      13 loop13 130 0 5028 30 0 0 0 0 0 26 30 0 0 0 0 0 0\n   7      15 loop15 44 0 702 17 0 0 0 0 0 15 17 0 0 0 0 0 0\n   7      16 loop16 49 0 772 14 0 0 0 0 0 12 14 0 0 0 0 0 0\n   7      17 loop17 56 0 748 13 0 0 0 0 0 13 13 0 0 0 0 0 0\n   7      18 loop18 43 0 1024 5 0 0 0 0 0 6 5 0 0 0 0 0 0\n   7      19 loop19 68 0 1498 14 0 0 0 0 0 14 14 0 0 0 0 0 0\n   7      20 loop20 11 0 28 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+f proc/meminfo = MemTotal:       47868204 kB\nMemFree:         2907584 kB\nMemAvailable:   39258436 kB\nBuffers:          274088 kB\nCached:         37602792 kB\nSwapCached:            0 kB\nActive:          8384144 kB\nInactive:       34905964 kB\nActive(anon):    6778392 kB\nInactive(anon):        0 kB\nActive(file):    1605752 kB\nInactive(file): 34905964 kB\nUnevictable:           0 kB\nMlocked:               0 kB\nSwapTotal:       4194300 kB\nSwapFree:        4194300 kB\nZswap:                 0 kB\nZswapped:              0 kB\nDirty:              4908 kB\nWriteback:             0 kB\nAnonPages:       5413672 kB\nMapped:         31820676 kB\nShmem:           1365404 kB\nKReclaimable:     432432 kB\nSlab:             871784 kB\nSReclaimable:     330352 kB\nSUnreclaim:       541432 kB\nKernelStack:       12688 kB\nPageTables:        38684 kB\nSecPageTables:      4168 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:    28128400 kB\nCommitted_AS:   12321032 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:      127332 kB\nVmallocChunk:          0 kB\nPercpu:            25120 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:  32305152 kB\nFilePmdMapped:  30910464 kB\nCmaTotal:              0 kB\nCmaFree:               0 kB\nUnaccepted:            0 kB\nBalloon:               0 kB\nGPUActive:             0 kB\nGPUReclaim:            0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:     2652416 kB\nDirectMap2M:    15030272 kB\nDirectMap1G:    32505856 kB
+f proc/net/dev = Inter-|   Receive                                                |  Transmit\n face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed\n    lo: 2335111583 3288949    0    0    0     0          0         0 2335111583 3288949    0    0    0     0       0          0\nenp3s0: 681272878 1181579    0 22045    0     0          0     23116 500776710 1346769    0   69    0     0       0          0
+f proc/pressure/cpu = some avg10=0.00 avg60=0.00 avg300=0.00 total=40261269\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0
+f proc/pressure/io = some avg10=0.00 avg60=0.00 avg300=0.00 total=56570499\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=55875419
+f proc/pressure/memory = some avg10=0.00 avg60=0.00 avg300=0.00 total=44\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=40
+f proc/self/mounts = /dev/sda2 / ext4 rw,relatime 0 0\n/dev/sda1 /boot/efi vfat rw,relatime,fmask=0022,dmask=0022,codepage=437,iocharset=iso8859-1,shortname=mixed,errors=remount-ro 0 0
+f proc/swaps = Filename\t\t\t\tType\t\tSize\t\tUsed\t\tPriority\n/swap.img                               file\t\t4194300\t\t0\t\t-1
+l sys/block/sda -> ../devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/block/sda
+d sys/bus/pci/drivers/ahci
+d sys/bus/pci/drivers/igc
+d sys/bus/scsi
+d sys/bus/scsi/drivers/sd
+d sys/class/block
+l sys/class/hwmon/hwmon30 -> ../../devices/virtual/thermal/thermal_zone30/hwmon30
+l sys/class/hwmon/hwmon31 -> ../../devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/hwmon/hwmon31
+d sys/class/net
+l sys/class/net/enp3s0 -> ../../devices/pci0000:00/0000:00:1c.2/0000:03:00.0/net/enp3s0
+l sys/class/thermal/thermal_zone30 -> ../../devices/virtual/thermal/thermal_zone30
+d sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/class = 0x020000
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/current_link_speed = 5.0 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/current_link_width = 1
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/device = 0x15f3
+l sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/driver -> ../../../../bus/pci/drivers/igc
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/max_link_speed = 5.0 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/max_link_width = 1
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/net/enp3s0/address = 02:00:00:00:00:01
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/net/enp3s0/carrier = 1
+l sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/net/enp3s0/device -> ../../../0000:03:00.0
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/net/enp3s0/duplex = full
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/net/enp3s0/mtu = 1500
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/net/enp3s0/operstate = up
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/net/enp3s0/speed = 1000
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/net/enp3s0/statistics/rx_bytes = 681272878
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/net/enp3s0/statistics/rx_dropped = 22045
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/net/enp3s0/statistics/rx_errors = 0
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/net/enp3s0/statistics/rx_packets = 1181579
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/net/enp3s0/statistics/tx_bytes = 500776710
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/net/enp3s0/statistics/tx_dropped = 69
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/net/enp3s0/statistics/tx_errors = 0
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/net/enp3s0/statistics/tx_packets = 1346769
+l sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/net/enp3s0/subsystem -> ../../../../../../class/net
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/net/enp3s0/type = 1
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/net/enp3s0/uevent = INTERFACE=enp3s0\nIFINDEX=2
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/power/control = on
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/power/runtime_status = active
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/revision = 0x03
+l sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/subsystem -> ../../../../bus/pci
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/subsystem_device = 0x7d25
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/subsystem_vendor = 0x1462
+f sys/devices/pci0000:00/0000:00:1c.2/0000:03:00.0/vendor = 0x8086
+f sys/devices/pci0000:00/0000:00:1c.2/class = 0x060400
+f sys/devices/pci0000:00/0000:00:1c.2/current_link_speed = 5.0 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:1c.2/current_link_width = 1
+f sys/devices/pci0000:00/0000:00:1c.2/device = 0x7aba
+l sys/devices/pci0000:00/0000:00:1c.2/driver -> ../../../bus/pci/drivers/pcieport
+f sys/devices/pci0000:00/0000:00:1c.2/max_link_speed = 8.0 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:1c.2/max_link_width = 1
+f sys/devices/pci0000:00/0000:00:1c.2/power/control = auto
+f sys/devices/pci0000:00/0000:00:1c.2/power/runtime_status = active
+f sys/devices/pci0000:00/0000:00:1c.2/revision = 0x11
+l sys/devices/pci0000:00/0000:00:1c.2/subsystem -> ../../../bus/pci
+f sys/devices/pci0000:00/0000:00:1c.2/subsystem_device = 0x7d25
+f sys/devices/pci0000:00/0000:00:1c.2/subsystem_vendor = 0x1462
+f sys/devices/pci0000:00/0000:00:1c.2/vendor = 0x8086
+l sys/devices/pci0000:00/0000:00:17.0/ata4/host3/subsystem -> ../../../../../bus/scsi
+d sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0
+l sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/block/sda/device -> ../../../3:0:0:0
+f sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/block/sda/queue/logical_block_size = 512
+f sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/block/sda/queue/rotational = 0
+f sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/block/sda/removable = 0
+f sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/block/sda/ro = 0
+f sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/block/sda/size = 488397168
+f sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/block/sda/stat =    81247    22712 66684778   129251    64242   147445 46718950   307029        0   124596   445364        0        0        0        0    12383     9083
+l sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/block/sda/subsystem -> ../../../../../../../../../class/block
+l sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/driver -> ../../../../../../../bus/scsi/drivers/sd
+l sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/hwmon/hwmon31/device -> ../../../3:0:0:0
+f sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/hwmon/hwmon31/name = drivetemp
+l sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/hwmon/hwmon31/subsystem -> ../../../../../../../../../class/hwmon
+f sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/hwmon/hwmon31/temp1_crit = 70000
+f sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/hwmon/hwmon31/temp1_highest = 40000
+f sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/hwmon/hwmon31/temp1_input = 28000
+f sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/hwmon/hwmon31/temp1_lcrit = 0
+f sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/hwmon/hwmon31/temp1_lowest = 27000
+f sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/hwmon/hwmon31/temp1_max = 70000
+f sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/hwmon/hwmon31/temp1_min = 0
+f sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/model = Samsung SSD 860 
+f sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/rev = 1B6Q
+l sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/subsystem -> ../../../../../../../bus/scsi
+f sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/type = 0
+f sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/3:0:0:0/vendor = ATA     
+l sys/devices/pci0000:00/0000:00:17.0/ata4/host3/target3:0:0/subsystem -> ../../../../../../bus/scsi
+f sys/devices/pci0000:00/0000:00:17.0/class = 0x010601
+f sys/devices/pci0000:00/0000:00:17.0/device = 0x7ae2
+l sys/devices/pci0000:00/0000:00:17.0/driver -> ../../../bus/pci/drivers/ahci
+f sys/devices/pci0000:00/0000:00:17.0/power/control = on
+f sys/devices/pci0000:00/0000:00:17.0/power/runtime_status = active
+f sys/devices/pci0000:00/0000:00:17.0/revision = 0x11
+l sys/devices/pci0000:00/0000:00:17.0/subsystem -> ../../../bus/pci
+f sys/devices/pci0000:00/0000:00:17.0/subsystem_device = 0x7d25
+f sys/devices/pci0000:00/0000:00:17.0/subsystem_vendor = 0x1462
+f sys/devices/pci0000:00/0000:00:17.0/vendor = 0x8086
+d sys/devices/virtual/thermal/thermal_zone30
+l sys/devices/virtual/thermal/thermal_zone30/hwmon30/device -> ../../thermal_zone30
+f sys/devices/virtual/thermal/thermal_zone30/hwmon30/name = acpitz
+l sys/devices/virtual/thermal/thermal_zone30/hwmon30/subsystem -> ../../../../../class/hwmon
+f sys/devices/virtual/thermal/thermal_zone30/hwmon30/temp1_input = 27800
+f sys/devices/virtual/thermal/thermal_zone30/mode = enabled
+f sys/devices/virtual/thermal/thermal_zone30/policy = step_wise
+l sys/devices/virtual/thermal/thermal_zone30/subsystem -> ../../../../class/thermal
+f sys/devices/virtual/thermal/thermal_zone30/temp = 27800
+f sys/devices/virtual/thermal/thermal_zone30/trip_point_0_hyst = 0
+f sys/devices/virtual/thermal/thermal_zone30/trip_point_0_temp = 105000
+f sys/devices/virtual/thermal/thermal_zone30/trip_point_0_type = critical
+f sys/devices/virtual/thermal/thermal_zone30/trip_point_1_hyst = 0
+f sys/devices/virtual/thermal/thermal_zone30/trip_point_1_temp = 80000
+f sys/devices/virtual/thermal/thermal_zone30/trip_point_1_type = active
+f sys/devices/virtual/thermal/thermal_zone30/trip_point_2_hyst = 0
+f sys/devices/virtual/thermal/thermal_zone30/trip_point_2_temp = 55000
+f sys/devices/virtual/thermal/thermal_zone30/trip_point_2_type = active
+f sys/devices/virtual/thermal/thermal_zone30/trip_point_3_hyst = 0
+f sys/devices/virtual/thermal/thermal_zone30/trip_point_3_temp = 50000
+f sys/devices/virtual/thermal/thermal_zone30/trip_point_3_type = active
+f sys/devices/virtual/thermal/thermal_zone30/trip_point_4_hyst = 0
+f sys/devices/virtual/thermal/thermal_zone30/trip_point_4_temp = 45000
+f sys/devices/virtual/thermal/thermal_zone30/trip_point_4_type = active
+f sys/devices/virtual/thermal/thermal_zone30/trip_point_5_hyst = 0
+f sys/devices/virtual/thermal/thermal_zone30/trip_point_5_temp = 40000
+f sys/devices/virtual/thermal/thermal_zone30/trip_point_5_type = active
+f sys/devices/virtual/thermal/thermal_zone30/type = acpitz

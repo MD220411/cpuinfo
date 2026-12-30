@@ -1,0 +1,11 @@
+{
+ "platten": ["vda"],
+ "netze": ["eth0"],
+ "netz_info": {"eth0": "192.0.2.50"},
+ "dateisysteme": [
+  ["/", 5368709120, 21474836480]
+ ],
+ "ram": {"gesamt": 4109369344, "puffer": 939524096, "belegt": 485490688, "swap_gesamt": 0, "swap_belegt": 0},
+ "engpass": {},
+ "sensoren": []
+}

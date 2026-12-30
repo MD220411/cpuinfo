@@ -1,0 +1,18 @@
+{
+ "platten": ["nvme0n1"],
+ "netze": ["wlp0s20f3"],
+ "netz_info": {"wlp0s20f3": "192.0.2.20"},
+ "dateisysteme": [
+  ["/", 187904819200, 510027366400],
+  ["/boot", 339738624, 1073741824],
+  ["/boot/efi", 20971520, 629145600]
+ ],
+ "ram": {"gesamt": 16642998272, "puffer": 5792333824, "belegt": 7629438976, "swap_gesamt": 8589930496, "swap_belegt": 1073741824},
+ "engpass": {"cpu": 0.0, "memory": 0.31, "io": 0.0},
+ "sensoren": [
+  ["nvme@nvme0/temp1", "nvme", "NVMe", 38.85, 72.85, 82.85, 10.0, "nvme0n1"],
+  ["iwlwifi_1@0000:00:14.3/temp1", "wifi", "Wi-Fi", 45.0, null, null, 2.0, null],
+  ["acpitz@thermal_zone30/temp1", "acpi", "System (ACPI)", null, null, null, 2.0, null],
+  ["BAT0@BAT0/temp1", "battery", "Battery", 31.2, null, null, 2.0, null]
+ ]
+}

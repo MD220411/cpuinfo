@@ -1,0 +1,44 @@
+{
+ "modell": "12th Gen Intel(R) Core(TM) i7-1260P",
+ "hersteller": "intel",
+ "familie": 6,
+ "virtuell": false,
+ "pakete": 1,
+ "threads": 16,
+ "arten": {
+  "P": 4,
+  "E": 8
+ },
+ "max_mhz": {
+  "P0": 4700,
+  "E0": 3400
+ },
+ "mhz": {
+  "P0": 2100,
+  "E7": 1500
+ },
+ "quelle": "coretemp",
+ "verlaesslich": true,
+ "je_kern": true,
+ "temp": 49.0,
+ "paket_temp": 49.0,
+ "regel": 48.0,
+ "warm": 85,
+ "kritisch": 100,
+ "geraten": false,
+ "kern_temp": {
+  "P0": 44.0
+ },
+ "gruppen": {},
+ "strom": "rapl",
+ "zaehler": [
+  "core",
+  "package",
+  "psys",
+  "uncore"
+ ],
+ "grenze": 28.0,
+ "limit": 28.0,
+ "nennwert": 28.0,
+ "batterie": 11.35
+}

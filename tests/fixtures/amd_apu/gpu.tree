@@ -1,0 +1,70 @@
+# Mini: Radeon 680M inside a Ryzen (gpu_metrics v2.3, shared memory). hwmon power1 is the whole package.
+# Written for the tests after the kernel documentation, not captured.
+f fake/uid = 1000
+f fake/now = 1767225600.000
+f sys/devices/pci0000:00/0000:00:08.1/class = 0x060400
+f sys/devices/pci0000:00/0000:00:08.1/vendor = 0x1022
+f sys/devices/pci0000:00/0000:00:08.1/device = 0x14b9
+f sys/devices/pci0000:00/0000:00:08.1/revision = 0x00
+f sys/devices/pci0000:00/0000:00:08.1/uevent = DRIVER=pcieport\nPCI_CLASS=60400\nPCI_ID=1022:14B9\nPCI_SLOT_NAME=0000:00:08.1
+f sys/devices/pci0000:00/0000:00:08.1/power/runtime_status = active
+f sys/devices/pci0000:00/0000:00:08.1/power/control = on
+f sys/devices/pci0000:00/0000:00:08.1/current_link_speed = 16.0 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:08.1/current_link_width = 16
+f sys/devices/pci0000:00/0000:00:08.1/max_link_speed = 16.0 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:08.1/max_link_width = 16
+l sys/devices/pci0000:00/0000:00:08.1/subsystem -> ../../../bus/pci
+l sys/bus/pci/devices/0000:00:08.1 -> ../../../devices/pci0000:00/0000:00:08.1
+d sys/bus/pci/drivers/pcieport
+l sys/devices/pci0000:00/0000:00:08.1/driver -> ../../../bus/pci/drivers/pcieport
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/class = 0x030000
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/vendor = 0x1002
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/device = 0x1681
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/revision = 0x0a
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/subsystem_vendor = 0x17aa
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/subsystem_device = 0x5096
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/uevent = DRIVER=amdgpu\nPCI_CLASS=30000\nPCI_ID=1002:1681\nPCI_SUBSYS_ID=17AA:5096\nPCI_SLOT_NAME=0000:33:00.0
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/power/runtime_status = active
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/power/control = auto
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/boot_vga = 1
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/current_link_speed = 16.0 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/current_link_width = 16
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/max_link_speed = 16.0 GT/s PCIe
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/max_link_width = 16
+l sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/subsystem -> ../../../../bus/pci
+l sys/bus/pci/devices/0000:33:00.0 -> ../../../devices/pci0000:00/0000:00:08.1/0000:33:00.0
+d sys/bus/pci/drivers/amdgpu
+l sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/driver -> ../../../../bus/pci/drivers/amdgpu
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/drm/card0/dev = 226:0
+l sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/drm/card0/device -> ../..
+l sys/class/drm/card0 -> ../../devices/pci0000:00/0000:00:08.1/0000:33:00.0/drm/card0
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/drm/renderD128/dev = 226:128
+l sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/drm/renderD128/device -> ../..
+l sys/class/drm/renderD128 -> ../../devices/pci0000:00/0000:00:08.1/0000:33:00.0/drm/renderD128
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/drm/card0/card0-eDP-1/status = connected
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/drm/card0/card0-eDP-1/enabled = enabled
+l sys/class/drm/card0-eDP-1 -> ../../devices/pci0000:00/0000:00:08.1/0000:33:00.0/drm/card0/card0-eDP-1
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/gpu_busy_percent = 37
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/mem_info_vram_used = 314572800
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/mem_info_vram_total = 536870912
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/mem_info_gtt_used = 734003200
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/mem_info_gtt_total = 7516192768
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/pcie_replay_count = 0
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/pp_dpm_sclk = 0: 200Mhz \n1: 1100Mhz *\n2: 2200Mhz 
+x sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/gpu_metrics = 980002031815ec13e015e015e015e015e015e015e015e0152413ffff740e00000100000000000000603ba41f84030014840384038403840384038403840384034c04200340064006900190014c04200340064006900190018c0a8c0a8c0a8c0a8c0a8c0a8c0a8c0a8c0affff00000000ffff0000000000000000000010000000ffffffffffffffffffffffffffffffffffffffffffffffff
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/hwmon/hwmon10/name = amdgpu
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/hwmon/hwmon10/temp1_label = edge
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/hwmon/hwmon10/temp1_input = 54000
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/hwmon/hwmon10/power1_label = PPT
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/hwmon/hwmon10/power1_input = 15200000
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/hwmon/hwmon10/freq1_label = sclk
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/hwmon/hwmon10/freq1_input = 1100000000
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/hwmon/hwmon10/in0_label = vddgfx
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/hwmon/hwmon10/in0_input = 1000
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/hwmon/hwmon10/in1_label = vddnb
+f sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/hwmon/hwmon10/in1_input = 900
+l sys/devices/pci0000:00/0000:00:08.1/0000:33:00.0/hwmon/hwmon10/device -> ../..
+l sys/class/hwmon/hwmon10 -> ../../devices/pci0000:00/0000:00:08.1/0000:33:00.0/hwmon/hwmon10
+l proc/100/fd/7 -> /dev/dri/renderD128
+f proc/100/fdinfo/7 = pos:\t0\nflags:\t02100002\nmnt_id:\t27\nino:\t728\ndrm-driver:\tamdgpu\ndrm-client-id:\t2\ndrm-pdev:\t0000:33:00.0\npasid:\t32770\ndrm-total-vram:\t102400 KiB\ndrm-shared-vram:\t0\ndrm-resident-vram:\t102400 KiB\ndrm-resident-gtt:\t204800 KiB\ndrm-memory-vram:\t102400 KiB\ndrm-memory-gtt: \t204800 KiB\ndrm-memory-cpu: \t0 KiB\ndrm-engine-gfx:\t4000000000 ns
+f usr/share/libdrm/amdgpu.ids = # List of AMDGPU IDs (excerpt for the tests)\n#\n# Syntax:\n# device_id,\trevision_id,\tproduct_name        <-- single tab after comma\n\n1.0.0\n1681,\t0A,\tAMD Radeon 680M\n73BF,\tC0,\tAMD Radeon RX 6900 XT\n73BF,\tC1,\tAMD Radeon RX 6800 XT\n73BF,\tC3,\tAMD Radeon RX 6800

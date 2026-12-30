@@ -1,0 +1,19 @@
+{
+ "platten": ["nvme0n1", "nvme1n1", "sda", "sdb"],
+ "netze": ["eno1", "eno2"],
+ "netz_info": {"eno1": "10 Gbit/s  192.0.2.30", "eno2": "10 Gbit/s  192.0.2.31"},
+ "dateisysteme": [
+  ["/data", 5261334937600, 7516192768000],
+  ["/scratch", 107374182400, 3758096384000],
+  ["/", 75161927680, 236223201280],
+  ["/boot/efi", 10485760, 524288000]
+ ],
+ "ram": {"gesamt": 403456000000, "puffer": 223744000000, "belegt": 118272000000, "swap_gesamt": 8589930496, "swap_belegt": 0},
+ "engpass": {"cpu": 3.5, "memory": 0.0, "io": 2.75},
+ "sensoren": [
+  ["nvme@nvme0/temp1", "nvme", "NVMe", 44.85, 69.85, 72.85, 10.0, "nvme0n1"],
+  ["nvme@nvme1/temp1", "nvme", "NVMe", 51.85, 69.85, 72.85, 10.0, "nvme1n1"],
+  ["drivetemp@0:0:0:0/temp1", "hdd", "HDD", 38.0, 50.0, 60.0, 30.0, "sda"],
+  ["drivetemp@1:0:0:0/temp1", "hdd", "HDD", 52.0, 50.0, 60.0, 30.0, "sdb"]
+ ]
+}

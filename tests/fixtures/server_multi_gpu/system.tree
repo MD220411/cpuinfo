@@ -1,0 +1,94 @@
+# Two NVMe drives, two rotating disks without limits of their own, LVM, two 10G ports, 80 container interfaces (a long /proc/net/dev).
+f proc/meminfo = MemTotal:       394000000 kB\nMemFree:        60000000 kB\nMemAvailable:   265065000 kB\nBuffers:         1500000 kB\nCached:         210000000 kB\nSwapCached:            0 kB\nActive:         105000000 kB\nInactive:       105000000 kB\nUnevictable:          64 kB\nMlocked:              64 kB\nSwapTotal:       8388604 kB\nSwapFree:        8388604 kB\nDirty:               812 kB\nWriteback:             0 kB\nAnonPages:      62000000 kB\nMapped:         52500000 kB\nShmem:           2000000 kB\nKReclaimable:    9001024 kB\nSlab:           18000000 kB\nSReclaimable:    9000000 kB\nSUnreclaim:      9000000 kB\nKernelStack:        9216 kB\nPageTables:        24576 kB\nBounce:                0 kB\nCommitLimit:    205388604 kB\nCommitted_AS:   131333333 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       61440 kB\nPercpu:             8192 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugepagesize:       2048 kB
+f proc/pressure/cpu = some avg10=3.50 avg60=0.00 avg300=0.00 total=1000\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0
+f proc/pressure/memory = some avg10=0.00 avg60=0.00 avg300=0.00 total=1000\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0
+f proc/pressure/io = some avg10=2.75 avg60=0.00 avg300=0.00 total=1000\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0
+f proc/diskstats =  259       0 nvme0n1 1760000 0 88000000 900 3820000 0 191000000 1500 0 912000 2400 0 0 0 0 0 0\n 259       1 nvme1n1 3760000 0 188000000 900 5820000 0 291000000 1500 0 1912000 2400 0 0 0 0 0 0\n   8       0 sda 18200000 0 910000000 900 9600000 0 480000000 1500 0 9410000 2400 0 0 0 0 0 0\n   8      16 sdb 18100000 0 905000000 900 9600000 0 480000000 1500 0 9390000 2400 0 0 0 0 0 0\n 253       0 dm-0 36300000 0 1815000000 900 19200000 0 960000000 1500 0 9900000 2400 0 0 0 0 0 0
+f proc/net/dev = Inter-|   Receive                                                |  Transmit\n face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed\n    lo: 99000000 110000 0 0 0 0 0 0 99000000 141428 0 0 0 0 0 0\n  eno1: 88120000000 97911111 0 0 0 0 0 0 71310000000 101871428 0 0 0 0 0 0\n  eno2: 9120000000 10133333 0 0 0 0 0 0 310000000 442857 0 0 0 0 0 0\ndocker0: 5120000 5688 0 0 0 0 0 0 7340000 10485 0 0 0 0 0 0\nveth00a000: 1000000 1111 0 0 0 0 0 0 2000000 2857 0 0 0 0 0 0\nveth01a001: 1000001 1111 0 0 0 0 0 0 2000001 2857 0 0 0 0 0 0\nveth02a002: 1000002 1111 0 0 0 0 0 0 2000002 2857 0 0 0 0 0 0\nveth03a003: 1000003 1111 0 0 0 0 0 0 2000003 2857 0 0 0 0 0 0\nveth04a004: 1000004 1111 0 0 0 0 0 0 2000004 2857 0 0 0 0 0 0\nveth05a005: 1000005 1111 0 0 0 0 0 0 2000005 2857 0 0 0 0 0 0\nveth06a006: 1000006 1111 0 0 0 0 0 0 2000006 2857 0 0 0 0 0 0\nveth07a007: 1000007 1111 0 0 0 0 0 0 2000007 2857 0 0 0 0 0 0\nveth08a008: 1000008 1111 0 0 0 0 0 0 2000008 2857 0 0 0 0 0 0\nveth09a009: 1000009 1111 0 0 0 0 0 0 2000009 2857 0 0 0 0 0 0\nveth0aa00a: 1000010 1111 0 0 0 0 0 0 2000010 2857 0 0 0 0 0 0\nveth0ba00b: 1000011 1111 0 0 0 0 0 0 2000011 2857 0 0 0 0 0 0\nveth0ca00c: 1000012 1111 0 0 0 0 0 0 2000012 2857 0 0 0 0 0 0\nveth0da00d: 1000013 1111 0 0 0 0 0 0 2000013 2857 0 0 0 0 0 0\nveth0ea00e: 1000014 1111 0 0 0 0 0 0 2000014 2857 0 0 0 0 0 0\nveth0fa00f: 1000015 1111 0 0 0 0 0 0 2000015 2857 0 0 0 0 0 0\nveth10a010: 1000016 1111 0 0 0 0 0 0 2000016 2857 0 0 0 0 0 0\nveth11a011: 1000017 1111 0 0 0 0 0 0 2000017 2857 0 0 0 0 0 0\nveth12a012: 1000018 1111 0 0 0 0 0 0 2000018 2857 0 0 0 0 0 0\nveth13a013: 1000019 1111 0 0 0 0 0 0 2000019 2857 0 0 0 0 0 0\nveth14a014: 1000020 1111 0 0 0 0 0 0 2000020 2857 0 0 0 0 0 0\nveth15a015: 1000021 1111 0 0 0 0 0 0 2000021 2857 0 0 0 0 0 0\nveth16a016: 1000022 1111 0 0 0 0 0 0 2000022 2857 0 0 0 0 0 0\nveth17a017: 1000023 1111 0 0 0 0 0 0 2000023 2857 0 0 0 0 0 0\nveth18a018: 1000024 1111 0 0 0 0 0 0 2000024 2857 0 0 0 0 0 0\nveth19a019: 1000025 1111 0 0 0 0 0 0 2000025 2857 0 0 0 0 0 0\nveth1aa01a: 1000026 1111 0 0 0 0 0 0 2000026 2857 0 0 0 0 0 0\nveth1ba01b: 1000027 1111 0 0 0 0 0 0 2000027 2857 0 0 0 0 0 0\nveth1ca01c: 1000028 1111 0 0 0 0 0 0 2000028 2857 0 0 0 0 0 0\nveth1da01d: 1000029 1111 0 0 0 0 0 0 2000029 2857 0 0 0 0 0 0\nveth1ea01e: 1000030 1111 0 0 0 0 0 0 2000030 2857 0 0 0 0 0 0\nveth1fa01f: 1000031 1111 0 0 0 0 0 0 2000031 2857 0 0 0 0 0 0\nveth20a020: 1000032 1111 0 0 0 0 0 0 2000032 2857 0 0 0 0 0 0\nveth21a021: 1000033 1111 0 0 0 0 0 0 2000033 2857 0 0 0 0 0 0\nveth22a022: 1000034 1111 0 0 0 0 0 0 2000034 2857 0 0 0 0 0 0\nveth23a023: 1000035 1111 0 0 0 0 0 0 2000035 2857 0 0 0 0 0 0\nveth24a024: 1000036 1111 0 0 0 0 0 0 2000036 2857 0 0 0 0 0 0\nveth25a025: 1000037 1111 0 0 0 0 0 0 2000037 2857 0 0 0 0 0 0\nveth26a026: 1000038 1111 0 0 0 0 0 0 2000038 2857 0 0 0 0 0 0\nveth27a027: 1000039 1111 0 0 0 0 0 0 2000039 2857 0 0 0 0 0 0\nveth28a028: 1000040 1111 0 0 0 0 0 0 2000040 2857 0 0 0 0 0 0\nveth29a029: 1000041 1111 0 0 0 0 0 0 2000041 2857 0 0 0 0 0 0\nveth2aa02a: 1000042 1111 0 0 0 0 0 0 2000042 2857 0 0 0 0 0 0\nveth2ba02b: 1000043 1111 0 0 0 0 0 0 2000043 2857 0 0 0 0 0 0\nveth2ca02c: 1000044 1111 0 0 0 0 0 0 2000044 2857 0 0 0 0 0 0\nveth2da02d: 1000045 1111 0 0 0 0 0 0 2000045 2857 0 0 0 0 0 0\nveth2ea02e: 1000046 1111 0 0 0 0 0 0 2000046 2857 0 0 0 0 0 0\nveth2fa02f: 1000047 1111 0 0 0 0 0 0 2000047 2857 0 0 0 0 0 0\nveth30a030: 1000048 1111 0 0 0 0 0 0 2000048 2857 0 0 0 0 0 0\nveth31a031: 1000049 1111 0 0 0 0 0 0 2000049 2857 0 0 0 0 0 0\nveth32a032: 1000050 1111 0 0 0 0 0 0 2000050 2857 0 0 0 0 0 0\nveth33a033: 1000051 1111 0 0 0 0 0 0 2000051 2857 0 0 0 0 0 0\nveth34a034: 1000052 1111 0 0 0 0 0 0 2000052 2857 0 0 0 0 0 0\nveth35a035: 1000053 1111 0 0 0 0 0 0 2000053 2857 0 0 0 0 0 0\nveth36a036: 1000054 1111 0 0 0 0 0 0 2000054 2857 0 0 0 0 0 0\nveth37a037: 1000055 1111 0 0 0 0 0 0 2000055 2857 0 0 0 0 0 0\nveth38a038: 1000056 1111 0 0 0 0 0 0 2000056 2857 0 0 0 0 0 0\nveth39a039: 1000057 1111 0 0 0 0 0 0 2000057 2857 0 0 0 0 0 0\nveth3aa03a: 1000058 1111 0 0 0 0 0 0 2000058 2857 0 0 0 0 0 0\nveth3ba03b: 1000059 1111 0 0 0 0 0 0 2000059 2857 0 0 0 0 0 0\nveth3ca03c: 1000060 1111 0 0 0 0 0 0 2000060 2857 0 0 0 0 0 0\nveth3da03d: 1000061 1111 0 0 0 0 0 0 2000061 2857 0 0 0 0 0 0\nveth3ea03e: 1000062 1111 0 0 0 0 0 0 2000062 2857 0 0 0 0 0 0\nveth3fa03f: 1000063 1111 0 0 0 0 0 0 2000063 2857 0 0 0 0 0 0\nveth40a040: 1000064 1111 0 0 0 0 0 0 2000064 2857 0 0 0 0 0 0\nveth41a041: 1000065 1111 0 0 0 0 0 0 2000065 2857 0 0 0 0 0 0\nveth42a042: 1000066 1111 0 0 0 0 0 0 2000066 2857 0 0 0 0 0 0\nveth43a043: 1000067 1111 0 0 0 0 0 0 2000067 2857 0 0 0 0 0 0\nveth44a044: 1000068 1111 0 0 0 0 0 0 2000068 2857 0 0 0 0 0 0\nveth45a045: 1000069 1111 0 0 0 0 0 0 2000069 2857 0 0 0 0 0 0\nveth46a046: 1000070 1111 0 0 0 0 0 0 2000070 2857 0 0 0 0 0 0\nveth47a047: 1000071 1111 0 0 0 0 0 0 2000071 2857 0 0 0 0 0 0\nveth48a048: 1000072 1111 0 0 0 0 0 0 2000072 2857 0 0 0 0 0 0\nveth49a049: 1000073 1111 0 0 0 0 0 0 2000073 2857 0 0 0 0 0 0\nveth4aa04a: 1000074 1111 0 0 0 0 0 0 2000074 2857 0 0 0 0 0 0\nveth4ba04b: 1000075 1111 0 0 0 0 0 0 2000075 2857 0 0 0 0 0 0\nveth4ca04c: 1000076 1111 0 0 0 0 0 0 2000076 2857 0 0 0 0 0 0\nveth4da04d: 1000077 1111 0 0 0 0 0 0 2000077 2857 0 0 0 0 0 0\nveth4ea04e: 1000078 1111 0 0 0 0 0 0 2000078 2857 0 0 0 0 0 0\nveth4fa04f: 1000079 1111 0 0 0 0 0 0 2000079 2857 0 0 0 0 0 0
+f proc/self/mounts = /dev/nvme0n1p2 / ext4 rw,relatime 0 0\n/dev/nvme0n1p1 /boot/efi vfat rw,relatime 0 0\n/dev/mapper/vg0-data /data xfs rw,relatime 0 0\n/dev/dm-0 /srv/export/data xfs rw,relatime 0 0\n/dev/nvme1n1p1 /scratch xfs rw,relatime 0 0
+l dev/mapper/vg0-data -> ../dm-0
+f dev/dm-0 =
+l sys/devices/pci0000:16/0000:16:00.0/0000:17:00.0/subsystem -> ../../../../bus/pci
+l sys/devices/pci0000:16/0000:16:00.0/0000:17:00.0/driver -> ../../../../bus/pci/drivers/nvme
+f sys/devices/pci0000:16/0000:16:00.0/0000:17:00.0/class = 0x010802
+l sys/devices/pci0000:16/0000:16:00.0/0000:17:00.0/nvme/nvme0/subsystem -> ../../../../../../class/nvme
+f sys/devices/pci0000:16/0000:16:00.0/0000:17:00.0/nvme/nvme0/model = Example NVMe 0
+l sys/block/nvme0n1 -> ../devices/pci0000:16/0000:16:00.0/0000:17:00.0/nvme/nvme0/nvme0n1
+l sys/devices/pci0000:16/0000:16:00.0/0000:17:00.0/nvme/nvme0/nvme0n1/device -> ../../nvme0
+f sys/devices/pci0000:16/0000:16:00.0/0000:17:00.0/nvme/nvme0/nvme0n1/size = 468862128
+f sys/devices/pci0000:16/0000:16:00.0/0000:17:00.0/nvme/nvme0/nvme0n1/queue/rotational = 0
+l sys/class/hwmon/hwmon30 -> ../../devices/pci0000:16/0000:16:00.0/0000:17:00.0/nvme/nvme0/hwmon/hwmon30
+f sys/devices/pci0000:16/0000:16:00.0/0000:17:00.0/nvme/nvme0/hwmon/hwmon30/name = nvme
+l sys/devices/pci0000:16/0000:16:00.0/0000:17:00.0/nvme/nvme0/hwmon/hwmon30/device -> ../../../nvme0
+f sys/devices/pci0000:16/0000:16:00.0/0000:17:00.0/nvme/nvme0/hwmon/hwmon30/temp1_label = Composite
+f sys/devices/pci0000:16/0000:16:00.0/0000:17:00.0/nvme/nvme0/hwmon/hwmon30/temp1_input = 44850
+f sys/devices/pci0000:16/0000:16:00.0/0000:17:00.0/nvme/nvme0/hwmon/hwmon30/temp1_max = 69850
+f sys/devices/pci0000:16/0000:16:00.0/0000:17:00.0/nvme/nvme0/hwmon/hwmon30/temp1_crit = 72850
+l sys/devices/pci0000:16/0000:16:00.0/subsystem -> ../../../bus/pci
+l sys/devices/pci0000:16/0000:16:00.0/driver -> ../../../bus/pci/drivers/pcieport
+f sys/devices/pci0000:16/0000:16:00.0/class = 0x060400
+l sys/devices/pci0000:16/0000:16:01.0/0000:18:00.0/subsystem -> ../../../../bus/pci
+l sys/devices/pci0000:16/0000:16:01.0/0000:18:00.0/driver -> ../../../../bus/pci/drivers/nvme
+f sys/devices/pci0000:16/0000:16:01.0/0000:18:00.0/class = 0x010802
+l sys/devices/pci0000:16/0000:16:01.0/0000:18:00.0/nvme/nvme1/subsystem -> ../../../../../../class/nvme
+f sys/devices/pci0000:16/0000:16:01.0/0000:18:00.0/nvme/nvme1/model = Example NVMe 1
+l sys/block/nvme1n1 -> ../devices/pci0000:16/0000:16:01.0/0000:18:00.0/nvme/nvme1/nvme1n1
+l sys/devices/pci0000:16/0000:16:01.0/0000:18:00.0/nvme/nvme1/nvme1n1/device -> ../../nvme1
+f sys/devices/pci0000:16/0000:16:01.0/0000:18:00.0/nvme/nvme1/nvme1n1/size = 7501476528
+f sys/devices/pci0000:16/0000:16:01.0/0000:18:00.0/nvme/nvme1/nvme1n1/queue/rotational = 0
+l sys/class/hwmon/hwmon31 -> ../../devices/pci0000:16/0000:16:01.0/0000:18:00.0/nvme/nvme1/hwmon/hwmon31
+f sys/devices/pci0000:16/0000:16:01.0/0000:18:00.0/nvme/nvme1/hwmon/hwmon31/name = nvme
+l sys/devices/pci0000:16/0000:16:01.0/0000:18:00.0/nvme/nvme1/hwmon/hwmon31/device -> ../../../nvme1
+f sys/devices/pci0000:16/0000:16:01.0/0000:18:00.0/nvme/nvme1/hwmon/hwmon31/temp1_label = Composite
+f sys/devices/pci0000:16/0000:16:01.0/0000:18:00.0/nvme/nvme1/hwmon/hwmon31/temp1_input = 51850
+f sys/devices/pci0000:16/0000:16:01.0/0000:18:00.0/nvme/nvme1/hwmon/hwmon31/temp1_max = 69850
+f sys/devices/pci0000:16/0000:16:01.0/0000:18:00.0/nvme/nvme1/hwmon/hwmon31/temp1_crit = 72850
+l sys/devices/pci0000:16/0000:16:01.0/subsystem -> ../../../bus/pci
+l sys/devices/pci0000:16/0000:16:01.0/driver -> ../../../bus/pci/drivers/pcieport
+f sys/devices/pci0000:16/0000:16:01.0/class = 0x060400
+l sys/devices/pci0000:00/0000:00:17.0/subsystem -> ../../../bus/pci
+l sys/devices/pci0000:00/0000:00:17.0/driver -> ../../../bus/pci/drivers/ahci
+f sys/devices/pci0000:00/0000:00:17.0/class = 0x010601
+l sys/devices/pci0000:00/0000:00:17.0/ata1/host0/target0:0:0/0:0:0:0/subsystem -> ../../../../../../../bus/scsi
+l sys/devices/pci0000:00/0000:00:17.0/ata1/host0/target0:0:0/0:0:0:0/driver -> ../../../../../../../bus/scsi/drivers/sd
+f sys/devices/pci0000:00/0000:00:17.0/ata1/host0/target0:0:0/0:0:0:0/model = Example HDD 8TB
+l sys/block/sda -> ../devices/pci0000:00/0000:00:17.0/ata1/host0/target0:0:0/0:0:0:0/block/sda
+l sys/devices/pci0000:00/0000:00:17.0/ata1/host0/target0:0:0/0:0:0:0/block/sda/device -> ../../../0:0:0:0
+f sys/devices/pci0000:00/0000:00:17.0/ata1/host0/target0:0:0/0:0:0:0/block/sda/size = 15628053168
+f sys/devices/pci0000:00/0000:00:17.0/ata1/host0/target0:0:0/0:0:0:0/block/sda/queue/rotational = 1
+l sys/class/hwmon/hwmon32 -> ../../devices/pci0000:00/0000:00:17.0/ata1/host0/target0:0:0/0:0:0:0/hwmon/hwmon32
+f sys/devices/pci0000:00/0000:00:17.0/ata1/host0/target0:0:0/0:0:0:0/hwmon/hwmon32/name = drivetemp
+l sys/devices/pci0000:00/0000:00:17.0/ata1/host0/target0:0:0/0:0:0:0/hwmon/hwmon32/device -> ../../../0:0:0:0
+f sys/devices/pci0000:00/0000:00:17.0/ata1/host0/target0:0:0/0:0:0:0/hwmon/hwmon32/temp1_input = 38000
+l sys/devices/pci0000:00/0000:00:17.0/ata2/host1/target1:0:0/1:0:0:0/subsystem -> ../../../../../../../bus/scsi
+l sys/devices/pci0000:00/0000:00:17.0/ata2/host1/target1:0:0/1:0:0:0/driver -> ../../../../../../../bus/scsi/drivers/sd
+f sys/devices/pci0000:00/0000:00:17.0/ata2/host1/target1:0:0/1:0:0:0/model = Example HDD 8TB
+l sys/block/sdb -> ../devices/pci0000:00/0000:00:17.0/ata2/host1/target1:0:0/1:0:0:0/block/sdb
+l sys/devices/pci0000:00/0000:00:17.0/ata2/host1/target1:0:0/1:0:0:0/block/sdb/device -> ../../../1:0:0:0
+f sys/devices/pci0000:00/0000:00:17.0/ata2/host1/target1:0:0/1:0:0:0/block/sdb/size = 15628053168
+f sys/devices/pci0000:00/0000:00:17.0/ata2/host1/target1:0:0/1:0:0:0/block/sdb/queue/rotational = 1
+l sys/class/hwmon/hwmon33 -> ../../devices/pci0000:00/0000:00:17.0/ata2/host1/target1:0:0/1:0:0:0/hwmon/hwmon33
+f sys/devices/pci0000:00/0000:00:17.0/ata2/host1/target1:0:0/1:0:0:0/hwmon/hwmon33/name = drivetemp
+l sys/devices/pci0000:00/0000:00:17.0/ata2/host1/target1:0:0/1:0:0:0/hwmon/hwmon33/device -> ../../../1:0:0:0
+f sys/devices/pci0000:00/0000:00:17.0/ata2/host1/target1:0:0/1:0:0:0/hwmon/hwmon33/temp1_input = 52000
+l sys/devices/pci0000:3a/0000:3a:00.0/0000:3b:00.0/subsystem -> ../../../../bus/pci
+l sys/devices/pci0000:3a/0000:3a:00.0/0000:3b:00.0/driver -> ../../../../bus/pci/drivers/ixgbe
+f sys/devices/pci0000:3a/0000:3a:00.0/0000:3b:00.0/class = 0x020000
+l sys/class/net/eno1 -> ../../devices/pci0000:3a/0000:3a:00.0/0000:3b:00.0/net/eno1
+l sys/devices/pci0000:3a/0000:3a:00.0/0000:3b:00.0/net/eno1/device -> ../../../0000:3b:00.0
+f sys/devices/pci0000:3a/0000:3a:00.0/0000:3b:00.0/net/eno1/operstate = up
+f sys/devices/pci0000:3a/0000:3a:00.0/0000:3b:00.0/net/eno1/speed = 10000
+l sys/devices/pci0000:3a/0000:3a:00.0/0000:3b:00.1/subsystem -> ../../../../bus/pci
+l sys/devices/pci0000:3a/0000:3a:00.0/0000:3b:00.1/driver -> ../../../../bus/pci/drivers/ixgbe
+f sys/devices/pci0000:3a/0000:3a:00.0/0000:3b:00.1/class = 0x020000
+l sys/class/net/eno2 -> ../../devices/pci0000:3a/0000:3a:00.0/0000:3b:00.1/net/eno2
+l sys/devices/pci0000:3a/0000:3a:00.0/0000:3b:00.1/net/eno2/device -> ../../../0000:3b:00.1
+f sys/devices/pci0000:3a/0000:3a:00.0/0000:3b:00.1/net/eno2/operstate = up
+f sys/devices/pci0000:3a/0000:3a:00.0/0000:3b:00.1/net/eno2/speed = 10000
+l sys/devices/pci0000:3a/0000:3a:00.0/subsystem -> ../../../bus/pci
+l sys/devices/pci0000:3a/0000:3a:00.0/driver -> ../../../bus/pci/drivers/pcieport
+f sys/devices/pci0000:3a/0000:3a:00.0/class = 0x060400
+l sys/class/net/lo -> ../../devices/virtual/net/lo
+f sys/devices/virtual/net/lo/operstate = unknown
+l sys/class/net/docker0 -> ../../devices/virtual/net/docker0
+f sys/devices/virtual/net/docker0/operstate = up

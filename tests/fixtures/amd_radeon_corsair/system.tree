@@ -1,0 +1,94 @@
+# Drives (NVMe, a rotating disk), RAM and network sensors, network card, file systems of a Ryzen desktop.
+f proc/meminfo = MemTotal:       32768000 kB\nMemFree:         9216000 kB\nMemAvailable:   21881856 kB\nBuffers:          512000 kB\nCached:         12288000 kB\nSwapCached:            0 kB\nActive:          6144000 kB\nInactive:        6144000 kB\nUnevictable:          64 kB\nMlocked:              64 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nDirty:               812 kB\nWriteback:             0 kB\nAnonPages:       5632000 kB\nMapped:          3072000 kB\nShmem:            614400 kB\nKReclaimable:     820224 kB\nSlab:            1638400 kB\nSReclaimable:     819200 kB\nSUnreclaim:       819200 kB\nKernelStack:        9216 kB\nPageTables:        24576 kB\nBounce:                0 kB\nCommitLimit:    16384000 kB\nCommitted_AS:   10922666 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       61440 kB\nPercpu:             8192 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugepagesize:       2048 kB
+f proc/pressure/cpu = some avg10=1.25 avg60=0.00 avg300=0.00 total=1000\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0
+f proc/pressure/memory = some avg10=0.00 avg60=0.00 avg300=0.00 total=1000\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0
+f proc/pressure/io = some avg10=0.40 avg60=0.00 avg300=0.00 total=1000\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0
+f proc/diskstats =  259       0 nvme0n1 960000 0 48000000 900 1820000 0 91000000 1500 0 512000 2400 0 0 0 0 0 0\n 259       1 nvme0n1p1 180 0 9000 900 0 0 20 1500 0 90 2400 0 0 0 0 0 0\n 259       2 nvme0n1p2 959800 0 47990000 900 1819999 0 90999980 1500 0 511000 2400 0 0 0 0 0 0\n   8       0 sda 42000 0 2100000 900 17600 0 880000 1500 0 41000 2400 0 0 0 0 0 0\n   8       1 sda1 41980 0 2099000 900 17600 0 880000 1500 0 40900 2400 0 0 0 0 0 0
+f proc/net/dev = Inter-|   Receive                                                |  Transmit\n face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed\n    lo: 81230000 90255 0 0 0 0 0 0 81230000 116042 0 0 0 0 0 0\nenp5s0: 9120000000 10133333 0 0 0 0 0 0 1310000000 1871428 0 0 0 0 0 0\ndocker0: 5120000 5688 0 0 0 0 0 0 7340000 10485 0 0 0 0 0 0
+f proc/self/mounts = proc /proc proc rw,nosuid,nodev,noexec,relatime 0 0\n/dev/nvme0n1p2 / ext4 rw,relatime 0 0\ntmpfs /tmp tmpfs rw 0 0\n/dev/nvme0n1p1 /boot vfat rw,relatime 0 0\n/dev/sda1 /home ext4 rw,relatime 0 0\n/dev/sda1 /var/lib/docker/overlay2 ext4 rw,relatime 0 0
+l sys/devices/pci0000:00/0000:00:01.1/0000:01:00.0/subsystem -> ../../../../bus/pci
+l sys/devices/pci0000:00/0000:00:01.1/0000:01:00.0/driver -> ../../../../bus/pci/drivers/nvme
+f sys/devices/pci0000:00/0000:00:01.1/0000:01:00.0/class = 0x010802
+l sys/devices/pci0000:00/0000:00:01.1/0000:01:00.0/nvme/nvme0/subsystem -> ../../../../../../class/nvme
+f sys/devices/pci0000:00/0000:00:01.1/0000:01:00.0/nvme/nvme0/model = Example NVMe 1TB
+l sys/block/nvme0n1 -> ../devices/pci0000:00/0000:00:01.1/0000:01:00.0/nvme/nvme0/nvme0n1
+l sys/devices/pci0000:00/0000:00:01.1/0000:01:00.0/nvme/nvme0/nvme0n1/device -> ../../nvme0
+f sys/devices/pci0000:00/0000:00:01.1/0000:01:00.0/nvme/nvme0/nvme0n1/size = 1953525168
+f sys/devices/pci0000:00/0000:00:01.1/0000:01:00.0/nvme/nvme0/nvme0n1/queue/rotational = 0
+l sys/class/hwmon/hwmon30 -> ../../devices/pci0000:00/0000:00:01.1/0000:01:00.0/nvme/nvme0/hwmon/hwmon30
+f sys/devices/pci0000:00/0000:00:01.1/0000:01:00.0/nvme/nvme0/hwmon/hwmon30/name = nvme
+l sys/devices/pci0000:00/0000:00:01.1/0000:01:00.0/nvme/nvme0/hwmon/hwmon30/device -> ../../../nvme0
+f sys/devices/pci0000:00/0000:00:01.1/0000:01:00.0/nvme/nvme0/hwmon/hwmon30/temp1_label = Composite
+f sys/devices/pci0000:00/0000:00:01.1/0000:01:00.0/nvme/nvme0/hwmon/hwmon30/temp1_input = 41850
+f sys/devices/pci0000:00/0000:00:01.1/0000:01:00.0/nvme/nvme0/hwmon/hwmon30/temp1_max = 81850
+f sys/devices/pci0000:00/0000:00:01.1/0000:01:00.0/nvme/nvme0/hwmon/hwmon30/temp1_crit = 84850
+f sys/devices/pci0000:00/0000:00:01.1/0000:01:00.0/nvme/nvme0/hwmon/hwmon30/temp1_min = -273150
+f sys/devices/pci0000:00/0000:00:01.1/0000:01:00.0/nvme/nvme0/hwmon/hwmon30/temp2_label = Sensor 1
+f sys/devices/pci0000:00/0000:00:01.1/0000:01:00.0/nvme/nvme0/hwmon/hwmon30/temp2_input = 41850
+f sys/devices/pci0000:00/0000:00:01.1/0000:01:00.0/nvme/nvme0/hwmon/hwmon30/temp2_max = 65261850
+f sys/devices/pci0000:00/0000:00:01.1/0000:01:00.0/nvme/nvme0/hwmon/hwmon30/temp3_label = Sensor 2
+f sys/devices/pci0000:00/0000:00:01.1/0000:01:00.0/nvme/nvme0/hwmon/hwmon30/temp3_input = 57850
+l sys/devices/pci0000:00/0000:00:01.1/subsystem -> ../../../bus/pci
+l sys/devices/pci0000:00/0000:00:01.1/driver -> ../../../bus/pci/drivers/pcieport
+f sys/devices/pci0000:00/0000:00:01.1/class = 0x060400
+l sys/devices/pci0000:00/0000:00:01.2/0000:02:00.1/subsystem -> ../../../../bus/pci
+l sys/devices/pci0000:00/0000:00:01.2/0000:02:00.1/driver -> ../../../../bus/pci/drivers/ahci
+f sys/devices/pci0000:00/0000:00:01.2/0000:02:00.1/class = 0x010601
+l sys/devices/pci0000:00/0000:00:01.2/subsystem -> ../../../bus/pci
+l sys/devices/pci0000:00/0000:00:01.2/driver -> ../../../bus/pci/drivers/pcieport
+f sys/devices/pci0000:00/0000:00:01.2/class = 0x060400
+l sys/devices/pci0000:00/0000:00:01.2/0000:02:00.1/ata1/host0/target0:0:0/0:0:0:0/subsystem -> ../../../../../../../../bus/scsi
+l sys/devices/pci0000:00/0000:00:01.2/0000:02:00.1/ata1/host0/target0:0:0/0:0:0:0/driver -> ../../../../../../../../bus/scsi/drivers/sd
+f sys/devices/pci0000:00/0000:00:01.2/0000:02:00.1/ata1/host0/target0:0:0/0:0:0:0/model = Example HDD 4TB
+l sys/block/sda -> ../devices/pci0000:00/0000:00:01.2/0000:02:00.1/ata1/host0/target0:0:0/0:0:0:0/block/sda
+l sys/devices/pci0000:00/0000:00:01.2/0000:02:00.1/ata1/host0/target0:0:0/0:0:0:0/block/sda/device -> ../../../0:0:0:0
+f sys/devices/pci0000:00/0000:00:01.2/0000:02:00.1/ata1/host0/target0:0:0/0:0:0:0/block/sda/size = 7814037168
+f sys/devices/pci0000:00/0000:00:01.2/0000:02:00.1/ata1/host0/target0:0:0/0:0:0:0/block/sda/queue/rotational = 1
+l sys/class/hwmon/hwmon31 -> ../../devices/pci0000:00/0000:00:01.2/0000:02:00.1/ata1/host0/target0:0:0/0:0:0:0/hwmon/hwmon31
+f sys/devices/pci0000:00/0000:00:01.2/0000:02:00.1/ata1/host0/target0:0:0/0:0:0:0/hwmon/hwmon31/name = drivetemp
+l sys/devices/pci0000:00/0000:00:01.2/0000:02:00.1/ata1/host0/target0:0:0/0:0:0:0/hwmon/hwmon31/device -> ../../../0:0:0:0
+f sys/devices/pci0000:00/0000:00:01.2/0000:02:00.1/ata1/host0/target0:0:0/0:0:0:0/hwmon/hwmon31/temp1_input = 34000
+f sys/devices/pci0000:00/0000:00:01.2/0000:02:00.1/ata1/host0/target0:0:0/0:0:0:0/hwmon/hwmon31/temp1_max = 60000
+f sys/devices/pci0000:00/0000:00:01.2/0000:02:00.1/ata1/host0/target0:0:0/0:0:0:0/hwmon/hwmon31/temp1_crit = 65000
+f sys/devices/pci0000:00/0000:00:01.2/0000:02:00.1/ata1/host0/target0:0:0/0:0:0:0/hwmon/hwmon31/temp1_lcrit = -41000
+l sys/devices/pci0000:00/0000:00:14.0/subsystem -> ../../../bus/pci
+l sys/devices/pci0000:00/0000:00:14.0/driver -> ../../../bus/pci/drivers/piix4_smbus
+f sys/devices/pci0000:00/0000:00:14.0/class = 0x0c0500
+l sys/devices/pci0000:00/0000:00:14.0/i2c-0/0-0018/subsystem -> ../../../../../bus/i2c
+l sys/devices/pci0000:00/0000:00:14.0/i2c-0/0-0018/driver -> ../../../../../bus/i2c/drivers/jc42
+l sys/class/hwmon/hwmon32 -> ../../devices/pci0000:00/0000:00:14.0/i2c-0/0-0018/hwmon/hwmon32
+f sys/devices/pci0000:00/0000:00:14.0/i2c-0/0-0018/hwmon/hwmon32/name = jc42
+l sys/devices/pci0000:00/0000:00:14.0/i2c-0/0-0018/hwmon/hwmon32/device -> ../../../0-0018
+f sys/devices/pci0000:00/0000:00:14.0/i2c-0/0-0018/hwmon/hwmon32/temp1_input = 36250
+f sys/devices/pci0000:00/0000:00:14.0/i2c-0/0-0018/hwmon/hwmon32/temp1_max = 0
+f sys/devices/pci0000:00/0000:00:14.0/i2c-0/0-0018/hwmon/hwmon32/temp1_crit = 0
+l sys/devices/pci0000:00/0000:00:14.0/i2c-0/0-0019/subsystem -> ../../../../../bus/i2c
+l sys/devices/pci0000:00/0000:00:14.0/i2c-0/0-0019/driver -> ../../../../../bus/i2c/drivers/jc42
+l sys/class/hwmon/hwmon33 -> ../../devices/pci0000:00/0000:00:14.0/i2c-0/0-0019/hwmon/hwmon33
+f sys/devices/pci0000:00/0000:00:14.0/i2c-0/0-0019/hwmon/hwmon33/name = jc42
+l sys/devices/pci0000:00/0000:00:14.0/i2c-0/0-0019/hwmon/hwmon33/device -> ../../../0-0019
+f sys/devices/pci0000:00/0000:00:14.0/i2c-0/0-0019/hwmon/hwmon33/temp1_input = 37500
+f sys/devices/pci0000:00/0000:00:14.0/i2c-0/0-0019/hwmon/hwmon33/temp1_max = 0
+f sys/devices/pci0000:00/0000:00:14.0/i2c-0/0-0019/hwmon/hwmon33/temp1_crit = 0
+l sys/devices/pci0000:00/0000:00:02.1/0000:05:00.0/subsystem -> ../../../../bus/pci
+l sys/devices/pci0000:00/0000:00:02.1/0000:05:00.0/driver -> ../../../../bus/pci/drivers/r8169
+f sys/devices/pci0000:00/0000:00:02.1/0000:05:00.0/class = 0x020000
+l sys/class/net/enp5s0 -> ../../devices/pci0000:00/0000:00:02.1/0000:05:00.0/net/enp5s0
+l sys/devices/pci0000:00/0000:00:02.1/0000:05:00.0/net/enp5s0/device -> ../../../0000:05:00.0
+f sys/devices/pci0000:00/0000:00:02.1/0000:05:00.0/net/enp5s0/operstate = up
+f sys/devices/pci0000:00/0000:00:02.1/0000:05:00.0/net/enp5s0/speed = 2500
+l sys/devices/pci0000:00/0000:00:02.1/subsystem -> ../../../bus/pci
+l sys/devices/pci0000:00/0000:00:02.1/driver -> ../../../bus/pci/drivers/pcieport
+f sys/devices/pci0000:00/0000:00:02.1/class = 0x060400
+l sys/devices/pci0000:00/0000:00:02.1/0000:05:00.0/mdio_bus/r8169-0-500/r8169-0-500:00/subsystem -> ../../../../../../../bus/mdio_bus
+l sys/devices/pci0000:00/0000:00:02.1/0000:05:00.0/mdio_bus/r8169-0-500/r8169-0-500:00/driver -> ../../../../../../../bus/mdio_bus/drivers/RTL8125B_2.5Gbps_internal
+l sys/class/hwmon/hwmon34 -> ../../devices/pci0000:00/0000:00:02.1/0000:05:00.0/mdio_bus/r8169-0-500/r8169-0-500:00/hwmon/hwmon34
+f sys/devices/pci0000:00/0000:00:02.1/0000:05:00.0/mdio_bus/r8169-0-500/r8169-0-500:00/hwmon/hwmon34/name = r8169_0_500:00
+l sys/devices/pci0000:00/0000:00:02.1/0000:05:00.0/mdio_bus/r8169-0-500/r8169-0-500:00/hwmon/hwmon34/device -> ../../../r8169-0-500:00
+f sys/devices/pci0000:00/0000:00:02.1/0000:05:00.0/mdio_bus/r8169-0-500/r8169-0-500:00/hwmon/hwmon34/temp1_input = 44500
+f sys/devices/pci0000:00/0000:00:02.1/0000:05:00.0/mdio_bus/r8169-0-500/r8169-0-500:00/hwmon/hwmon34/temp1_max = 120000
+l sys/class/net/lo -> ../../devices/virtual/net/lo
+f sys/devices/virtual/net/lo/operstate = unknown
+l sys/class/net/docker0 -> ../../devices/virtual/net/docker0
+f sys/devices/virtual/net/docker0/operstate = up
+f proc/net/if_inet6 = 00000000000000000000000000000001 01 80 10 80       lo\nfe800000000000000000000000000001 02 40 20 80   enp5s0

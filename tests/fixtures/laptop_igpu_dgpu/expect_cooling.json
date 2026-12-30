@@ -1,0 +1,17 @@
+{
+ "liquid": null,
+ "devices": {
+  "thinkpad@thinkpad_hwmon": {
+   "name": "Laptop fan (ThinkPad)",
+   "class": "board",
+   "controllable": false,
+   "tested": "untested",
+   "hints": [],
+   "lcd": null,
+   "liquid": null,
+   "channels": {
+    "fan1": ["unknown", false, "auto_restore", 2648, 38.0, true, 50, "fan_control"]
+   }
+  }
+ }
+}

@@ -1,0 +1,33 @@
+# virtio disk and network card (operstate 'unknown', no speed), an empty CD drive and floppy, no hwmon, no pressure information.
+f proc/meminfo = MemTotal:        4013056 kB\nMemFree:         2621440 kB\nMemAvailable:    3478528 kB\nBuffers:           40960 kB\nCached:           819200 kB\nSwapCached:            0 kB\nActive:           409600 kB\nInactive:         409600 kB\nUnevictable:          64 kB\nMlocked:              64 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nDirty:               812 kB\nWriteback:             0 kB\nAnonPages:        286208 kB\nMapped:           204800 kB\nShmem:              4096 kB\nKReclaimable:      62464 kB\nSlab:             122880 kB\nSReclaimable:      61440 kB\nSUnreclaim:        61440 kB\nKernelStack:        9216 kB\nPageTables:        24576 kB\nBounce:                0 kB\nCommitLimit:     2006528 kB\nCommitted_AS:    1337685 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       61440 kB\nPercpu:             8192 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugepagesize:       2048 kB
+f proc/diskstats =  254       0 vda 12800 0 640000 900 4200 0 210000 1500 0 9000 2400 0 0 0 0 0 0\n 254       3 vda3 12780 0 639000 900 4200 0 210000 1500 0 8900 2400 0 0 0 0 0 0\n  11       0 sr0 0 0 0 900 0 0 0 1500 0 0 2400 0 0 0 0 0 0\n   2       0 fd0 0 0 0 900 0 0 0 1500 0 0 2400 0 0 0 0 0 0
+f proc/net/dev = Inter-|   Receive                                                |  Transmit\n face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed\n    lo: 8000 8 0 0 0 0 0 0 8000 11 0 0 0 0 0 0\n  eth0: 51000000 56666 0 0 0 0 0 0 4200000 6000 0 0 0 0 0 0
+f proc/self/mounts = /dev/vda3 / ext4 rw,relatime 0 0\n/dev/sr0 /media/cdrom iso9660 ro 0 0
+l sys/devices/pci0000:00/0000:00:03.0/subsystem -> ../../../bus/pci
+l sys/devices/pci0000:00/0000:00:03.0/driver -> ../../../bus/pci/drivers/virtio-pci
+f sys/devices/pci0000:00/0000:00:03.0/class = 0x020000
+l sys/devices/pci0000:00/0000:00:03.0/virtio0/subsystem -> ../../../../bus/virtio
+l sys/devices/pci0000:00/0000:00:03.0/virtio0/driver -> ../../../../bus/virtio/drivers/virtio_net
+l sys/class/net/eth0 -> ../../devices/pci0000:00/0000:00:03.0/virtio0/net/eth0
+l sys/devices/pci0000:00/0000:00:03.0/virtio0/net/eth0/device -> ../../../virtio0
+f sys/devices/pci0000:00/0000:00:03.0/virtio0/net/eth0/operstate = unknown
+f sys/devices/pci0000:00/0000:00:03.0/virtio0/net/eth0/speed = -1
+l sys/devices/pci0000:00/0000:00:04.0/subsystem -> ../../../bus/pci
+l sys/devices/pci0000:00/0000:00:04.0/driver -> ../../../bus/pci/drivers/virtio-pci
+f sys/devices/pci0000:00/0000:00:04.0/class = 0x010000
+l sys/devices/pci0000:00/0000:00:04.0/virtio1/subsystem -> ../../../../bus/virtio
+l sys/devices/pci0000:00/0000:00:04.0/virtio1/driver -> ../../../../bus/virtio/drivers/virtio_blk
+l sys/block/vda -> ../devices/pci0000:00/0000:00:04.0/virtio1/block/vda
+l sys/devices/pci0000:00/0000:00:04.0/virtio1/block/vda/device -> ../../../virtio1
+f sys/devices/pci0000:00/0000:00:04.0/virtio1/block/vda/size = 41943040
+f sys/devices/pci0000:00/0000:00:04.0/virtio1/block/vda/queue/rotational = 1
+l sys/block/sr0 -> ../devices/pci0000:00/0000:00:1f.2/ata1/host0/target0:0:0/0:0:0:0/block/sr0
+l sys/devices/pci0000:00/0000:00:1f.2/ata1/host0/target0:0:0/0:0:0:0/block/sr0/device -> ../../../0:0:0:0
+f sys/devices/pci0000:00/0000:00:1f.2/ata1/host0/target0:0:0/0:0:0:0/block/sr0/size = 0
+f sys/devices/pci0000:00/0000:00:1f.2/ata1/host0/target0:0:0/0:0:0:0/block/sr0/queue/rotational = 1
+l sys/block/fd0 -> ../devices/platform/floppy.0/block/fd0
+l sys/devices/platform/floppy.0/block/fd0/device -> ../../../floppy.0
+f sys/devices/platform/floppy.0/block/fd0/size = 8
+f sys/devices/platform/floppy.0/block/fd0/queue/rotational = 1
+l sys/class/net/lo -> ../../devices/virtual/net/lo
+f sys/devices/virtual/net/lo/operstate = unknown

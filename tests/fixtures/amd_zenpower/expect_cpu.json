@@ -1,0 +1,46 @@
+{
+ "modell": "AMD Ryzen 9 3900X 12-Core Processor",
+ "hersteller": "amd",
+ "familie": 23,
+ "virtuell": false,
+ "pakete": 1,
+ "threads": 24,
+ "arten": {
+  "C": 12
+ },
+ "max_mhz": {
+  "C0": null
+ },
+ "mhz": {
+  "C0": 3000
+ },
+ "quelle": "zenpower",
+ "verlaesslich": true,
+ "je_kern": false,
+ "temp": 55.125,
+ "paket_temp": 55.125,
+ "regel": 55.125,
+ "warm": 85,
+ "kritisch": 95,
+ "geraten": true,
+ "kern_temp": {},
+ "gruppen": {
+  "CCD1": [
+   51.0,
+   0
+  ],
+  "CCD2": [
+   49.5,
+   0
+  ]
+ },
+ "strom": "zenpower",
+ "zaehler": [],
+ "grenze": null,
+ "limit": null,
+ "nennwert": null,
+ "watt": {
+  "package": 41.0,
+  "core": 31.5
+ }
+}

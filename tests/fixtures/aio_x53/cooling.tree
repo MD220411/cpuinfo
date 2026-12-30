@@ -1,0 +1,113 @@
+# NZXT Kraken X53: pump only. The device has not sent a status report yet: every reading is ENODATA.
+f fake/uid = 1000
+f fake/now = 1767225600.000
+f fake/passwd = 0 root\n1000 alex
+f fake/groups = root 0\nalex 1000 member
+f proc/sys/kernel/random/boot_id = 00000000-0000-4000-8000-0000000000c0
+f proc/uptime = 3600.00 14000.00
+f sys/devices/pci0000:00/0000:00:14.0/class = 0x0c0330
+l sys/devices/pci0000:00/0000:00:14.0/subsystem -> ../../../bus/pci
+l sys/devices/pci0000:00/0000:00:14.0/usb1/subsystem -> ../../../../bus/usb
+f sys/devices/pci0000:00/0000:00:14.0/usb1/idVendor = 1d6b
+f sys/devices/pci0000:00/0000:00:14.0/usb1/idProduct = 0002
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/idVendor = 1e71
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/idProduct = 2007
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/serial = 0123456789ABCDEF
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/subsystem -> ../../../../../bus/usb
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/subsystem -> ../../../../../../bus/usb
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/subsystem -> ../../../../../../../bus/hid
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/driver -> ../../../../../../../bus/hid/drivers/nzxt_kraken3
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/uevent = DRIVER=nzxt_kraken3\nHID_ID=0003:00001E71:00002007\nHID_UNIQ=0123456789ABCDEF
+l sys/class/hwmon/hwmon20 -> ../../devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/name = x53
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/device -> ../..
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_input = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_label = Coolant temp
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/fan1_input = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/fan1_label = Pump speed
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/pwm1 = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/pwm1_enable = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point1_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point2_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point3_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point4_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point5_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point6_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point7_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point8_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point9_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point10_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point11_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point12_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point13_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point14_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point15_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point16_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point17_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point18_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point19_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point20_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point21_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point22_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point23_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point24_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point25_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point26_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point27_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point28_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point29_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point30_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point31_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point32_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point33_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point34_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point35_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point36_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point37_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point38_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point39_pwm = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point40_pwm = 0
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point1_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point2_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point3_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point4_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point5_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point6_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point7_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point8_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point9_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point10_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point11_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point12_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point13_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point14_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point15_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point16_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point17_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point18_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point19_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point20_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point21_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point22_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point23_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point24_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point25_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point26_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point27_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point28_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point29_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point30_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point31_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point32_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point33_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point34_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point35_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point36_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point37_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point38_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point39_pwm 0200
+m sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_auto_point40_pwm 0200
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/temp1_input read ENODATA
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/fan1_input read ENODATA
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/pwm1 read ENODATA
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-7/1-7:1.0/0003:1E71:2007.0003/hwmon/hwmon20/pwm1_enable read ENODATA

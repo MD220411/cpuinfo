@@ -1,0 +1,33 @@
+AMD Ryzen 7 5800X 8-Core Processor
+CPU 52 °C   0 %   0 W
+Corsair Commander Pro: fan1 4pin 812 RPM (40 %)   fan2 4pin 795 RPM (40 %)   fan3 3pin 1204 RPM
+Motherboard (NCT6798): Fan 1 1121 RPM (42 %)   Fan 3 864 RPM (36 %)   Fan 5 1343 RPM (50 %)
+Radeon RX 6800 XT 61 °C   97 %   236 of 272 W   VRAM 8.5G of 16.0G   2310 MHz   Fan 42 %
+RAM 10.1G of 31.2G (Cache 12.4G)   Load average 0.4 0.3 0.3   Uptime 1 d 0:00 h
+nvme0n1 reads 0/s, writes 0/s
+sda reads 0/s, writes 0/s
+/home 600G of 1.8T   / 190G of 500G   /boot 124M of 1.0G
+enp5s0 receives 0/s, sends 0/s
+Motherboard 34 °C   NVMe 42 °C   RAM 36-38 °C   Ethernet 44 °C
+
+Core  Threads     Clock  Usage
+C0    0,8      3800 MHz    0 %
+C1    1,9      3799 MHz    0 %
+C2    2,10     3798 MHz    0 %
+C3    3,11     3797 MHz    0 %
+C4    4,12     3796 MHz    0 %
+C5    5,13     3795 MHz    0 %
+C6    6,14     3794 MHz    0 %
+C7    7,15     3793 MHz    0 %
+
+    PID  User        CPU%    RAM  GPU%   VRAM   Watt  Command
+   2101  alex         0.0   5.3G     0   6.0G    0.0  /home/alex/Games/Example Game/game.x86_64 -fullscreen
+   2345  alex         0.0   2.2G     0   1.0G    0.0  python3 infer.py --device rocm --password not-a-real-password
+   2001  alex         0.0   640M     0   512M    0.0  /usr/lib/firefox/firefox
+   1290  alex         0.0   420M     0     0K    0.0  /usr/bin/plasmashell --no-respawn
+   2002  alex         0.0   380M     0     0K    0.0  /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsLen 41311 {0
+   1100  alex         0.0   310M     0   196M    0.0  /usr/bin/kwin_wayland --wayland-fd 7 --socket wayland-0 --xwayland
+   2050  alex         0.0   260M     0   128M    0.0  /home/alex/.local/share/Steam/ubuntu12_32/steam -srt-logger-opened
+   2077  alex         0.0   190M     0     0K    0.0  ./steamwebhelper --type=gpu-process --disable-gpu-sandbox
+   2222  alex         0.0   120M     0     0K    0.0  /usr/bin/konsole
+   1287  alex         0.0   110M     0  64.0M    0.0  /usr/bin/Xwayland :1 -rootless -core -listenfd 74

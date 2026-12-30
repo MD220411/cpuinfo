@@ -1,0 +1,25 @@
+{
+ "gpus": [
+  {
+   "id": "0000:01:00.0",
+   "index": 0,
+   "name": "GTX 660",
+   "kurz": "GPU",
+   "hersteller": "nvidia",
+   "treiber": "nouveau",
+   "art": "dgpu",
+   "schlaeft": false,
+   "hinweis": "nouveau",
+   "hat_prozesse": false,
+   "heiss": 105,
+   "auslastung": null,
+   "vram": null,
+   "temp": 43.0,
+   "watt": null,
+   "takt": null,
+   "luefter_liste": [[1110, 40]],
+   "drehzahl": 1110,
+   "luefter": 40
+  }
+ ]
+}

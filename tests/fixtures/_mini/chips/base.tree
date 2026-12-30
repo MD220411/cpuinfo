@@ -1,0 +1,4 @@
+# One hwmon chip per rule of the classification table (DESIGN 4.2, tests/test_hwmon.py).
+f fake/uid = 1000
+f proc/uptime = 500.00 4000.00
+f sys/devices/system/cpu/online = 0

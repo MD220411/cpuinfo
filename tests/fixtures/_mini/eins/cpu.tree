@@ -1,0 +1,13 @@
+# CPU side of the tiny machine.
+l sys/class/hwmon/hwmon0 -> ../../devices/platform/coretemp.0/hwmon/hwmon0
+f sys/devices/platform/coretemp.0/hwmon/hwmon0/name = coretemp
+l sys/devices/platform/coretemp.0/hwmon/hwmon0/device -> ../..
+f sys/devices/platform/coretemp.0/hwmon/hwmon0/temp1_input = 41000
+f sys/devices/platform/coretemp.0/hwmon/hwmon0/temp1_label = Package id 0
+f sys/devices/platform/coretemp.0/hwmon/hwmon0/temp1_max = 80000
+f sys/devices/platform/coretemp.0/hwmon/hwmon0/temp1_crit = 100000
+f sys/devices/platform/coretemp.0/hwmon/hwmon0/temp2_input = 39000
+f sys/devices/platform/coretemp.0/hwmon/hwmon0/temp2_label = Core 0
+l sys/devices/platform/coretemp.0/subsystem -> ../../../bus/platform
+l sys/devices/platform/coretemp.0/driver -> ../../../bus/platform/drivers/coretemp
+f proc/stat = cpu  10 0 10 100 0 0 0 0 0 0\ncpu0 5 0 5 50 0 0 0 0 0 0\ncpu1 5 0 5 50 0 0 0 0 0 0

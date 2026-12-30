@@ -1,0 +1,379 @@
+# Captured by tools/snapshot_tree.py. Identifying values are masked; numbers are renumbered.
+d sys/bus/hid
+d sys/bus/hid/drivers/nzxt_kraken3
+d sys/bus/pci/drivers/xhci_hcd
+d sys/bus/platform/drivers/nct6683
+d sys/bus/usb
+d sys/bus/usb/drivers/usb
+d sys/bus/usb/drivers/usbhid
+l sys/class/hwmon/hwmon20 -> ../../devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20
+l sys/class/hwmon/hwmon21 -> ../../devices/platform/nct6683.2592/hwmon/hwmon21
+l sys/class/thermal/cooling_device20 -> ../../devices/virtual/thermal/cooling_device20
+l sys/class/thermal/cooling_device21 -> ../../devices/virtual/thermal/cooling_device21
+l sys/class/thermal/cooling_device22 -> ../../devices/virtual/thermal/cooling_device22
+l sys/class/thermal/cooling_device23 -> ../../devices/virtual/thermal/cooling_device23
+f sys/devices/pci0000:00/0000:00:14.0/class = 0x0c0330
+f sys/devices/pci0000:00/0000:00:14.0/device = 0x7ae0
+l sys/devices/pci0000:00/0000:00:14.0/driver -> ../../../bus/pci/drivers/xhci_hcd
+f sys/devices/pci0000:00/0000:00:14.0/power/control = auto
+f sys/devices/pci0000:00/0000:00:14.0/power/runtime_status = active
+f sys/devices/pci0000:00/0000:00:14.0/revision = 0x11
+l sys/devices/pci0000:00/0000:00:14.0/subsystem -> ../../../bus/pci
+f sys/devices/pci0000:00/0000:00:14.0/subsystem_device = 0x7d25
+f sys/devices/pci0000:00/0000:00:14.0/subsystem_vendor = 0x1462
+d sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/driver -> ../../../../../../../../bus/hid/drivers/nzxt_kraken3
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/device -> ../../../0003:1E71:300E.0005
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/fan1_input = 2940
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/fan1_label = Pump speed
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/fan2_input = 1372
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/fan2_label = Fan speed
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/name = kraken2023
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/pwm1 = 227
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/pwm1_enable = 2
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/pwm2 = 173
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/pwm2_enable = 2
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/subsystem -> ../../../../../../../../../../class/hwmon
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point1_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point1_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point2_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point2_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point3_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point3_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point4_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point4_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point5_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point5_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point6_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point6_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point7_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point7_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point8_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point8_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point9_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point9_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point10_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point10_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point11_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point11_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point12_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point12_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point13_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point13_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point14_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point14_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point15_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point15_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point16_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point16_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point17_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point17_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point18_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point18_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point19_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point19_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point20_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point20_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point21_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point21_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point22_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point22_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point23_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point23_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point24_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point24_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point25_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point25_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point26_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point26_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point27_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point27_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point28_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point28_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point29_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point29_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point30_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point30_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point31_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point31_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point32_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point32_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point33_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point33_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point34_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point34_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point35_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point35_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point36_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point36_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point37_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point37_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point38_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point38_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point39_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point39_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point40_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_auto_point40_pwm read EACCES
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_input = 29400
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp1_label = Coolant temp
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point1_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point1_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point2_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point2_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point3_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point3_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point4_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point4_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point5_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point5_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point6_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point6_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point7_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point7_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point8_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point8_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point9_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point9_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point10_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point10_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point11_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point11_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point12_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point12_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point13_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point13_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point14_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point14_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point15_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point15_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point16_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point16_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point17_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point17_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point18_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point18_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point19_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point19_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point20_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point20_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point21_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point21_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point22_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point22_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point23_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point23_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point24_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point24_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point25_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point25_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point26_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point26_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point27_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point27_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point28_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point28_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point29_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point29_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point30_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point30_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point31_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point31_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point32_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point32_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point33_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point33_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point34_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point34_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point35_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point35_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point36_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point36_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point37_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point37_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point38_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point38_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point39_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point39_pwm read EACCES
+f! sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point40_pwm =
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/hwmon/hwmon20/temp2_auto_point40_pwm read EACCES
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/subsystem -> ../../../../../../../../bus/hid
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/0003:1E71:300E.0005/uevent = DRIVER=nzxt_kraken3\nHID_ID=0003:00001E71:0000300E\nHID_NAME=NZXT Inc. NZXT Kraken Base\nHID_PHYS=usb-0000:00:14.0-13.1/input1\nHID_UNIQ=SERIAL0001\nMODALIAS=hid:b0003g0001v00001E71p0000300E
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/driver -> ../../../../../../../bus/usb/drivers/usbhid
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/1-13.1:1.1/subsystem -> ../../../../../../../bus/usb
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/bcdDevice = 0200
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/driver -> ../../../../../../bus/usb/drivers/usb
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/idProduct = 300e
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/idVendor = 1e71
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/manufacturer = NZXT Inc.
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/product = NZXT Kraken Base
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/serial = SERIAL0002
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/1-13.1/subsystem -> ../../../../../../bus/usb
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/bcdDevice = 6090
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/driver -> ../../../../../bus/usb/drivers/usb
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/idProduct = 0608
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/idVendor = 05e3
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/product = USB2.0 Hub
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-13/subsystem -> ../../../../../bus/usb
+f sys/devices/pci0000:00/0000:00:14.0/usb1/bcdDevice = 0700
+l sys/devices/pci0000:00/0000:00:14.0/usb1/driver -> ../../../../bus/usb/drivers/usb
+f sys/devices/pci0000:00/0000:00:14.0/usb1/idProduct = 0002
+f sys/devices/pci0000:00/0000:00:14.0/usb1/idVendor = 1d6b
+f sys/devices/pci0000:00/0000:00:14.0/usb1/manufacturer = Linux 7.0.0-56-generic xhci-hcd
+f sys/devices/pci0000:00/0000:00:14.0/usb1/product = xHCI Host Controller
+f sys/devices/pci0000:00/0000:00:14.0/usb1/serial = SERIAL0003
+l sys/devices/pci0000:00/0000:00:14.0/usb1/subsystem -> ../../../../bus/usb
+f sys/devices/pci0000:00/0000:00:14.0/vendor = 0x8086
+d sys/devices/platform/nct6683.2592
+l sys/devices/platform/nct6683.2592/driver -> ../../../bus/platform/drivers/nct6683
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/beep_enable = 0
+l sys/devices/platform/nct6683.2592/hwmon/hwmon21/device -> ../../../nct6683.2592
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan1_input = 2948
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan1_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan1_pulses = 2
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan2_input = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan2_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan2_pulses = 2
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan3_input = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan3_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan3_pulses = 2
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan4_input = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan4_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan4_pulses = 2
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan5_input = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan5_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan5_pulses = 2
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan6_input = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan6_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan6_pulses = 2
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan7_input = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan7_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan7_pulses = 2
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan8_input = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan8_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan8_pulses = 2
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan9_input = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan9_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan9_pulses = 2
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan10_input = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan10_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/fan10_pulses = 2
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in0_input = 992
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in0_label = VIN0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in0_max = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in0_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in1_input = 1008
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in1_label = VIN1
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in1_max = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in1_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in2_input = 1248
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in2_label = VIN2
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in2_max = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in2_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in3_input = 1264
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in3_label = VIN3
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in3_max = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in3_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in4_input = 672
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in4_label = VIN4
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in4_max = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in4_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in5_input = 912
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in5_label = VIN5
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in5_max = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in5_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in6_input = 896
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in6_label = VIN6
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in6_max = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in6_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in7_input = 1520
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in7_label = VIN7
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in7_max = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in7_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in8_input = 3344
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in8_label = VCC
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in8_max = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/in8_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/intrusion0_alarm = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/name = nct6687
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/pwm1 = 126
+m sys/devices/platform/nct6683.2592/hwmon/hwmon21/pwm1 0444
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/pwm2 = 255
+m sys/devices/platform/nct6683.2592/hwmon/hwmon21/pwm2 0444
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/pwm3 = 153
+m sys/devices/platform/nct6683.2592/hwmon/hwmon21/pwm3 0444
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/pwm4 = 153
+m sys/devices/platform/nct6683.2592/hwmon/hwmon21/pwm4 0444
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/pwm5 = 153
+m sys/devices/platform/nct6683.2592/hwmon/hwmon21/pwm5 0444
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/pwm6 = 153
+m sys/devices/platform/nct6683.2592/hwmon/hwmon21/pwm6 0444
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/pwm7 = 153
+m sys/devices/platform/nct6683.2592/hwmon/hwmon21/pwm7 0444
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/pwm8 = 153
+m sys/devices/platform/nct6683.2592/hwmon/hwmon21/pwm8 0444
+l sys/devices/platform/nct6683.2592/hwmon/hwmon21/subsystem -> ../../../../../class/hwmon
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp1_crit = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp1_input = 44000
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp1_label = PECI 0.0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp1_max = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp1_max_hyst = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp1_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp1_type = 6
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp2_crit = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp2_input = 41000
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp2_label = Diode 0 (curr)
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp2_max = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp2_max_hyst = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp2_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp2_type = 3
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp3_crit = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp3_input = 38500
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp3_label = Thermistor 15
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp3_max = 122000
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp3_max_hyst = 22000
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp3_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp3_type = 4
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp4_crit = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp4_input = 56000
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp4_label = PCH CHIP
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp4_max = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp4_max_hyst = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp4_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp5_crit = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp5_input = 35500
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp5_label = Thermistor 16
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp5_max = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp5_max_hyst = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp5_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp5_type = 4
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp6_crit = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp6_input = 31000
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp6_label = Thermistor 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp6_max = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp6_max_hyst = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp6_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp6_type = 4
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp7_crit = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp7_input = 31500
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp7_label = Thermistor 1
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp7_max = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp7_max_hyst = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp7_min = 0
+f sys/devices/platform/nct6683.2592/hwmon/hwmon21/temp7_type = 4
+l sys/devices/platform/nct6683.2592/subsystem -> ../../../bus/platform
+f sys/devices/virtual/thermal/cooling_device20/cur_state = 0
+f sys/devices/virtual/thermal/cooling_device20/max_state = 1
+l sys/devices/virtual/thermal/cooling_device20/subsystem -> ../../../../class/thermal
+f sys/devices/virtual/thermal/cooling_device20/type = Fan
+f sys/devices/virtual/thermal/cooling_device21/cur_state = 0
+f sys/devices/virtual/thermal/cooling_device21/max_state = 1
+l sys/devices/virtual/thermal/cooling_device21/subsystem -> ../../../../class/thermal
+f sys/devices/virtual/thermal/cooling_device21/type = Fan
+f sys/devices/virtual/thermal/cooling_device22/cur_state = 0
+f sys/devices/virtual/thermal/cooling_device22/max_state = 1
+l sys/devices/virtual/thermal/cooling_device22/subsystem -> ../../../../class/thermal
+f sys/devices/virtual/thermal/cooling_device22/type = Fan
+f sys/devices/virtual/thermal/cooling_device23/cur_state = 0
+f sys/devices/virtual/thermal/cooling_device23/max_state = 1
+l sys/devices/virtual/thermal/cooling_device23/subsystem -> ../../../../class/thermal
+f sys/devices/virtual/thermal/cooling_device23/type = Fan

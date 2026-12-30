@@ -1,0 +1,30 @@
+{
+ "about": "Limits of DESIGN 7.3 for tools/perf.py. Reference machine: Core i7-12700KF, RTX 3060, Kraken 2023, about 400 processes, llama-server running; terminal 180x50, default settings. CPU in percent of one core, memory in MiB.",
+ "metrics": {
+  "tui_cpu": {"target": 0.9, "fail": 1.2, "unit": "%", "what": "live view, focused, overview, no exact PCIe counting"},
+  "tui_cpu_pcie": {"target": 1.1, "fail": 1.4, "unit": "%", "what": "live view, focused, overview, exact PCIe counting on screen"},
+  "tui_cpu_unfocused": {"target": 0.35, "fail": 0.5, "unit": "%", "what": "live view, terminal without the keyboard focus"},
+  "tui_iterations": {"target": 2.5, "fail": 4, "unit": "/s", "what": "turns of the main loop without exact PCIe counting"},
+  "tui_iterations_pcie": {"target": 8, "fail": 9, "unit": "/s", "what": "turns of the main loop with exact PCIe counting"},
+  "tui_opens": {"target": 300, "fail": 400, "unit": "/s", "what": "files opened, default columns"},
+  "tui_preads": {"target": 150, "fail": 200, "unit": "/s", "what": "kept files read again"},
+  "tui_syscalls": {"target": 1300, "fail": 1800, "unit": "/s", "what": "all system calls (strace)"},
+  "tui_rss_mb": {"target": 50, "fail": 56, "unit": "MiB", "what": "live view with the NVIDIA library"},
+  "tui_rss_mb_amd_radeon_corsair": {"target": 24, "fail": 28, "unit": "MiB", "what": "live view without the NVIDIA library (fixture)"},
+  "service_cpu_lcd": {"target": 0.5, "fail": 0.6, "unit": "%", "what": "service, Kraken curves and display, public set_screen path"},
+  "service_cpu_lcd_fast": {"target": 0.2, "fail": 0.3, "unit": "%", "what": "service, Kraken curves and display, fast path"},
+  "service_cpu_curves": {"target": 0.03, "fail": 0.05, "unit": "%", "what": "service, Kraken curves only, over 300 s"},
+  "service_rss_lcd_mb": {"target": 36, "fail": 40, "unit": "MiB", "what": "service with display"},
+  "service_rss_mb": {"target": 15, "fail": 18, "unit": "MiB", "what": "service without display"},
+  "version_ms": {"target": 20, "fail": 40, "unit": "ms", "what": "cpuinfo --version, installed copy"},
+  "help_ms": {"target": 30, "fail": 50, "unit": "ms", "what": "cpuinfo --help, installed copy"},
+  "once_ms": {"target": 600, "fail": 800, "unit": "ms", "what": "cpuinfo --once"},
+  "first_frame_ms": {"target": 100, "fail": 150, "unit": "ms", "what": "first frame, answering terminal"},
+  "first_frame_silent_new_ms": {"target": 1200, "fail": 1400, "unit": "ms", "what": "first frame, silent terminal, first start"},
+  "first_frame_silent_known_ms": {"target": 150, "fail": 250, "unit": "ms", "what": "first frame, silent terminal, later starts"},
+  "micro_monitor_0_ms": {"target": 0.15, "fail": 0.25, "unit": "ms", "what": "Monitor.messen(kerne=False)"},
+  "micro_monitor_1_ms": {"target": 0.4, "fail": 0.6, "unit": "ms", "what": "Monitor.messen(kerne=True)"},
+  "micro_scan_stat_ms": {"target": 2.0, "fail": 2.6, "unit": "ms", "what": "process scan, stat of all and the visible rows"},
+  "micro_scan_alles_ms": {"target": 3.0, "fail": 3.8, "unit": "ms", "what": "process scan, statm and io of all"}
+ }
+}

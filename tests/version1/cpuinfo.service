@@ -1,0 +1,11 @@
+[Unit]
+Description=cpuinfo: Pumpe, Lüfter und Display der NZXT Kraken
+
+[Service]
+ExecStart="/home/user/.local/bin/cpuinfo" --dienst
+RuntimeDirectory=cpuinfo
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target

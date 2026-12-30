@@ -1,0 +1,24 @@
+{
+ "gpus": [
+  {
+   "id": "fb000000.gpu",
+   "index": 0,
+   "name": "Mali (RK3588)",
+   "kurz": "GPU",
+   "hersteller": "other",
+   "treiber": "panthor",
+   "art": "soc",
+   "primaer": true,
+   "schlaeft": false,
+   "geteilt": true,
+   "hat_prozesse": false,
+   "braucht_fdinfo": true,
+   "heiss": 95,
+   "takt": 300,
+   "takt_max": 1000,
+   "auslastung": null,
+   "watt": null,
+   "vram_gesamt": null
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "gpus": [
+  {
+   "id": "0000:03:00.0",
+   "index": 0,
+   "name": "Arc B580",
+   "kurz": "GPU",
+   "hersteller": "intel",
+   "treiber": "xe",
+   "art": "dgpu",
+   "schlaeft": false,
+   "geteilt": false,
+   "braucht_fdinfo": true,
+   "heiss": 105,
+   "takt": 2450,
+   "takt_max": 2850,
+   "temp": 56.0,
+   "temp_mem": 62.0,
+   "watt_grenze": 190.0,
+   "luefter_liste": [[1350, null], [1340, null]],
+   "drehzahl": 1350,
+   "luefter": null,
+   "pcie": null
+  }
+ ]
+}

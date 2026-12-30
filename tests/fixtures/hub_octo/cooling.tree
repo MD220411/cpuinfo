@@ -1,0 +1,60 @@
+# Aquacomputer Octo: eight fans without pwmN_enable, a flow sensor as fan9, only one temperature sensor connected.
+f fake/uid = 1000
+f fake/now = 1767225600.000
+f fake/passwd = 0 root\n1000 alex
+f fake/groups = root 0\nalex 1000 member
+f proc/sys/kernel/random/boot_id = 00000000-0000-4000-8000-0000000000c0
+f proc/uptime = 3600.00 14000.00
+f sys/devices/pci0000:00/0000:00:14.0/class = 0x0c0330
+l sys/devices/pci0000:00/0000:00:14.0/subsystem -> ../../../bus/pci
+l sys/devices/pci0000:00/0000:00:14.0/usb1/subsystem -> ../../../../bus/usb
+f sys/devices/pci0000:00/0000:00:14.0/usb1/idVendor = 1d6b
+f sys/devices/pci0000:00/0000:00:14.0/usb1/idProduct = 0002
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/idVendor = 0c70
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/idProduct = f011
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/serial = 03577-52143
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/subsystem -> ../../../../../bus/usb
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/subsystem -> ../../../../../../bus/usb
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/subsystem -> ../../../../../../../bus/hid
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/driver -> ../../../../../../../bus/hid/drivers/aquacomputer_d5next
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/uevent = DRIVER=aquacomputer_d5next\nHID_ID=0003:00000C70:0000F011\nHID_UNIQ=03577-52143
+l sys/class/hwmon/hwmon20 -> ../../devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/name = octo
+l sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/device -> ../..
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/fan1_input = 650
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/fan1_label = Fan 1 speed
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/pwm1 = 89
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/fan2_input = 660
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/fan2_label = Fan 2 speed
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/pwm2 = 89
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/fan3_input = 670
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/fan3_label = Fan 3 speed
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/pwm3 = 89
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/fan4_input = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/fan4_label = Fan 4 speed
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/pwm4 = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/fan5_input = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/fan5_label = Fan 5 speed
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/pwm5 = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/fan6_input = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/fan6_label = Fan 6 speed
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/pwm6 = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/fan7_input = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/fan7_label = Fan 7 speed
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/pwm7 = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/fan8_input = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/fan8_label = Fan 8 speed
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/pwm8 = 0
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/fan9_input = 1420
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/fan9_label = Flow speed [dL/h]
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/temp1_input = 24500
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/temp1_label = Sensor 1
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/temp2_input = 25000
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/temp2_label = Sensor 2
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/temp3_input = 25500
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/temp3_label = Sensor 3
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/temp4_input = 26000
+f sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/temp4_label = Sensor 4
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/temp2_input read ENODATA
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/temp3_input read ENODATA
+e sys/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8:1.0/0003:0C70:F011.0005/hwmon/hwmon20/temp4_input read ENODATA

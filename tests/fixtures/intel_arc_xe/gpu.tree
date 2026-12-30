@@ -1,0 +1,63 @@
+# Mini: Arc B580 with the xe driver: energy counters in hwmon, cycle counters in fdinfo.
+# Written for the tests after the kernel documentation, not captured.
+f fake/uid = 1000
+f fake/now = 1767225600.000
+f sys/devices/pci0000:00/0000:00:01.0/class = 0x060400
+f sys/devices/pci0000:00/0000:00:01.0/vendor = 0x8086
+f sys/devices/pci0000:00/0000:00:01.0/device = 0xa70d
+f sys/devices/pci0000:00/0000:00:01.0/revision = 0x00
+f sys/devices/pci0000:00/0000:00:01.0/uevent = DRIVER=pcieport\nPCI_CLASS=60400\nPCI_ID=8086:A70D\nPCI_SLOT_NAME=0000:00:01.0
+f sys/devices/pci0000:00/0000:00:01.0/power/runtime_status = active
+f sys/devices/pci0000:00/0000:00:01.0/power/control = on
+l sys/devices/pci0000:00/0000:00:01.0/subsystem -> ../../../bus/pci
+l sys/bus/pci/devices/0000:00:01.0 -> ../../../devices/pci0000:00/0000:00:01.0
+d sys/bus/pci/drivers/pcieport
+l sys/devices/pci0000:00/0000:00:01.0/driver -> ../../../bus/pci/drivers/pcieport
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/class = 0x030000
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/vendor = 0x8086
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/device = 0xe20b
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/revision = 0x00
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/subsystem_vendor = 0x8086
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/subsystem_device = 0x1100
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/uevent = DRIVER=xe\nPCI_CLASS=30000\nPCI_ID=8086:E20B\nPCI_SUBSYS_ID=8086:1100\nPCI_SLOT_NAME=0000:03:00.0
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/power/runtime_status = active
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/power/control = auto
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/boot_vga = 0
+l sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/subsystem -> ../../../../bus/pci
+l sys/bus/pci/devices/0000:03:00.0 -> ../../../devices/pci0000:00/0000:00:01.0/0000:03:00.0
+d sys/bus/pci/drivers/xe
+l sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/driver -> ../../../../bus/pci/drivers/xe
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/drm/card0/dev = 226:0
+l sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/drm/card0/device -> ../..
+l sys/class/drm/card0 -> ../../devices/pci0000:00/0000:00:01.0/0000:03:00.0/drm/card0
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/drm/renderD128/dev = 226:128
+l sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/drm/renderD128/device -> ../..
+l sys/class/drm/renderD128 -> ../../devices/pci0000:00/0000:00:01.0/0000:03:00.0/drm/renderD128
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/tile0/gt0/freq0/act_freq = 2450
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/tile0/gt0/freq0/cur_freq = 2850
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/tile0/gt0/freq0/rp0_freq = 2850
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/tile0/gt0/gtidle/name = gt0-rc
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/tile0/gt0/gtidle/idle_status = gt-c0
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/tile0/gt0/gtidle/idle_residency_ms = 900000
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/hwmon/hwmon10/name = xe
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/hwmon/hwmon10/energy1_label = card
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/hwmon/hwmon10/energy1_input = 500000000
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/hwmon/hwmon10/energy2_label = pkg
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/hwmon/hwmon10/energy2_input = 400000000
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/hwmon/hwmon10/power1_label = card
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/hwmon/hwmon10/power1_max = 190000000
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/hwmon/hwmon10/power2_max = 0
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/hwmon/hwmon10/temp2_label = pkg
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/hwmon/hwmon10/temp2_input = 56000
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/hwmon/hwmon10/temp2_crit = 105000
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/hwmon/hwmon10/temp3_label = vram
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/hwmon/hwmon10/temp3_input = 62000
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/hwmon/hwmon10/fan1_input = 1350
+f sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/hwmon/hwmon10/fan2_input = 1340
+l sys/devices/pci0000:00/0000:00:01.0/0000:03:00.0/hwmon/hwmon10/device -> ../..
+l sys/class/hwmon/hwmon10 -> ../../devices/pci0000:00/0000:00:01.0/0000:03:00.0/hwmon/hwmon10
+l proc/100/fd/7 -> /dev/dri/renderD128
+f proc/100/fdinfo/7 = pos:\t0\nflags:\t02100002\nmnt_id:\t27\nino:\t728\ndrm-driver:\txe\ndrm-client-id:\t2\ndrm-pdev:\t0000:03:00.0\ndrm-total-system:\t0\ndrm-resident-system:\t2 MiB\ndrm-resident-gtt:\t4 MiB\ndrm-resident-vram0:\t1024 MiB\ndrm-resident-stolen:\t0\ndrm-cycles-rcs:\t1000000\ndrm-total-cycles-rcs:\t100000000\ndrm-cycles-bcs:\t0\ndrm-total-cycles-bcs:\t100000000\ndrm-cycles-vcs:\t200000\ndrm-total-cycles-vcs:\t100000000\ndrm-engine-capacity-vcs:\t2\ndrm-cycles-vecs:\t0\ndrm-total-cycles-vecs:\t100000000\ndrm-engine-capacity-vecs:\t2\ndrm-cycles-ccs:\t0\ndrm-total-cycles-ccs:\t100000000
+l proc/101/fd/7 -> /dev/dri/renderD128
+f proc/101/fdinfo/7 = pos:\t0\nflags:\t02100002\nmnt_id:\t27\nino:\t728\ndrm-driver:\txe\ndrm-client-id:\t3\ndrm-pdev:\t0000:03:00.0\ndrm-total-system:\t0\ndrm-resident-system:\t2 MiB\ndrm-resident-gtt:\t4 MiB\ndrm-resident-vram0:\t2048 MiB\ndrm-resident-stolen:\t0\ndrm-cycles-rcs:\t0\ndrm-total-cycles-rcs:\t100000000\ndrm-cycles-bcs:\t0\ndrm-total-cycles-bcs:\t100000000\ndrm-cycles-vcs:\t0\ndrm-total-cycles-vcs:\t100000000\ndrm-engine-capacity-vcs:\t2\ndrm-cycles-vecs:\t0\ndrm-total-cycles-vecs:\t100000000\ndrm-engine-capacity-vecs:\t2\ndrm-cycles-ccs:\t5000000\ndrm-total-cycles-ccs:\t100000000
+f usr/share/misc/pci.ids = #\n#\tList of PCI ID's (excerpt for the tests)\n#\n1002  Advanced Micro Devices, Inc. [AMD/ATI]\n\t1681  Rembrandt [Radeon 680M]\n\t73bf  Navi 21 [Radeon RX 6800/6800 XT / 6900 XT]\n\t\t1002 0e3a  Radeon RX 6900 XT\n\t\t1da2 438e  NITRO+ Radeon RX 6800 XT\n\t\t1da2 440f  TOXIC RX 6900 XT\n\t73c3  Navi 22\n10de  NVIDIA Corporation\n\t0fc6  GK107 [GeForce GTX 650]\n\t11c0  GK106 [GeForce GTX 660]\n\t2504  GA106 [GeForce RTX 3060 Lite Hash Rate]\n\t25a2  GA107M [GeForce RTX 3050 Mobile]\n1af4  Red Hat, Inc.\n\t1050  Virtio 1.0 GPU\n8086  Intel Corporation\n\t46a6  Alder Lake-P GT2 [Iris Xe Graphics]\n\t56a0  DG2 [Arc A770]\n\te20b  Battlemage G21 [Arc B580]\nC 03  Display controller\n\t00  VGA compatible controller

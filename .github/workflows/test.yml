@@ -1,0 +1,70 @@
+name: test
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    # setup-python has Python 3.8 for Ubuntu up to 24.04 only; ubuntu-latest is newer.
+    runs-on: ${{ matrix.os || 'ubuntu-latest' }}
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.8", "3.x"]
+        include:
+          - python-version: "3.8"
+            os: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python tools/check_names.py src tests tools
+      - run: python tools/check_i18n.py
+      - run: python -m unittest discover -s tests -t .
+
+  # The real thing on a machine that is thrown away: sudo, udev and systemd.
+  install:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: python3 tools/build.py
+      - run: CPUINFO_CI=1 bash tools/ci_install.sh "$(ls dist/cpuinfo-*.pyz)" host
+
+  # Other distributions, without systemd.
+  distributions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - image: ubuntu:20.04
+            prepare: apt-get update -qq && apt-get install -y -qq python3 >/dev/null
+          - image: debian:stable
+            prepare: apt-get update -qq && apt-get install -y -qq python3 >/dev/null
+          - image: fedora:latest
+            prepare: dnf install -y -q python3 >/dev/null
+          - image: archlinux:latest
+            prepare: pacman -Sy --noconfirm python >/dev/null
+          - image: opensuse/tumbleweed
+            prepare: zypper -q install -y python3 python3-curses >/dev/null
+          - image: alpine:latest
+            prepare: apk add -q bash python3
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: python3 tools/build.py
+      - name: install in ${{ matrix.image }}
+        run: >
+          docker run --rm -e CPUINFO_CI=1 -v "$PWD:/w:ro" ${{ matrix.image }}
+          sh -c '${{ matrix.prepare }} && bash /w/tools/ci_install.sh /w/dist/cpuinfo-*.pyz container'

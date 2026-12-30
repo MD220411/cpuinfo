@@ -1,0 +1,36 @@
+{
+ "modell": "Intel(R) Core(TM) i3 CPU 530 @ 2.93GHz",
+ "hersteller": "intel",
+ "familie": 6,
+ "virtuell": false,
+ "pakete": 1,
+ "threads": 3,
+ "arten": {
+  "C": 2
+ },
+ "max_mhz": {
+  "C0": null
+ },
+ "mhz": {
+  "C0": 2933
+ },
+ "quelle": "coretemp",
+ "verlaesslich": true,
+ "je_kern": true,
+ "temp": 41.0,
+ "paket_temp": 41.0,
+ "regel": 41.0,
+ "warm": 89,
+ "kritisch": 105,
+ "geraten": false,
+ "kern_temp": {
+  "C0": 38.0,
+  "C1": 41.0
+ },
+ "gruppen": {},
+ "strom": null,
+ "zaehler": [],
+ "grenze": null,
+ "limit": null,
+ "nennwert": null
+}

@@ -1,0 +1,35 @@
+{
+ "modell": "AMD Ryzen AI 9 HX 370 w/ Radeon 890M",
+ "hersteller": "amd",
+ "familie": 26,
+ "virtuell": false,
+ "pakete": 1,
+ "threads": 24,
+ "arten": {
+  "P": 4,
+  "E": 8
+ },
+ "max_mhz": {
+  "P0": 5157,
+  "E0": 3300
+ },
+ "mhz": {
+  "P0": 2000
+ },
+ "quelle": "k10temp",
+ "verlaesslich": true,
+ "je_kern": false,
+ "temp": 48.875,
+ "paket_temp": 48.875,
+ "regel": 48.875,
+ "warm": 90,
+ "kritisch": 100,
+ "geraten": true,
+ "kern_temp": {},
+ "gruppen": {},
+ "strom": null,
+ "zaehler": [],
+ "grenze": null,
+ "limit": null,
+ "nennwert": null
+}
