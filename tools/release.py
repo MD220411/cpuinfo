@@ -5,7 +5,8 @@ It publishes nothing itself: no network, no gh, no git command that changes anyt
 
     python3 tools/release.py [--skip-remote]    all checks, dist/, and the commands to paste
     python3 tools/release.py --support          only rewrite docs/SUPPORT.md from the tables of the program
-    python3 tools/release.py --screens          only redraw the screens in README.md and README.de.md"""
+
+The pictures in the README files are made by tools/screens.py."""
 
 from __future__ import annotations
 
@@ -529,92 +530,6 @@ def freigabe(wurzel, ohne_fern) -> None:
           flush=True)
 
 
-# ---------------------------------------------------------------- the screens in the README files
-
-BREITE = 96         # columns that fit into a code block on GitHub without scrolling
-# name of the block in the README -> (lines, keys to press)
-BILDER = {"overview": (30, ()), "cooling": (15, ("5",))}
-# Load that is played on the recorded machine, whose counters stand still: percent per CPU thread, percent of one
-# CPU per process, watts per energy counter
-LAST_CPUS = (64, 12, 38, 9, 71, 15, 22, 6, 31, 8, 17, 4, 12, 3, 9, 2, 14, 7, 11, 5)
-LAST_PROZESSE = {4489: 148, 2994: 31, 2741: 7, 3192: 4, 1975: 1}
-LAST_WATT = {"intel-rapl:0": 58, "intel-rapl:0/intel-rapl:0:0": 41}
-
-
-def spiele_last(wurzel, sekunden, stand) -> None:
-    """Moves the counters of a built fixture on as if the machine had worked for that long. stand: their first
-    contents, filled by the first call."""
-    def ersetze(pfad, aendern):
-        if pfad not in stand:
-            with open(pfad, encoding="utf-8") as datei:
-                stand[pfad] = datei.read()
-        with open(pfad, "r+", encoding="utf-8") as datei:       # counters only grow: no moment without content
-            datei.write(aendern(stand[pfad]))
-
-    def cpus(text):
-        zeilen, summe = text.split("\n"), 0
-        for stelle, zeile in enumerate(zeilen):
-            teile = zeile.split()
-            if teile and re.fullmatch(r"cpu\d+", teile[0]):
-                ticks = int(sekunden * LAST_CPUS[int(teile[0][3:]) % len(LAST_CPUS)])
-                teile[1], teile[4] = str(int(teile[1]) + ticks), str(int(teile[4]) + int(sekunden * 100) - ticks)
-                zeilen[stelle], summe = " ".join(teile), summe + ticks
-        teile = zeilen[0].split()
-        teile[1] = str(int(teile[1]) + summe)
-        teile[4] = str(int(teile[4]) + int(sekunden * 100) * len(LAST_CPUS) - summe)
-        return "\n".join([" ".join(teile)] + zeilen[1:])
-
-    def prozess(prozent):
-        def aendern(text):
-            vorn, _, hinten = text.rpartition(")")
-            teile = hinten.split()
-            teile[11] = str(int(teile[11]) + int(sekunden * prozent))       # utime
-            return f"{vorn}) {' '.join(teile)}\n"
-        return aendern
-
-    ersetze(f"{wurzel}/proc/stat", cpus)
-    for pid, prozent in LAST_PROZESSE.items():
-        ersetze(f"{wurzel}/proc/{pid}/stat", prozess(prozent))
-    for zone, watt in LAST_WATT.items():
-        ersetze(f"{wurzel}/sys/devices/virtual/powercap/intel-rapl/{zone}/energy_uj",
-                lambda text, watt=watt: f"{int(text) + int(sekunden * watt * 1e6)}\n")
-
-
-def zeichne(sprache) -> dict:
-    """{name: screen text} of BILDER, drawn by the program in a terminal of its own on the recorded machine."""
-    from tests import fake
-    from tests.tui import Tui
-    ergebnis = {}
-    for name, (hoehe, tasten) in BILDER.items():
-        wurzel = fake.baue(MASCHINE)
-        try:
-            umgeb = {"CPUINFO_ROOT": wurzel, "CPUINFO_LANG": sprache, "CPUINFO_STRICT_UI": "1", "TZ": "UTC"}
-            with Tui(BREITE, hoehe, umgebung=umgeb) as tui:
-                stand, anfang = {}, time.monotonic()
-                spiele_last(wurzel, 0, stand)
-                bild = tui.warte_auf_bild()
-                tui.tasten(tasten)
-                while time.monotonic() - anfang < 6:
-                    tui.warte(0.1)
-                    spiele_last(wurzel, time.monotonic() - anfang, stand)
-                if not bild or not tui.laeuft():
-                    raise Halt(f"the program did not draw the screen '{name}':\n{tui.text()[-1500:]}")
-                ergebnis[name] = "\n".join(tui.schirm()).strip("\n")
-        finally:
-            fake.loesche(wurzel)
-    return ergebnis
-
-
-def setze_bilder(text, bilder) -> str:
-    """Replaces the code block behind every '<!-- screen: NAME -->' line."""
-    for name, bild in bilder.items():
-        text, anzahl = re.subn(rf"(<!-- screen: {name} -->\n```text\n).*?(```)",
-                               lambda t, bild=bild: t[1] + bild + "\n" + t[2], text, flags=re.S)
-        if anzahl != 1:
-            raise Halt(f"no block '<!-- screen: {name} -->' to fill")
-    return text
-
-
 def schreibe(wurzel, name, text) -> None:
     with open(os.path.join(wurzel, *name.split("/")), "w", encoding="utf-8", newline="\n") as datei:
         datei.write(text)
@@ -624,9 +539,7 @@ def schreibe(wurzel, name, text) -> None:
 def main(argumente=None, wurzel=WURZEL) -> int:
     parser = argparse.ArgumentParser(prog="release.py", description="Check and build a release. Publishes nothing.")
     parser.add_argument("--skip-remote", action="store_true", help="do not test on the reference machine")
-    nur = parser.add_mutually_exclusive_group()
-    nur.add_argument("--support", action="store_true", help="only write docs/SUPPORT.md")
-    nur.add_argument("--screens", action="store_true", help="only redraw the screens in the README files")
+    parser.add_argument("--support", action="store_true", help="only write docs/SUPPORT.md")
     optionen = parser.parse_args(argumente)
     if not sys.platform.startswith("linux"):
         print("release.py: cpuinfo runs on Linux only, so do its checks (WSL works)", file=sys.stderr)
@@ -634,9 +547,6 @@ def main(argumente=None, wurzel=WURZEL) -> int:
     try:
         if optionen.support:
             schreibe(wurzel, SUPPORT, support_text())
-        elif optionen.screens:
-            for name, sprache in zip(README, ("en", "de")):
-                schreibe(wurzel, name, setze_bilder(lies(wurzel, name), zeichne(sprache)))
         else:
             freigabe(wurzel, optionen.skip_remote)
     except (Halt, build.Baufehler) as problem:

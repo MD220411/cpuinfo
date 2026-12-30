@@ -13,42 +13,10 @@ curl -fL -o cpuinfo.pyz https://github.com/MD220411/cpuinfo/releases/latest/down
 
 Then open a new terminal and type `cpuinfo`.
 
-<!-- screen: overview -->
-```text
-  203 W CPU+GPU   Load average 1.0 1.1 1.2   Uptime 6:03 h   376 processes            13:48:59
-─ ■ CPU i7-12700KF ─ 18 % ─ 46 °C ─ 58 W ─ max 46 °C ──────────────────────────────────── ▂  1 ─
- P0 ━━━━───────  38 %  4.7G 31°  P4 ━━─────────  19 %  4.7G 46°  E0 ━╾─────────  15 %  3.6G 32°
- P1 ━━╾────────  23 %  4.7G 30°  P5 ━──────────  10 %  4.7G 31°  E1 ━──────────   7 %  3.5G 32°
- P2 ━━━━╾──────  43 %  4.7G 33°  P6 ━──────────   7 %  4.7G 36°  E2 ━──────────  11 %  3.6G 32°
- P3 ━╾─────────  14 %  4.7G 31°  P7 ╾──────────   5 %  4.7G 36°  E3 ╾──────────   5 %  3.6G 32°
-─ ■ GPU RTX 3060 ─ 89 % ─ 64 °C ─ 145 W ─ Fan 64 % ────────────────────────────────────── █  2 ─
- Load ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━────  89 %  VRAM ━━━━━━━━━━━━━━━━━━━━━━━━━━─ 11.5G / 12.0G
- 1935 MHz   PCIe ↓     0/s  ↑     0/s   VRAM 7301 MHz   P2   Encoder 0 %   Decoder 0 %
-─ ■ LLM example ─ 1 of 2 slots active ─ context 2.0k / 16.4k ──────────────────────────── ▁  3 ─
-─ ■ Memory ───────────────────────────────────────────────────────────────────────────────── 6 ─
- RAM  ━━━━━━━━━━━━━━━━━━━━━━━━━╾─  7.7G / 45.7G  Swap ───────────────────────────    0K / 4.0G
- sda reads 0/s writes 0/s   / 149G / 225G   enp3s0 ↓ 0/s ↑ 0/s
-─ Processes ─ Sort: CPU ─ 1 of 121 ─────────────────────────────────────────────────────────────
-    PID USER      NI   RAM S  CPU% GPU%  VRAM  WATT COMMAND
-   4489 user       0 34.6G R 148.4   90 10.9G 147.5 llama-server --model /models/example-model-q
-   2994 user       0 65.2M S  31.5              3.6 app
-   2741 user       0  452M S   7.0    0  526M   0.8 gnome-shell
-   3192 user       0 43.7M S   4.0              0.5 app
-   1975 root       0 45.9M S   1.0              0.1 snapd
-      1 root       0 17.0M S   0.0                  systemd
-    573 root      -1 20.5M S   0.0                  systemd-journald
-    618 systemd-   0  7.3M S   0.0                  systemd-oomd
-    621 root       0 15.3M S   0.0                  systemd-udevd
-    625 systemd-   0 14.2M S   0.0                  systemd-resolved
-   1941 avahi      0  4.7M S   0.0                  avahi-daemon:
-   1942 root       0  1.9M S   0.0                  sh
-   1943 messageb   0  8.5M S   0.0                  @dbus-daemon
-   1958 root       0 29.1M S   0.0                  python3
-  ? Help  1-6 Open box  <> Time span  Enter Details  / Filter  S Sort  X End process  Q Quit
-```
+![cpuinfo with CPU, graphics card, language model, power, cooling, memory and processes](docs/images/overview.en.png)
 
-This is the real program on a recorded machine with a simulated load. In a terminal it has colors, and you can click
-on everything.
+This is the real program on a recorded machine with a simulated load. You can click on everything. In a small window
+the boxes become shorter and move below each other.
 
 ## What it shows
 
@@ -96,24 +64,7 @@ report without host name, user name and serial numbers. Read it, then paste it i
 (key `5`) or with `cpuinfo --set`. Before the first change it asks what is connected and names the risks it knows of.
 For a Kraken 2023, `cpuinfo --setup` also offers to apply the recommended curves.
 
-<!-- screen: cooling -->
-```text
-  1 CPU   2 GPU   3 LLM   4 Power   5 Cooling   6 Memory                              13:49:05
-╭─ ■ Fans and pumps ───────────────────────────────────────────────────────────────────────────╮
-│ NZXT Kraken 2023                                                Liquid 29.4 °C   not managed │
-│   Pump     ◂ auto   ▸         2940 RPM   89 %                                                │
-│   Fan        auto             1372 RPM   68 %                                                │
-│   Display    auto                                                                            │
-│ Motherboard (NCT6687)                                                        monitoring only │
-│   10 more connectors, U shows them                                                           │
-│ ──────────────────────────────────────────────────────────────────────────────────────────── │
-│ auto: cpuinfo leaves this channel alone. A curve that was set before stays in the cooler     │
-│ until it loses power.                                                                        │
-╰──────────────────────────────────────────────────────────────────────────────────────────────╯
-
-
-  Esc Overview  ↑↓ Select  ←→ Change  A auto  Tab Next page  <> Time span  ? Help  Q Quit
-```
+![The cooling page with an NZXT Kraken 2023](docs/images/cooling.en.png)
 
 What cpuinfo does to keep this safe:
 

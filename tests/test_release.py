@@ -248,22 +248,14 @@ class Texte(unittest.TestCase):
         befehle = [[block for block in re.findall(r"```sh\n(.*?)```", lies(name), re.S)] for name in release.README]
         self.assertEqual(*befehle)
 
-    def test_screens_are_real_and_complete(self):
-        """Both screens are filled; a hand-made edit would break the width of the lines."""
-        for name in release.README:
-            bilder = re.findall(r"<!-- screen: (\w+) -->\n```text\n(.*?)\n```", lies(name), re.S)
-            self.assertEqual([bild for bild, _ in bilder], list(release.BILDER), name)
-            for bild, text in bilder:
-                self.assertGreater(len(text.split("\n")), 10, bild)
-                self.assertLessEqual(max(map(len, text.split("\n"))), release.BREITE, bild)
-                self.assertIn("Kraken 2023" if bild == "cooling" else "i7-12700KF", text)
-
-    def test_screen_block_is_replaced(self):
-        text = "a\n<!-- screen: x -->\n```text\nold\n```\nb ``` c"
-        self.assertEqual(release.setze_bilder(text, {"x": "new\\1"}),
-                         "a\n<!-- screen: x -->\n```text\nnew\\1\n```\nb ``` c")
-        with self.assertRaises(release.Halt):
-            release.setze_bilder(text, {"y": ""})
+    def test_pictures(self):
+        """Every README shows both pictures in its own language, and they are pictures."""
+        for name, sprache in ("README.md", "en"), ("README.de.md", "de"):
+            bilder = re.findall(r"!\[[^\]]+\]\((docs/images/[^)]+)\)", lies(name))
+            self.assertEqual(bilder, [f"docs/images/{bild}.{sprache}.png" for bild in ("overview", "cooling")], name)
+            for bild in bilder:
+                with open(os.path.join(REPO, *bild.split("/")), "rb") as datei:
+                    self.assertEqual(datei.read(8), b"\x89PNG\r\n\x1a\n", bild)
 
 
 if __name__ == "__main__":

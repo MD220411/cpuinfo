@@ -13,42 +13,10 @@ curl -fL -o cpuinfo.pyz https://github.com/MD220411/cpuinfo/releases/latest/down
 
 Danach ein neues Terminal öffnen und `cpuinfo` eingeben.
 
-<!-- screen: overview -->
-```text
-  203 W CPU+GPU   Load 1,0 1,1 1,2   Laufzeit 6:03 h   376 Prozesse   2 aktiv         13:49:11
-─ ■ CPU i7-12700KF ─ 18 % ─ 46 °C ─ 58 W ─ max 46 °C ──────────────────────────────────── ▂  1 ─
- P0 ━━━━───────  38 %  4,7G 31°  P4 ━━─────────  20 %  4,7G 46°  E0 ━╾─────────  14 %  3,6G 32°
- P1 ━━╾────────  24 %  4,7G 30°  P5 ━──────────  10 %  4,7G 31°  E1 ━──────────   7 %  3,5G 32°
- P2 ━━━━━──────  44 %  4,7G 33°  P6 ━──────────   8 %  4,7G 36°  E2 ━──────────  11 %  3,6G 32°
- P3 ━╾─────────  14 %  4,7G 31°  P7 ╾──────────   6 %  4,7G 36°  E3 ╾──────────   5 %  3,6G 32°
-─ ■ GPU RTX 3060 ─ 89 % ─ 64 °C ─ 145 W ─ Lüfter 64 % ─────────────────────────────────── █  2 ─
- Last ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━────  89 %  VRAM ━━━━━━━━━━━━━━━━━━━━━━━━━━─ 11,5G / 12,0G
- 1935 MHz   PCIe ↓     0/s  ↑     0/s   VRAM 7301 MHz   P2   Encoder 0 %   Decoder 0 %
-─ ■ LLM example ─ 1 von 2 Slots aktiv ─ Kontext 2,0k / 16,4k ──────────────────────────── ▁  3 ─
-─ ■ Speicher ─────────────────────────────────────────────────────────────────────────────── 6 ─
- RAM  ━━━━━━━━━━━━━━━━━━━━━━━━━╾─  7,7G / 45,7G  Swap ───────────────────────────    0K / 4,0G
- sda liest 0/s schreibt 0/s   / 149G / 225G   enp3s0 ↓ 0/s ↑ 0/s
-─ Prozesse ─ nach CPU ─ 1 von 121 ──────────────────────────────────────────────────────────────
-    PID NUTZER    NI   RAM S  CPU% GPU%  VRAM  WATT BEFEHL
-   4489 user       0 34,6G R 148,9   90 10,9G 147,5 llama-server --model /models/example-model-q
-   2994 user       0 65,2M S  31,0              3,5 app
-   2741 user       0  452M S   7,0    0  526M   0,8 gnome-shell
-   3192 user       0 43,7M S   4,0              0,5 app
-   1975 root       0 45,9M S   1,0              0,1 snapd
-      1 root       0 17,0M S   0,0                  systemd
-    573 root      -1 20,5M S   0,0                  systemd-journald
-    618 systemd-   0  7,3M S   0,0                  systemd-oomd
-    621 root       0 15,3M S   0,0                  systemd-udevd
-    625 systemd-   0 14,2M S   0,0                  systemd-resolved
-   1941 avahi      0  4,7M S   0,0                  avahi-daemon:
-   1942 root       0  1,9M S   0,0                  sh
-   1943 messageb   0  8,5M S   0,0                  @dbus-daemon
-   1958 root       0 29,1M S   0,0                  python3
-  ? Hilfe  1-6 Kasten öffnen  Enter Details  / Filter  S Sortieren  X Prozess beenden  Q Ende
-```
+![cpuinfo mit CPU, Grafikkarte, Sprachmodell, Leistung, Kühlung, Speicher und Prozessen](docs/images/overview.de.png)
 
-So sieht das Programm auf einem aufgezeichneten Rechner mit simulierter Last aus. Im Terminal ist es farbig, und alles
-lässt sich anklicken.
+So sieht das Programm auf einem aufgezeichneten Rechner mit simulierter Last aus. Alles lässt sich anklicken. In
+einem kleinen Fenster werden die Kästen kürzer und stehen untereinander.
 
 ## Was es zeigt
 
@@ -99,24 +67,7 @@ funktioniert, hilft weiter.
 der Seite Kühlung (Taste `5`) oder mit `cpuinfo --set`. Vor der ersten Änderung fragt das Programm, was angeschlossen
 ist, und nennt die bekannten Risiken. Für eine Kraken 2023 bietet auch `cpuinfo --setup` die empfohlenen Kurven an.
 
-<!-- screen: cooling -->
-```text
-  1 CPU   2 GPU   3 LLM   4 Leistung   5 Kühlung   6 Speicher                         13:49:17
-╭─ ■ Lüfter und Pumpen ────────────────────────────────────────────────────────────────────────╮
-│ NZXT Kraken 2023                                        Kühlmittel 29,4 °C   nicht gesteuert │
-│   Pumpe    ◂ auto   ▸            2940 U/min   89 %                                           │
-│   Lüfter     auto                1372 U/min   68 %                                           │
-│   Display    auto                                                                            │
-│ Hauptplatine (NCT6687)                                                       nur Überwachung │
-│   10 weitere Anschlüsse, U zeigt sie                                                         │
-│ ──────────────────────────────────────────────────────────────────────────────────────────── │
-│ auto: cpuinfo lässt diesen Kanal in Ruhe. Eine früher gesetzte Kurve bleibt im Kühler, bis   │
-│ er stromlos wird.                                                                            │
-╰──────────────────────────────────────────────────────────────────────────────────────────────╯
-
-
-  Esc Übersicht  ↑↓ Zeile  ←→ ändern  A auto  Tab nächste Seite  <> Zeitraum  ? Hilfe  Q Ende
-```
+![Die Seite Kühlung mit einer NZXT Kraken 2023](docs/images/cooling.de.png)
 
 Das tut cpuinfo für die Sicherheit:
 
